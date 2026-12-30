@@ -1,0 +1,43 @@
+* Eurorack discrete voice external-network SPICE check.
+* Nodes and values correspond to generate.py. SSI IC pins are ideal voltage/current
+* interfaces; their internal behaviour is NOT modeled in this deck.
+.param CV=1.25
+Vref ref 0 2.5
+Vcut cv 0 {CV}
+* NE5532 closed-loop gain -2: R input 10k, feedback 20k.
+Ecut cut_inv 0 value = {-2*V(cv)}
+Rcut_in cv cut_sum 10k
+Rcut_fb cut_inv cut_sum 20k
+* SSI2144 frequency-control pin: 24.9k from inverter, 24.9k from 2.5V,
+* 1k to ground. Pin leakage neglected for nominal transfer.
+Rfc_cut cut_inv freq 24.9k
+Rfc_ref ref freq 24.9k
+Rfc_gnd freq 0 1k
+* SSI2144 Q pin is nominally a virtual ground. Current into it is read
+* through the zero-volt sensor below.
+R_q cv q_drive 6.19k
+V_q q_drive 0 0
+R_q_filter q_drive q_rc 499
+C_q_filter q_rc 0 10n
+* SSI2131 waveform surrogate: documented 0..VREF output span. The wave
+* shape and chip output impedance are not modeled; AC magnitude is 1.25 V.
+Vwave wave 0 DC 1.25 AC 1.25 SIN(1.25 1.25 1000)
+Cwave wave wave_ac 1u
+Rbleed wave_ac 0 100k
+Rinput wave_ac filter_in 12k
+Rminus filter_in 0 200
+Cstability filter_in 0 3.3n
+* Isolate the loaded external nodes for AC output; ideal unity probes only.
+Efreq_probe freq_probe 0 freq 0 1
+Einput_probe input_probe 0 filter_in 0 1
+.control
+set noaskquit
+op
+print v(freq) v(cut_inv) v(filter_in) i(V_q)
+ac dec 100 10 100000
+wrdata __AC_FILE__ vdb(input_probe)
+tran 5u 25m
+wrdata __TRAN_FILE__ v(filter_in)
+quit
+.endc
+.end

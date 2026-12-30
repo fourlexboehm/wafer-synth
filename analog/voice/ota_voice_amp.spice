@@ -1,0 +1,16 @@
+* Two-stage Miller amplifier: NMOS input pair, PMOS mirror, PMOS common-source
+* output with an NMOS sink at out_m/4 of the reference current. The defaults
+* drive a line output pad through an external series resistor into cable
+* capacitance; smaller sizes serve lightly loaded on-chip lines.
+.subckt ota_voice_amp inp inn out ibias vdd vss params: in_m=8 out_m=24 cc_side=100
+Xref ibias ibias vss vss nfet_06v0 w=16u l=4u m=4
+Xtail tail ibias vss vss nfet_06v0 w=16u l=4u m=4
+Xminus mirror inn tail vss nfet_06v0 w=64u l=4u m={in_m}
+Xplus stage1 inp tail vss nfet_06v0 w=64u l=4u m={in_m}
+Xp_ref mirror mirror vdd vdd pfet_06v0 w=32u l=4u m=2
+Xp_load stage1 mirror vdd vdd pfet_06v0 w=32u l=4u m=2
+Xp_out out stage1 vdd vdd pfet_06v0 w=32u l=4u m={out_m}
+Xn_out out ibias vss vss nfet_06v0 w=16u l=4u m={out_m}
+Xrz stage1 zero vss ppolyf_u r_width=2u r_length=6u
+Xcc zero out cap_mim_2f0_m4m5_noshield c_length={cc_side*1u} c_width={cc_side*1u}
+.ends ota_voice_amp

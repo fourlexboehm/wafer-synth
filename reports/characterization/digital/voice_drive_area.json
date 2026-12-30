@@ -1,0 +1,8 @@
+{
+  "top": "voice_analog_drive",
+  "library": "pdk/gf180mcu/ciel/gf180mcu/versions/f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib",
+  "cell_area_mm2": 0.005806304,
+  "placement_density_assumption": 0.35,
+  "placement_area_estimate_mm2": 0.01658944,
+  "note": "Estimate excludes CTS, routing, pads and analog. composed_control defaults to CPU-free SPI; digital_control is the legacy CPU/MIDI controller."
+}

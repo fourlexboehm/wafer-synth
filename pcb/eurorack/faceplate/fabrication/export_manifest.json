@@ -1,0 +1,27 @@
+{
+  "faceplate_sha256": "956463381d59bba2366368794d59ff2dc3693d61df2c7a62dbc1f2545f249c2c",
+  "main_pcb_sha256": "3fdf62e8d7127e2dc7f2bb1f5569b3bc3b512c65e1b261abbe98057d9cbabf2f",
+  "files": {
+    "six-voice-faceplate-B_Cu.gbl": "b8d319b3faf795834b178f9b5ecd323dd85ef5190090095efacce02f484d7b77",
+    "six-voice-faceplate-B_Mask.gbs": "918f3834dd86c927021da93d2cbb23fc2268175df9d0c78262ef57652f03d45a",
+    "six-voice-faceplate-B_Silkscreen.gbo": "563343edb5a8e2a2c224ca2b271ce3a42c41a4589a6db8323e11774d80c86259",
+    "six-voice-faceplate-Edge_Cuts.gm1": "6b49da8534ebb03c6d90ae55881377d950c101c062dc07e34935cb09b6176dc3",
+    "six-voice-faceplate-F_Cu.gtl": "92606b65438f8134c9732476c12b3a2faa9b1a2b71a9bbe44f1512202f6fec59",
+    "six-voice-faceplate-F_Mask.gts": "3593643c72d4e029a039513a5bbae4fe089c772dae60a800def55e6bf6cf82fb",
+    "six-voice-faceplate-F_Silkscreen.gto": "e21540da487cc190f7cc7ebc012009c6184e13e4395013f5d70b281d7224aec3",
+    "six-voice-faceplate-NPTH.drl": "d560866446349ecfd33225584a52454cd44405c36bbf59c3c301ecef350c5c9d",
+    "six-voice-faceplate-PTH.drl": "69d2fc0d4893d6467ae76eec69855b9b6ec0545ab342cd21a8590a894e86a301",
+    "six-voice-faceplate-job.gbrjob": "bb4b28cb5a5f3f8d84b762a5b12bcd3ad3a30aed1418cdb36b2e3603953b6c1c"
+  },
+  "archive_sha256": "dd8dda914db1b096c615ca423a7622e9af6253625d722e3bfd8b93ede581a43b",
+  "drc": 0,
+  "opens": 0,
+  "panel_mm": [
+    131.78,
+    128.5
+  ],
+  "thickness_mm": 2,
+  "copper": "No copper features; two-layer FR4 mechanical panel, black mask, white silkscreen, no paste or assembly",
+  "physical_fit_qualified": false,
+  "note": "Separate faceplate order. Do not substitute for the four-layer synth-board Gerber package."
+}

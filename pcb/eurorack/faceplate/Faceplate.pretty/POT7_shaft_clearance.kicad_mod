@@ -1,0 +1,63 @@
+(footprint "POT7_shaft_clearance"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "POT7"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "649693ff-af0e-4226-ac41-52139baceccf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "shaft_clearance"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34bb2dc9-f636-4881-a0ac-45b6a1a06d7a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de403bfd-5fea-4e42-b5cd-ad8a75570da5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "241a4f6b-8524-4da1-b7da-c9bce9a5c03c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 6.5 6.5)
+		(drill 6.5)
+		(layers "*.Cu")
+		(uuid "9e0e7181-1f6e-4dd7-9e0d-4d5b5b046022")
+	)
+	(embedded_fonts no)
+)

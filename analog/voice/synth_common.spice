@@ -1,0 +1,74 @@
+* Shared analog block for all voices: bias lines, VCO thresholds and stereo mix.
+* iref: pad with an external resistor to VSS. The master PMOS diode carries
+* (VDD - Vsg)/R, nominally 10 uA with ~390 kOhm; its gate reaches the pbias
+* line through 109 kOhm against the 20 pF pbias cap (~70 kHz), keeping pad
+* pickup off every mirror.
+* vref: 2.5 V from the vref pad (external precision reference, DAC full scale);
+* on-chip MIM decoupling only. low/high: vref-derived VCO thresholds.
+.include voice_resistors.spice
+.include ota_voice_buffer.spice
+.include ota_voice_amp.spice
+.include stereo_mixer.spice
+
+.subckt synth_common v0 v1 v2 v3 v4 v5 left right iref vref low high nbias pbias vdd vss
+Xmaster iref iref vdd vdd pfet_06v0 w=16u l=8u
+Xp0 iref p1 vss voice_res_unit
+Xp1 p1 p2 vss voice_res_unit
+Xp2 p2 p3 vss voice_res_unit
+Xp3 p3 p4 vss voice_res_unit
+Xp4 p4 p5 vss voice_res_unit
+Xp5 p5 p6 vss voice_res_unit
+Xp6 p6 p7 vss voice_res_unit
+Xp7 p7 p8 vss voice_res_unit
+Xp8 p8 p9 vss voice_res_unit
+Xp9 p9 pbias vss voice_res_unit
+Xn_feed nbias pbias vdd vdd pfet_06v0 w=16u l=8u
+Xn_diode nbias nbias vss vss nfet_06v0 w=8u l=8u
+Xc_pbias pbias vdd cap_mim_2f0_m4m5_noshield c_length=100u c_width=100u
+Xc_nbias nbias vss cap_mim_2f0_m4m5_noshield c_length=100u c_width=100u
+* VCO thresholds from vref, so pitch tracks the DAC reference rather than VDD:
+* low = 0.7*vref (1.75 V) from a 7:3 ladder, high = 2*vref - low (3.25 V) by
+* an inverting amplifier about vref. The saw joins the triangle with its
+* reflection about vref, so the lines must stay centered on vref: two-stage
+* amplifiers hold them to millivolts while sourcing the inverter's DC current.
+* No line caps: the amplifiers are compensated for the 5-20 pF of routing.
+Xl0 vss l1 vss voice_res_unit
+Xl1 l1 l2 vss voice_res_unit
+Xl2 l2 l3 vss voice_res_unit
+Xl3 l3 l4 vss voice_res_unit
+Xl4 l4 l5 vss voice_res_unit
+Xl5 l5 l6 vss voice_res_unit
+Xl6 l6 tap_low vss voice_res_unit
+Xl7 tap_low l8 vss voice_res_unit
+Xl8 l8 l9 vss voice_res_unit
+Xl9 l9 vref vss voice_res_unit
+Xi0 low i1 vss voice_res_unit
+Xi1 i1 i2 vss voice_res_unit
+Xi2 i2 i3 vss voice_res_unit
+Xi3 i3 i4 vss voice_res_unit
+Xi4 i4 i5 vss voice_res_unit
+Xi5 i5 i6 vss voice_res_unit
+Xi6 i6 i7 vss voice_res_unit
+Xi7 i7 i8 vss voice_res_unit
+Xi8 i8 i9 vss voice_res_unit
+Xi9 i9 high_sum vss voice_res_unit
+Xi10 high_sum i11 vss voice_res_unit
+Xi11 i11 i12 vss voice_res_unit
+Xi12 i12 i13 vss voice_res_unit
+Xi13 i13 i14 vss voice_res_unit
+Xi14 i14 i15 vss voice_res_unit
+Xi15 i15 i16 vss voice_res_unit
+Xi16 i16 i17 vss voice_res_unit
+Xi17 i17 i18 vss voice_res_unit
+Xi18 i18 i19 vss voice_res_unit
+Xi19 i19 high vss voice_res_unit
+Xbias_low ibuf_low pbias vdd vdd pfet_06v0 w=16u l=8u m=2
+Xbias_high ibuf_high pbias vdd vdd pfet_06v0 w=16u l=8u m=2
+Xfollow_low tap_low low low ibuf_low vdd vss ota_voice_amp in_m=2 out_m=6
+Xfollow_high vref high_sum high ibuf_high vdd vss ota_voice_amp in_m=2 out_m=6
+Xc_ref0 vref vss cap_mim_2f0_m4m5_noshield c_length=100u c_width=100u
+Xc_ref1 vref vss cap_mim_2f0_m4m5_noshield c_length=100u c_width=100u
+* Mixer line-amplifier reference: 100 uA as in render_six, 50 uA per amplifier.
+Xbias_mix mixbuf pbias vdd vdd pfet_06v0 w=16u l=8u m=10
+Xmix v0 v1 v2 v3 v4 v5 left right mixbuf vref vdd vss voice_stereo_mixer
+.ends synth_common

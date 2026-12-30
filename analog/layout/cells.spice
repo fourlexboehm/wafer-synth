@@ -1,0 +1,21 @@
+* Layout experiment references, not complete voice macros.
+.subckt current_mirror_1to1 IREF IOUT VSS
+Xref IREF IREF VSS VSS nfet_06v0 w=16u l=8u
+Xout IOUT IREF VSS VSS nfet_06v0 w=16u l=8u
+.ends current_mirror_1to1
+.subckt dac_res_unit A B SUB
+Xr0 A mid SUB ppolyf_u r_width=2u r_length=30u
+Xr1 mid B SUB ppolyf_u r_width=2u r_length=30u
+.ends dac_res_unit
+.subckt dac_select_unit BIT BIT_N Y REF VDD VSS
+Xnh Y BIT REF VSS nfet_06v0 w=4u l=.7u
+Xnl Y BIT_N VSS VSS nfet_06v0 w=4u l=.7u
+Xph Y BIT_N REF VDD pfet_06v0 w=8u l=.7u
+Xpl Y BIT VSS VDD pfet_06v0 w=8u l=.7u
+.ends dac_select_unit
+.subckt dac_bit_slice BIT BIT_N REF VDD VSS N NEXT
+Xs BIT BIT_N selected REF VDD VSS dac_select_unit
+Xleg0 N mid VSS dac_res_unit
+Xleg1 mid selected VSS dac_res_unit
+Xlink N NEXT VSS dac_res_unit
+.ends dac_bit_slice

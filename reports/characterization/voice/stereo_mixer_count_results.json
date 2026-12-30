@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "scope": "Nominal DC mixer checks only: generated input count, inverting 3/1.5 pan gains and amplifier offset. No complete N-voice audio render, noise/distortion or shared-reference-load qualification.",
+  "results": [
+    {
+      "voices": 1,
+      "stimulus": "zero",
+      "measured_v": [
+        2.499981,
+        2.499988
+      ],
+      "offset_v": 1.8999999999991246e-05,
+      "passed": true
+    },
+    {
+      "voices": 1,
+      "stimulus": "all",
+      "expected_deviation_v": [
+        -0.30000000000000027,
+        -0.15000000000000013
+      ],
+      "measured_deviation_v": [
+        -0.298543,
+        -0.14928199999999991
+      ],
+      "max_error_v": 0.0014570000000002636,
+      "passed": true
+    },
+    {
+      "voices": 1,
+      "stimulus": "voice0",
+      "expected_deviation_v": [
+        -0.30000000000000027,
+        -0.15000000000000013
+      ],
+      "measured_deviation_v": [
+        -0.298543,
+        -0.14928199999999991
+      ],
+      "max_error_v": 0.0014570000000002636,
+      "passed": true
+    },
+    {
+      "voices": 4,
+      "stimulus": "zero",
+      "measured_v": [
+        2.499952,
+        2.499952
+      ],
+      "offset_v": 4.8000000000048004e-05,
+      "passed": true
+    },
+    {
+      "voices": 4,
+      "stimulus": "all",
+      "expected_deviation_v": [
+        -0.9000000000000008,
+        -0.9000000000000008
+      ],
+      "measured_deviation_v": [
+        -0.8953720000000001,
+        -0.8953720000000001
+      ],
+      "max_error_v": 0.004628000000000743,
+      "passed": true
+    },
+    {
+      "voices": 4,
+      "stimulus": "voice0",
+      "expected_deviation_v": [
+        -0.30000000000000027,
+        -0.15000000000000013
+      ],
+      "measured_deviation_v": [
+        -0.2984580000000001,
+        -0.14922900000000006
+      ],
+      "max_error_v": 0.0015420000000001544,
+      "passed": true
+    },
+    {
+      "voices": 6,
+      "stimulus": "zero",
+      "measured_v": [
+        2.499931,
+        2.499931
+      ],
+      "offset_v": 6.899999999987472e-05,
+      "passed": true
+    },
+    {
+      "voices": 6,
+      "stimulus": "all",
+      "expected_deviation_v": [
+        -1.3500000000000012,
+        -1.3500000000000012
+      ],
+      "measured_deviation_v": [
+        -1.3427630000000002,
+        -1.3427630000000002
+      ],
+      "max_error_v": 0.007237000000001048,
+      "passed": true
+    },
+    {
+      "voices": 6,
+      "stimulus": "voice0",
+      "expected_deviation_v": [
+        -0.30000000000000027,
+        -0.15000000000000013
+      ],
+      "measured_deviation_v": [
+        -0.2983960000000003,
+        -0.14919800000000016
+      ],
+      "max_error_v": 0.0016039999999999388,
+      "passed": true
+    },
+    {
+      "voices": 8,
+      "stimulus": "zero",
+      "measured_v": [
+        2.499909,
+        2.499909
+      ],
+      "offset_v": 9.099999999984121e-05,
+      "passed": true
+    },
+    {
+      "voices": 8,
+      "stimulus": "all",
+      "expected_deviation_v": [
+        -1.8000000000000016,
+        -1.8000000000000016
+      ],
+      "measured_deviation_v": [
+        -1.7899323000000003,
+        -1.7899323000000003
+      ],
+      "max_error_v": 0.010067700000001345,
+      "passed": true
+    },
+    {
+      "voices": 8,
+      "stimulus": "voice0",
+      "expected_deviation_v": [
+        -0.30000000000000027,
+        -0.15000000000000013
+      ],
+      "measured_deviation_v": [
+        -0.29833200000000026,
+        -0.14916600000000013
+      ],
+      "max_error_v": 0.0016680000000000028,
+      "passed": true
+    }
+  ]
+}

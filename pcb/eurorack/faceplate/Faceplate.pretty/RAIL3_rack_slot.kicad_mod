@@ -1,0 +1,64 @@
+(footprint "RAIL3_rack_slot"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "RAIL3"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8999d6ce-9f5c-4fa5-a0ac-6961bb8f8118")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "rack_slot"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80539916-6d9b-4c46-a0c9-bbb02b82971c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33a1ec87-0e74-45c4-b574-7c54cf73189e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26f9b255-321b-4865-8963-82549a19f60a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole oval
+		(at 0 0)
+		(size 5.5 3.2)
+		(drill oval 5.5 3.2)
+		(layers "*.Cu")
+		(thermal_bridge_angle 45)
+		(uuid "9896b574-6dcc-49f2-9791-069eecf80065")
+	)
+	(embedded_fonts no)
+)

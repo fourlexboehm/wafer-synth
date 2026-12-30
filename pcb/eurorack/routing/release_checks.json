@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-23",
+  "board_sha256": "3fdf62e8d7127e2dc7f2bb1f5569b3bc3b512c65e1b261abbe98057d9cbabf2f",
+  "drc": 0,
+  "unconnected": 0,
+  "parity": 0,
+  "erc": 0,
+  "zip_entries": 12,
+  "zip_crc_pass": true,
+  "export_hashes_pass": true,
+  "jlc_smd_placements": 493,
+  "hand_placements": 23,
+  "existing_lcsc_codes": 303,
+  "assembly_file_sha256": {
+    "discrete-jlcpcb-bom-DRAFT.csv": "5078a225cf2e8bd122e93ea43751f1ca98d0e8795786eb27cb03d3d4940f071f",
+    "discrete-jlcpcb-cpl.csv": "46cf07b8184b582056b08fec1344dcb7a70b0a401c8dec8d0d152d0cbfe6bfac",
+    "discrete-hand-assembly.csv": "db36cf839f04ce21dc56d1ad3ae647cd65de8a8f44c5304494e62e84f35620af"
+  },
+  "scope": "Routed rack-powered electrical prototype; firmware, supplier matching/rotation, panel fit, pot-slot tooling and bench performance remain unqualified.",
+  "fabrication_geometry_unchanged": false,
+  "functional_simulation": {
+    "results": "../../analog/discrete_ssi/end_to_end_results.json",
+    "cases": 51,
+    "hold_sensitivity_cases_missing_one_cent_goal": 9,
+    "hardware_end_to_end_qualified": false,
+    "refresh_bank_results": "../../analog/discrete_ssi/refresh_bank_results.json",
+    "pitch_tuning_hardware_qualified": false,
+    "firmware_integration": {
+      "results": "../../analog/discrete_ssi/firmware_integration_results.json",
+      "passed": 13,
+      "failed": 0,
+      "hardware_end_to_end_qualified": false
+    },
+    "master_mute": {
+      "results": "../../analog/discrete_ssi/mute_results.json",
+      "passed": 6,
+      "failed": 0,
+      "corner_combinations": 48,
+      "physical_attenuation_qualified": false
+    }
+  },
+  "firmware": {
+    "target": "mcu/ssi_rp2354",
+    "cross_build_pass": true,
+    "hardware_validated": false,
+    "uf2_sha256": "bbf72ed403fa689fe67a41db16b940ba763be3c7395e6b8d4c5aedc476de04ff"
+  },
+  "mechanical_mounting": {
+    "board_only_npth_holes": 4,
+    "diameter_mm": 2.7,
+    "standoff": "M2.5 nylon female-female, 12mm, max 5mm body",
+    "existing_signal_routes_unchanged": true,
+    "physical_fit_qualified": false
+  }
+}

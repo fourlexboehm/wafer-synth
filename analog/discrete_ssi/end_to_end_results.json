@@ -1,0 +1,596 @@
+{
+  "scope": "Manifest-linked external circuits plus functional SSI surrogate and ideal opamps. No vendor SSI model, MCU firmware, noise/THD/temperature/PEX/USB/power-converter validation.",
+  "manifest_sha256": "ab901d11737c6bc83efbd9eb230cb516eee45e114e5b99d6e99ced17a5a3bb15",
+  "cases": [
+    {
+      "test": "PWM input peak",
+      "duty": 0.05,
+      "peak_mv": 38.997499999999995,
+      "pass": true
+    },
+    {
+      "test": "PWM input peak",
+      "duty": 0.5,
+      "peak_mv": 20.9542,
+      "pass": true
+    },
+    {
+      "test": "PWM input peak",
+      "duty": 0.95,
+      "peak_mv": 39.004200000000004,
+      "pass": true
+    },
+    {
+      "test": "Six phase-aligned voice current stress",
+      "filter_current_peak_ua": 100.0,
+      "peaks_v": {
+        "voice": 0.834359,
+        "mix": 0.753698,
+        "line": 0.753638,
+        "out": 0.745929
+      },
+      "pass": true,
+      "assumption": "Ideal linear opamps; 8 V peak is an engineering headroom budget at protected rack rails, not a guaranteed NE5532 swing."
+    },
+    {
+      "test": "Six phase-aligned voice current stress",
+      "filter_current_peak_ua": 400.0,
+      "peaks_v": {
+        "voice": 3.33742,
+        "mix": 3.01483,
+        "line": 3.01459,
+        "out": 2.98372
+      },
+      "pass": true,
+      "assumption": "Ideal linear opamps; 8 V peak is an engineering headroom budget at protected rack rails, not a guaranteed NE5532 swing."
+    },
+    {
+      "test": "Six phase-aligned voice current stress",
+      "filter_current_peak_ua": 520.0,
+      "peaks_v": {
+        "voice": 4.3386,
+        "mix": 3.9193,
+        "line": 3.91898,
+        "out": 3.87888
+      },
+      "pass": true,
+      "assumption": "Ideal linear opamps; 8 V peak is an engineering headroom budget at protected rack rails, not a guaranteed NE5532 swing."
+    },
+    {
+      "test": "Functional VCA attenuation",
+      "stage": "voice",
+      "control_v": 0,
+      "line_peak_v": 0.745929,
+      "model_attenuation_db": 0.0,
+      "pass": true,
+      "scope": "Verifies the assumed -33 mV/dB law in the circuit; does not measure SSI2164 mute leakage or feedthrough."
+    },
+    {
+      "test": "Functional VCA attenuation",
+      "stage": "voice",
+      "control_v": 1.65,
+      "line_peak_v": 0.00235883,
+      "model_attenuation_db": -49.99999999999999,
+      "pass": true,
+      "scope": "Verifies the assumed -33 mV/dB law in the circuit; does not measure SSI2164 mute leakage or feedthrough."
+    },
+    {
+      "test": "Functional VCA attenuation",
+      "stage": "voice",
+      "control_v": 3.3,
+      "line_peak_v": 7.45929e-06,
+      "model_attenuation_db": -99.99999999999999,
+      "pass": true,
+      "scope": "Verifies the assumed -33 mV/dB law in the circuit; does not measure SSI2164 mute leakage or feedthrough."
+    },
+    {
+      "test": "Functional VCA attenuation",
+      "stage": "master",
+      "control_v": 0,
+      "line_peak_v": 0.745929,
+      "model_attenuation_db": 0.0,
+      "pass": true,
+      "scope": "Verifies the assumed -33 mV/dB law in the circuit; does not measure SSI2164 mute leakage or feedthrough."
+    },
+    {
+      "test": "Functional VCA attenuation",
+      "stage": "master",
+      "control_v": 1.65,
+      "line_peak_v": 0.00235882,
+      "model_attenuation_db": -49.99999999999999,
+      "pass": true,
+      "scope": "Verifies the assumed -33 mV/dB law in the circuit; does not measure SSI2164 mute leakage or feedthrough."
+    },
+    {
+      "test": "Functional VCA attenuation",
+      "stage": "master",
+      "control_v": 3.3,
+      "line_peak_v": 7.45925e-06,
+      "model_attenuation_db": -99.99999999999999,
+      "pass": true,
+      "scope": "Verifies the assumed -33 mV/dB law in the circuit; does not measure SSI2164 mute leakage or feedthrough."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "tri",
+      "pole_hz_assumed": 200,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.154525,
+        "line": 0.0801218,
+        "out": 0.0853152
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "tri",
+      "pole_hz_assumed": 200,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 1.48958,
+        "line": 0.779614,
+        "out": 0.829309
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "tri",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.325911,
+        "line": 0.252601,
+        "out": 0.255292
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "tri",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 2.81483,
+        "line": 2.24393,
+        "out": 2.26565
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "tri",
+      "pole_hz_assumed": 20000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.341735,
+        "line": 0.261057,
+        "out": 0.263361
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "tri",
+      "pole_hz_assumed": 20000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 2.91287,
+        "line": 2.28108,
+        "out": 2.29934
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "tri",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 3.5,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.0815826,
+        "line": 0.0620996,
+        "out": 0.0625724
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "tri",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 3.5,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 0.807514,
+        "line": 0.615289,
+        "out": 0.619927
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "saw",
+      "pole_hz_assumed": 200,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.120663,
+        "line": 0.0593399,
+        "out": 0.0647349
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "saw",
+      "pole_hz_assumed": 200,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 1.17552,
+        "line": 0.579179,
+        "out": 0.631061
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "saw",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.331504,
+        "line": 0.248755,
+        "out": 0.253322
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "saw",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 2.87916,
+        "line": 2.22795,
+        "out": 2.26871
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "saw",
+      "pole_hz_assumed": 20000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.379793,
+        "line": 0.298695,
+        "out": 0.303428
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "saw",
+      "pole_hz_assumed": 20000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 3.1765,
+        "line": 2.57242,
+        "out": 2.61638
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "saw",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 3.5,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.191557,
+        "line": 0.145144,
+        "out": 0.145415
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "saw",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 3.5,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 1.8142,
+        "line": 1.39508,
+        "out": 1.39904
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "pulse",
+      "pole_hz_assumed": 200,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.226956,
+        "line": 0.113649,
+        "out": 0.117707
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "pulse",
+      "pole_hz_assumed": 200,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 2.10525,
+        "line": 1.08376,
+        "out": 1.12177
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "pulse",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.379117,
+        "line": 0.291338,
+        "out": 0.291379
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "pulse",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 3.10451,
+        "line": 2.4805,
+        "out": 2.47222
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "pulse",
+      "pole_hz_assumed": 20000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.398777,
+        "line": 0.303731,
+        "out": 0.304008
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "pulse",
+      "pole_hz_assumed": 20000,
+      "feedback_assumed": 0,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 3.21435,
+        "line": 2.55138,
+        "out": 2.55266
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "pulse",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 3.5,
+      "output_gm_assumed_s": 0.002,
+      "peaks_v": {
+        "voice": 0.206256,
+        "line": 0.148768,
+        "out": 0.146527
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Functional six-voice audio path",
+      "waveform": "pulse",
+      "pole_hz_assumed": 2000,
+      "feedback_assumed": 3.5,
+      "output_gm_assumed_s": 0.02,
+      "peaks_v": {
+        "voice": 1.9324,
+        "line": 1.41429,
+        "out": 1.3931
+      },
+      "pass": true,
+      "scope": "Four-pole surrogate, assumed saturation/feedback/gm; not SSI frequency, distortion, noise or timbre evidence."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 1.0,
+      "charge_assumed_pc": -20.0,
+      "acquisition_error_uv": -1.3052748601971587,
+      "pitch_error_cents": -5.901381578026985,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 1.0,
+      "charge_assumed_pc": -1.0,
+      "acquisition_error_uv": -1.3052748601971587,
+      "pitch_error_cents": -0.42938157773662056,
+      "pass": true,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 1.0,
+      "charge_assumed_pc": 0.0,
+      "acquisition_error_uv": -1.3052748601971587,
+      "pitch_error_cents": -0.1413815772870919,
+      "pass": true,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 1.0,
+      "charge_assumed_pc": 1.0,
+      "acquisition_error_uv": -1.3052748601971587,
+      "pitch_error_cents": 0.14661843705212618,
+      "pass": true,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 1.0,
+      "charge_assumed_pc": 20.0,
+      "acquisition_error_uv": -1.3052748601971587,
+      "pitch_error_cents": 5.618618435329381,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 4.0,
+      "charge_assumed_pc": -20.0,
+      "acquisition_error_uv": -1.6127732878068457,
+      "pitch_error_cents": -6.316121692117633,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 4.0,
+      "charge_assumed_pc": -1.0,
+      "acquisition_error_uv": -1.6127732878068457,
+      "pitch_error_cents": -0.8441216916136796,
+      "pass": true,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 4.0,
+      "charge_assumed_pc": 0.0,
+      "acquisition_error_uv": -1.6127732878068457,
+      "pitch_error_cents": -0.5561216915069167,
+      "pass": true,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 4.0,
+      "charge_assumed_pc": 1.0,
+      "acquisition_error_uv": -1.6127732878068457,
+      "pitch_error_cents": -0.2681216889752136,
+      "pass": true,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 4.0,
+      "charge_assumed_pc": 20.0,
+      "acquisition_error_uv": -1.6127732878068457,
+      "pitch_error_cents": 5.203878313424184,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 20.0,
+      "charge_assumed_pc": -20.0,
+      "acquisition_error_uv": -3.252764160244226,
+      "pitch_error_cents": -8.528068996778444,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 20.0,
+      "charge_assumed_pc": -1.0,
+      "acquisition_error_uv": -3.252764160244226,
+      "pitch_error_cents": -3.05606899678736,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 20.0,
+      "charge_assumed_pc": 0.0,
+      "acquisition_error_uv": -3.252764160244226,
+      "pitch_error_cents": -2.768068996793147,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 20.0,
+      "charge_assumed_pc": 1.0,
+      "acquisition_error_uv": -3.252764160244226,
+      "pitch_error_cents": -2.480068995692619,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    },
+    {
+      "test": "Hold sensitivity",
+      "leakage_assumed_na": 20.0,
+      "charge_assumed_pc": 20.0,
+      "acquisition_error_uv": -3.252764160244226,
+      "pitch_error_cents": 2.991931014366571,
+      "pass": false,
+      "scope": "Sensitivity scenarios, not guaranteed component limits; includes modeled charge/leakage and pitch buffer gain but excludes DAC settling/offset/noise, opamp dynamics, PCB leakage and charge-injection dependence on other channels."
+    }
+  ],
+  "input_peak_corner_mv": 20.98245323621917,
+  "cutoff_nominal_endpoints_mv": [
+    -92.9368029739777,
+    92.9368029739777
+  ],
+  "cutoff_span_octaves_at_19mv": 9.782821365681864,
+  "summary": {
+    "cases": 51,
+    "checks_failed": 9,
+    "meaning": "Failed hold sensitivity cases are unresolved physical limits, not a claim that all other hardware has passed."
+  }
+}

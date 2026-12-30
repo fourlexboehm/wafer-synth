@@ -1,0 +1,64 @@
+* Fully differential folded filter OTA. NMOS multi-tanh input doublet, PMOS
+* top sources and fold cascodes, cascoded NMOS bottom sinks. Each output gets
+* half the differential current; at balance every branch carries Ib/2.
+* Top sources and fold gates share the replica gate p_bias, which tracks
+* process and cutoff current (see README, Filter).
+.subckt ota_voice_fd inp inn outp outm cm ibias ref vdd vss
+Xref ibias ibias vss vss nfet_06v0 w=8u l=16u m=4
+* Multi-tanh doublet: two tails of half the current, each with a 3:1 pair,
+* offset in opposite directions, widen the linear input range. Each tail's
+* noise splits 3:1 and so reaches the differential output: tails are long.
+XtailA tailA ibias vss vss nfet_06v0 w=8u l=16u m=2
+XtailB tailB ibias vss vss nfet_06v0 w=8u l=16u m=2
+XplusA fold_l inp tailA vss nfet_06v0 w=32u l=16u m=3
+XminusA fold_r inn tailA vss nfet_06v0 w=32u l=16u m=1
+XplusB fold_l inp tailB vss nfet_06v0 w=32u l=16u m=1
+XminusB fold_r inn tailB vss nfet_06v0 w=32u l=16u m=3
+Xbias p_bias ibias vss vss nfet_06v0 w=8u l=16u m=4
+Xp_bias p_bias p_bias vdd vdd pfet_06v0 w=6u l=16u m=4
+Xp_top_l fold_l p_bias vdd vdd pfet_06v0 w=6u l=16u m=4
+Xp_top_r fold_r p_bias vdd vdd pfet_06v0 w=6u l=16u m=4
+Xfold_l outm p_bias fold_l vdd pfet_06v0 w=48u l=4u m=4
+Xfold_r outp p_bias fold_r vdd pfet_06v0 w=48u l=4u m=4
+* CMFB: one pair compares the sensed output common mode `cm` with ref; tail
+* Ib/2, so the cm-side drain carries Ib/4 at balance, mirrored 2:1 into the
+* bottom-sink reference stack. The loop is stable only with the grounded
+* state capacitors in voice_filter (12.8 pF per output; 1.8 pF oscillates).
+Xct ct ibias vss vss nfet_06v0 w=8u l=16u m=2
+Xc1 cmd cm ct vss nfet_06v0 w=8u l=4u m=2
+Xc2 vdd ref ct vss nfet_06v0 w=8u l=4u m=2
+Xcm_ref cmd cmd vdd vdd pfet_06v0 w=6u l=16u m=1
+Xcm_out load_gate cmd vdd vdd pfet_06v0 w=6u l=16u m=2
+Xload_ref0 load_core load_core vss vss nfet_06v0 w=2u l=24u m=4
+Xload_ref1 load_gate load_gate load_core vss nfet_06v0 w=8u l=2u m=4
+Xload_m0 mid_m load_core vss vss nfet_06v0 w=2u l=24u m=4
+Xload_m1 outm load_gate mid_m vss nfet_06v0 w=8u l=2u m=4
+Xload_p0 mid_p load_core vss vss nfet_06v0 w=2u l=24u m=4
+Xload_p1 outp load_gate mid_p vss nfet_06v0 w=8u l=2u m=4
+.ends ota_voice_fd
+
+* Resonance OTA: the same core without common-mode feedback. Its sinks mirror
+* half the top-source current, and the stage it drives holds the common mode;
+* a second CMFB on the same nodes would double that loop's bandwidth.
+.subckt ota_voice_fd_res inp inn outp outm ibias vdd vss
+Xref ibias ibias vss vss nfet_06v0 w=8u l=16u m=4
+XtailA tailA ibias vss vss nfet_06v0 w=8u l=16u m=2
+XtailB tailB ibias vss vss nfet_06v0 w=8u l=16u m=2
+XplusA fold_l inp tailA vss nfet_06v0 w=32u l=16u m=3
+XminusA fold_r inn tailA vss nfet_06v0 w=32u l=16u m=1
+XplusB fold_l inp tailB vss nfet_06v0 w=32u l=16u m=1
+XminusB fold_r inn tailB vss nfet_06v0 w=32u l=16u m=3
+Xbias p_bias ibias vss vss nfet_06v0 w=8u l=16u m=4
+Xp_bias p_bias p_bias vdd vdd pfet_06v0 w=6u l=16u m=4
+Xp_top_l fold_l p_bias vdd vdd pfet_06v0 w=6u l=16u m=4
+Xp_top_r fold_r p_bias vdd vdd pfet_06v0 w=6u l=16u m=4
+Xfold_l outm p_bias fold_l vdd pfet_06v0 w=48u l=4u m=4
+Xfold_r outp p_bias fold_r vdd pfet_06v0 w=48u l=4u m=4
+Xsink_src load_gate p_bias vdd vdd pfet_06v0 w=6u l=16u m=2
+Xload_ref0 load_core load_core vss vss nfet_06v0 w=2u l=24u m=4
+Xload_ref1 load_gate load_gate load_core vss nfet_06v0 w=8u l=2u m=4
+Xload_m0 mid_m load_core vss vss nfet_06v0 w=2u l=24u m=4
+Xload_m1 outm load_gate mid_m vss nfet_06v0 w=8u l=2u m=4
+Xload_p0 mid_p load_core vss vss nfet_06v0 w=2u l=24u m=4
+Xload_p1 outp load_gate mid_p vss nfet_06v0 w=8u l=2u m=4
+.ends ota_voice_fd_res

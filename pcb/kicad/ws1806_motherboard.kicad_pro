@@ -1,0 +1,7 @@
+{
+  "meta": {"version": 1, "filename": "ws1806_motherboard.kicad_pro"},
+  "net_settings": {"classes": [{"name": "Default", "clearance": 0.2,
+    "track_width": 0.25, "via_dia": 0.8, "via_drill": 0.4,
+    "uvia_dia": 0.3, "uvia_drill": 0.1, "nets": []}]},
+  "text_variables": {}
+}

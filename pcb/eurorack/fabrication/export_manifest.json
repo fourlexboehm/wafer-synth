@@ -1,0 +1,39 @@
+{
+  "board_sha256": "3fdf62e8d7127e2dc7f2bb1f5569b3bc3b512c65e1b261abbe98057d9cbabf2f",
+  "schematic_sha256": {
+    "hold_bank_0.kicad_sch": "6965d9bca29dcf82c12d8beed0561440038c4a2ef5d5dabd4cbd31fd290c1cd0",
+    "voice_1.kicad_sch": "247dbef9d8a1227fc3ddbb1de918d3e5b160f4126a877aeac12a0eb00437a5e4",
+    "rack_power.kicad_sch": "56a44cbc99025c1b884b629ac6b840279f07ab7781669d3b9e0bffdbf28d3be4",
+    "hold_bank_1.kicad_sch": "e702cb4f072593e11832433801613baf3cd64930b867f7b8f3eff2d675194fc1",
+    "discrete.kicad_sch": "f6dcecfedc47757715e7bd0beaa89edfb45258b9a3df6d91d6ae929a65fcbf50",
+    "voice_6.kicad_sch": "abe9ad1cc3e36ea5b18fab33e39410cf51ab6b4f33df032907d7d492e8fff426",
+    "control_logic.kicad_sch": "8d3c7f17808b7df08bc05d8474b1ae170e881fc3813f380da01f985e8e773fc6",
+    "controller.kicad_sch": "1372352253eac8c47004e18b96b9eacca18e3ce21507491620c2f103654f1271",
+    "hold_bank_2.kicad_sch": "469fc457f4dd2e1b5a42be7692beafd2ba7910e9deb25c57ea5bb2a69c57bc4a",
+    "vca_and_output.kicad_sch": "bfa969f42d8cef81d83a4cdd6ff603afec39ae211f8528ed878bf2f48c62deea",
+    "analog_power.kicad_sch": "b936cf0f0f1080bb42d9bb270aefa685319992f9922efbeb7286bc063e4ecdd6",
+    "voice_3.kicad_sch": "31ca4663508680fb25100f5dee4f3ee82b83e302f882cee30f929524d95f8520",
+    "voice_5.kicad_sch": "93451dc80962404e18dc38994f543432ab67f5b95006b278f37df61da38e80c8",
+    "dac_reference.kicad_sch": "bc6a55af5b00c4f7d518daa99d264dade649cd9d1250c1359c60b9f9a466cdb4",
+    "voice_2.kicad_sch": "82cfa9e21e1eb83926018b83a4213db9ea1cec465a7fa8e6518b4cf6cdaf4a95",
+    "front_interfaces.kicad_sch": "ab9060fd85597e6d296a6d5071b0ce4c295a90260830594e69fbce1733609ce4",
+    "voice_4.kicad_sch": "d7308a338c4a315f23f08dcdae1f6293aa16d7175ed67f95468b909e961dd6ea",
+    "panel_controls.kicad_sch": "c4451223143ddd0ce027baa24bdf1af1907b62c20d9511e82d6b5d9a5a024c3b"
+  },
+  "archive_sha256": "b5043e6b1f4f0c8cbda1b7d2f78e08758d38c400c98b70760049ca2b6425a228",
+  "files": {
+    "discrete-In1_Cu.g1": "d5d0cc358e8c22a37cf7c25df2616fac471fe714f4949cf47f6f8f6a4a8fe68f",
+    "discrete-PTH.drl": "7829e0713fcaa1a8884422cf0aba158f4879b5cfc5f3c2523d3d5c5cbf5d0145",
+    "discrete-B_Mask.gbs": "79ea6f101a24ba0b3072f73050315fef277142fd57bb0779a8e5e30fed53159a",
+    "discrete-Edge_Cuts.gm1": "4c327b1a200cb38cf066a3c41098879650fa1007c2dd91f5dcca238fcab170d2",
+    "discrete-NPTH.drl": "9bebe50c1f4c1c5c363bbc8a6a7b6dc1d0bd2c3bbb0baa57fc96fc66bd9630f2",
+    "discrete-B_Silkscreen.gbo": "94ea15daacfd984968a710c288bf61ccbd4478bc0b7fccbcef7dab4adcf48448",
+    "discrete-F_Cu.gtl": "e6a2a602f4feea0fffc3210f33298c0ddaab9c8343182e54fd674cac1dedaaa9",
+    "discrete-F_Silkscreen.gto": "0693d633f80d9571fad62ce75a1f672d85263b9aff83890e8a56c87ce474d153",
+    "discrete-job.gbrjob": "172c5bcdcf3ef03e977302bbcbd389ba0eacf2fac5bbc3784c45379c295e2907",
+    "discrete-B_Cu.gbl": "3c60a2eb3aeb1a00f290e2f2cbfadc25e7ab9a814fbea4d840b3f0fe7723cc02",
+    "discrete-F_Mask.gts": "7292c0c32dba683e7f2ea6b1ecf4e5c2227b16385ff79f797850acc17dad8979",
+    "discrete-In2_Cu.g2": "ea075df029b4b4f871be8a0fbef727f7a6b5589a217e496113b3102a101b43db"
+  },
+  "scope": "127 x 112 mm Eurorack electrical prototype: protected rack input, local 5V, isolated MIDI, stereo panel-audio headers and one front USB-C breakout harness. DRC/ERC/parity pass does not qualify analog performance, USB signal integrity, panel/harness fit or firmware. An initial RP2354A firmware target builds but is not hardware-validated."
+}

@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "input_word": 2202,
+  "target_hz": 440,
+  "note": "Trapezoidal transient aborted at 20.6775ms with timestep too small at vlow#branch. No valid complete frequency measurement; rerun with Gear2 required. Accuracy tolerances were not relaxed."
+}

@@ -1,0 +1,78 @@
+{
+  "pdk": "pdk/gf180mcu/ciel/gf180mcu/versions/f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7/gf180mcuD",
+  "note": "Ideal thresholds/bias; reset-assisted startup. No mismatch, DAC, extracted parasitics or calibration.",
+  "cases": [
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "control_current_a": 2.64e-08,
+      "frequency_hz": 471.5624277920032,
+      "min_v": 1.75466,
+      "max_v": 3.24347,
+      "supply_a": 5.55371e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "control_current_a": 5.28e-08,
+      "frequency_hz": 934.4047841524948,
+      "min_v": 1.75426,
+      "max_v": 3.2441,
+      "supply_a": 5.44851e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 27,
+      "control_current_a": 2.64e-08,
+      "frequency_hz": 475.1812816589529,
+      "min_v": 1.75462,
+      "max_v": 3.24167,
+      "supply_a": 0.000119382
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 27,
+      "control_current_a": 5.28e-08,
+      "frequency_hz": 942.5959091337543,
+      "min_v": 1.75484,
+      "max_v": 3.24168,
+      "supply_a": 0.000118761
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 27,
+      "control_current_a": 2.64e-08,
+      "frequency_hz": 468.9617655472549,
+      "min_v": 1.75434,
+      "max_v": 3.24454,
+      "supply_a": 2.53125e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 27,
+      "control_current_a": 5.28e-08,
+      "frequency_hz": 928.0311818477101,
+      "min_v": 1.75346,
+      "max_v": 3.24485,
+      "supply_a": 2.46748e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 0,
+      "control_current_a": 2.64e-08,
+      "frequency_hz": 473.1264193792581,
+      "min_v": 1.75466,
+      "max_v": 3.24345,
+      "supply_a": 5.24843e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 70,
+      "control_current_a": 2.64e-08,
+      "frequency_hz": 470.2142766458675,
+      "min_v": 1.75495,
+      "max_v": 3.24366,
+      "supply_a": 6.0462e-05
+    }
+  ]
+}

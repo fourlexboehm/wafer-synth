@@ -1,0 +1,20 @@
+Designator,Comment,Footprint
+J4,SWD GND SWCLK SWDIO 3V3,J4_PinHeader_1x04_P2.54mm_Vertical
+J10,Stereo line output L GND R,J10_PinHeader_1x03_P2.54mm_Vertical
+J11,KEYED custom +12 GND -12 +5 analog,J11_JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+RV1,PTV09A-4020F-B103 10k linear,RV1_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV2,PTV09A-4020F-B103 10k linear,RV2_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV3,PTV09A-4020F-B103 10k linear,RV3_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV4,PTV09A-4020F-B103 10k linear,RV4_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV5,PTV09A-4020F-B103 10k linear,RV5_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV6,PTV09A-4020F-B103 10k linear,RV6_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV7,PTV09A-4020F-B103 10k linear,RV7_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV8,PTV09A-4020F-B103 10k linear,RV8_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV9,PTV09A-4020F-B103 10k linear,RV9_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV10,PTV09A-4020F-B103 10k linear,RV10_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV11,PTV09A-4020F-B103 10k linear,RV11_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV12,PTV09A-4020F-B103 10k linear,RV12_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV13,PTV09A-4020F-B103 10k linear,RV13_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV14,PTV09A-4020F-B103 10k linear,RV14_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV15,PTV09A-4020F-B103 10k linear,RV15_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV16,PTV09A-4020F-B103 10k linear,RV16_Potentiometer_Bourns_PTV09A-1_Single_Vertical

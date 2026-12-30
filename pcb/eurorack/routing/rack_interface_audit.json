@@ -1,0 +1,14 @@
+{
+  "local_5V_feedback_extremes": [
+    4.787184615384617,
+    5.132766966966967
+  ],
+  "rack_power": "10-pin keyed input; six grounds; separately fused and Schottky-protected +/-12V",
+  "local_5V_nominal": 4.95872,
+  "rack_5V_needed": false,
+  "usb_power_used": false,
+  "usb_vbus_sense": "GPIO24 active low via Q2; no direct VBUS-to-MCU connection",
+  "midi": "TRS Type A isolated input, GPIO25 UART1 RX",
+  "audio": "Existing AC-coupled line-level stereo outputs to separate panel TS jacks",
+  "scope": "Connectivity/package checks only; firmware, load/thermal/noise, USB signal integrity and panel/harness fit require hardware validation."
+}

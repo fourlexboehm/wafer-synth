@@ -1,0 +1,12 @@
+generated/*.txt
+generated/*.ext
+banks/*.txt
+banks/*.ext
+selectors/*.txt
+selectors/*.ext
+selectors_bbm/*.txt
+selectors_bbm/*.ext
+selectors_bbm/*.vvp
+images/geometry.json
+vca/*.txt
+vca/*.ext

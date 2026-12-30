@@ -1,0 +1,13 @@
+{
+  "source": "J3 A6/A7 to U1 52/51, excluding resistor body length",
+  "dp_length_mm": 35.81452185629063,
+  "dm_length_mm": 35.814521856290625,
+  "width_mm": 0.16,
+  "main_pair_center_spacing_mm": 0.4,
+  "stackup": "JLC04161H-3313, 1.6 mm nominal, 1 oz outer / 0.5 oz inner copper",
+  "calculator_target_ohm": 90,
+  "calculator_spacing_mm": 0.24,
+  "calculator_width_mm": 0.161,
+  "calculator_source": "https://jlcpcb.com/pcb-impedance-calculator/",
+  "note": "Main pair uses 0.16 mm width; pin breakouts, a short matching meander and USB-C orientation ties depart from ideal coupling. Vendor confirmation of 90 ohm +/-10% and prototype USB testing remain required."
+}

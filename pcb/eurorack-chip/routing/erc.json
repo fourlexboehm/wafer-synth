@@ -1,0 +1,59 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-26T17:28:10+1030",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d",
+            "violations": []
+        },
+        {
+            "path": "/controller/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/52ed6fc9-fc6d-5b48-9255-46ae47fcee31",
+            "violations": []
+        },
+        {
+            "path": "/analog_power/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/3a291e31-5761-5b71-b817-85329a204d5c",
+            "violations": []
+        },
+        {
+            "path": "/panel_controls/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/692ea4ff-2000-5822-8ef6-3d3a4c5445a4",
+            "violations": []
+        },
+        {
+            "path": "/rack_power/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/0b261081-556c-5a6d-b65d-2d96d2f691c8",
+            "violations": []
+        },
+        {
+            "path": "/front_interfaces/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/a72cfb83-2cb9-5662-8563-0a4434bb901d",
+            "violations": []
+        },
+        {
+            "path": "/chip_interface/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/42850fbe-be66-5134-9a26-b033f33ec1c2",
+            "violations": []
+        },
+        {
+            "path": "/chip_reference/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/4a6efc9c-23ee-5bee-9fa2-ff84a7ed8122",
+            "violations": []
+        },
+        {
+            "path": "/chip_audio/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/e20f5d98-4473-572f-be87-d23922e395da",
+            "violations": []
+        },
+        {
+            "path": "/chip_test/",
+            "uuid_path": "/77756296-54ab-5171-a2f5-6c9be5bd709d/ddb95e23-6a53-54a1-ad06-4588ad4d4267",
+            "violations": []
+        }
+    ],
+    "source": "wafersynth.kicad_sch"
+}

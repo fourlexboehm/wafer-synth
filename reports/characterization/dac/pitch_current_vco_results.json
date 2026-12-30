@@ -1,0 +1,34 @@
+{
+  "note": "Physical ladder/current regulator/cascode reduction/eight switched octave branches including inactive devices. Ideal supply/reference, amplifier bias, digital rails and threshold references; TT27, no mismatch/noise/PEX, no calibrated tuning claim. Static one-hot/fine inputs mapped by host; on-chip pitch decoder not integrated.",
+  "vco": true,
+  "cases": [
+    {
+      "note": 69,
+      "octave": 3,
+      "fine": 2793,
+      "desired_hz": 440.0,
+      "charge_a": 2.64871e-08,
+      "discharge_a": 2.648104e-08,
+      "ideal_needed_a": 2.6399999999999998e-08,
+      "dac_v": 1.70823,
+      "summed_v": 2.104115,
+      "frequency_hz": 444.6054904332014,
+      "triangle_pp_v": 1.48919,
+      "raw_pitch_error_cents": 18.0266886792396
+    },
+    {
+      "note": 72,
+      "octave": 4,
+      "fine": 0,
+      "desired_hz": 523.2511306011972,
+      "charge_a": 3.16872e-08,
+      "discharge_a": 3.16808e-08,
+      "ideal_needed_a": 3.1395067836071834e-08,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622,
+      "frequency_hz": 531.8116429522992,
+      "triangle_pp_v": 1.48944,
+      "raw_pitch_error_cents": 28.094206456710634
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "pdk": "pdk/gf180mcu/ciel/gf180mcu/versions/f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7/gf180mcuD",
+  "device_models": "6V MOS; typical 2fF M4/M5 MIM",
+  "note": "Ideal bias source. No mismatch, layout, DAC, buffer or calibration.",
+  "small_signal": [
+    {
+      "corner": "typical",
+      "temperature_c": 0,
+      "bias_a": 2e-10,
+      "pole_hz": 29.2864456,
+      "dc_gain": 0.995570067,
+      "dc_output_v": 2.506794,
+      "supply_a": 4.30383e-10,
+      "noise_20_20k_vrms": 2.282089103396997e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 0,
+      "bias_a": 2e-09,
+      "pole_hz": 271.227258,
+      "dc_gain": 0.99670443,
+      "dc_output_v": 2.50575,
+      "supply_a": 4.17154e-09,
+      "noise_20_20k_vrms": 3.013845004312491e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 0,
+      "bias_a": 2e-08,
+      "pole_hz": 2417.31548,
+      "dc_gain": 0.996604574,
+      "dc_output_v": 2.505622,
+      "supply_a": 4.1095e-08,
+      "noise_20_20k_vrms": 3.181623407804359e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 0,
+      "bias_a": 2e-07,
+      "pole_hz": 20733.2157,
+      "dc_gain": 0.99663618,
+      "dc_output_v": 2.505198,
+      "supply_a": 4.04524e-07,
+      "noise_20_20k_vrms": 2.8163943529941573e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-10,
+      "pole_hz": 27.1227258,
+      "dc_gain": 0.995297594,
+      "dc_output_v": 2.50727,
+      "supply_a": 4.3079e-10,
+      "noise_20_20k_vrms": 2.3385160684253227e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-09,
+      "pole_hz": 251.188643,
+      "dc_gain": 0.996605058,
+      "dc_output_v": 2.506103,
+      "supply_a": 4.17303e-09,
+      "noise_20_20k_vrms": 3.1466198747156916e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-08,
+      "pole_hz": 2238.72114,
+      "dc_gain": 0.99652991,
+      "dc_output_v": 2.505877,
+      "supply_a": 4.11092e-08,
+      "noise_20_20k_vrms": 3.3251899238361864e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-07,
+      "pole_hz": 19201.4194,
+      "dc_gain": 0.996596311,
+      "dc_output_v": 2.505348,
+      "supply_a": 4.04652e-07,
+      "noise_20_20k_vrms": 2.930503989066999e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 70,
+      "bias_a": 2e-10,
+      "pole_hz": 24.1731548,
+      "dc_gain": 0.994853155,
+      "dc_output_v": 2.508047,
+      "supply_a": 4.31505e-10,
+      "noise_20_20k_vrms": 2.4145044478551247e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 70,
+      "bias_a": 2e-09,
+      "pole_hz": 223.872114,
+      "dc_gain": 0.996465916,
+      "dc_output_v": 2.50652,
+      "supply_a": 4.17565e-09,
+      "noise_20_20k_vrms": 3.3467096612101914e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 70,
+      "bias_a": 2e-08,
+      "pole_hz": 1995.26231,
+      "dc_gain": 0.996415115,
+      "dc_output_v": 2.506225,
+      "supply_a": 4.11316e-08,
+      "noise_20_20k_vrms": 3.546838643412948e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 70,
+      "bias_a": 2e-07,
+      "pole_hz": 17113.283,
+      "dc_gain": 0.996515039,
+      "dc_output_v": 2.505631,
+      "supply_a": 4.04844e-07,
+      "noise_20_20k_vrms": 3.1193449435843086e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 0,
+      "bias_a": 2e-10,
+      "pole_hz": 30.4321989,
+      "dc_gain": 0.995697454,
+      "dc_output_v": 2.50715,
+      "supply_a": 4.35659e-10,
+      "noise_20_20k_vrms": 2.28042379460983e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 0,
+      "bias_a": 2e-09,
+      "pole_hz": 281.838293,
+      "dc_gain": 0.996771478,
+      "dc_output_v": 2.506043,
+      "supply_a": 4.21759e-09,
+      "noise_20_20k_vrms": 2.966913528144901e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 0,
+      "bias_a": 2e-08,
+      "pole_hz": 2511.88643,
+      "dc_gain": 0.996669518,
+      "dc_output_v": 2.505971,
+      "supply_a": 4.14821e-08,
+      "noise_20_20k_vrms": 3.1059787157744485e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 0,
+      "bias_a": 2e-07,
+      "pole_hz": 20733.2157,
+      "dc_gain": 0.996663,
+      "dc_output_v": 2.505666,
+      "supply_a": 4.06755e-07,
+      "noise_20_20k_vrms": 2.6983023512342605e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 27,
+      "bias_a": 2e-10,
+      "pole_hz": 28.1838293,
+      "dc_gain": 0.995432889,
+      "dc_output_v": 2.507648,
+      "supply_a": 4.35798e-10,
+      "noise_20_20k_vrms": 2.3384324663137844e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 27,
+      "bias_a": 2e-09,
+      "pole_hz": 261.015722,
+      "dc_gain": 0.996675218,
+      "dc_output_v": 2.506366,
+      "supply_a": 4.21604e-09,
+      "noise_20_20k_vrms": 3.098994935209013e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 27,
+      "bias_a": 2e-08,
+      "pole_hz": 2326.30507,
+      "dc_gain": 0.996595542,
+      "dc_output_v": 2.506219,
+      "supply_a": 4.14719e-08,
+      "noise_20_20k_vrms": 3.2479111876808096e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 27,
+      "bias_a": 2e-07,
+      "pole_hz": 19952.6231,
+      "dc_gain": 0.996624002,
+      "dc_output_v": 2.505785,
+      "supply_a": 4.0677e-07,
+      "noise_20_20k_vrms": 2.81116451016809e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 70,
+      "bias_a": 2e-10,
+      "pole_hz": 25.1188643,
+      "dc_gain": 0.995003569,
+      "dc_output_v": 2.508454,
+      "supply_a": 4.36383e-10,
+      "noise_20_20k_vrms": 2.417553475426454e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 70,
+      "bias_a": 2e-09,
+      "pole_hz": 232.630507,
+      "dc_gain": 0.99652703,
+      "dc_output_v": 2.50689,
+      "supply_a": 4.21525e-09,
+      "noise_20_20k_vrms": 3.296979500667391e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 70,
+      "bias_a": 2e-08,
+      "pole_hz": 2073.32157,
+      "dc_gain": 0.996475266,
+      "dc_output_v": 2.506636,
+      "supply_a": 4.14643e-08,
+      "noise_20_20k_vrms": 3.467400172189245e-05
+    },
+    {
+      "corner": "ff",
+      "temperature_c": 70,
+      "bias_a": 2e-07,
+      "pole_hz": 17782.7941,
+      "dc_gain": 0.996541331,
+      "dc_output_v": 2.50608,
+      "supply_a": 4.06824e-07,
+      "noise_20_20k_vrms": 2.997898058586308e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 0,
+      "bias_a": 2e-10,
+      "pole_hz": 28.1838293,
+      "dc_gain": 0.9954443,
+      "dc_output_v": 2.506448,
+      "supply_a": 4.25727e-10,
+      "noise_20_20k_vrms": 2.2845030761929224e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 0,
+      "bias_a": 2e-09,
+      "pole_hz": 261.015722,
+      "dc_gain": 0.996648777,
+      "dc_output_v": 2.505369,
+      "supply_a": 4.13079e-09,
+      "noise_20_20k_vrms": 3.060731483460598e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 0,
+      "bias_a": 2e-08,
+      "pole_hz": 2326.30507,
+      "dc_gain": 0.996546336,
+      "dc_output_v": 2.505241,
+      "supply_a": 4.07561e-08,
+      "noise_20_20k_vrms": 3.253857338431497e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 0,
+      "bias_a": 2e-07,
+      "pole_hz": 19952.6231,
+      "dc_gain": 0.996621038,
+      "dc_output_v": 2.504753,
+      "supply_a": 4.02616e-07,
+      "noise_20_20k_vrms": 2.92178791833018e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 27,
+      "bias_a": 2e-10,
+      "pole_hz": 26.1015722,
+      "dc_gain": 0.995163267,
+      "dc_output_v": 2.506923,
+      "supply_a": 4.26415e-10,
+      "noise_20_20k_vrms": 2.3396575877098433e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 27,
+      "bias_a": 2e-09,
+      "pole_hz": 241.731548,
+      "dc_gain": 0.996553452,
+      "dc_output_v": 2.505671,
+      "supply_a": 4.13511e-09,
+      "noise_20_20k_vrms": 3.1949171216361756e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 27,
+      "bias_a": 2e-08,
+      "pole_hz": 2154.43469,
+      "dc_gain": 0.996475544,
+      "dc_output_v": 2.505455,
+      "supply_a": 4.07918e-08,
+      "noise_20_20k_vrms": 3.398440761645147e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 27,
+      "bias_a": 2e-07,
+      "pole_hz": 18478.498,
+      "dc_gain": 0.996580618,
+      "dc_output_v": 2.504935,
+      "supply_a": 4.02841e-07,
+      "noise_20_20k_vrms": 3.0372362052412678e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 70,
+      "bias_a": 2e-10,
+      "pole_hz": 23.2630507,
+      "dc_gain": 0.994708026,
+      "dc_output_v": 2.50765,
+      "supply_a": 4.27446e-10,
+      "noise_20_20k_vrms": 2.413554126305281e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 70,
+      "bias_a": 2e-09,
+      "pole_hz": 215.443469,
+      "dc_gain": 0.996409383,
+      "dc_output_v": 2.506147,
+      "supply_a": 4.14119e-09,
+      "noise_20_20k_vrms": 3.395635154611652e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 70,
+      "bias_a": 2e-08,
+      "pole_hz": 1920.14194,
+      "dc_gain": 0.996358733,
+      "dc_output_v": 2.505841,
+      "supply_a": 4.08414e-08,
+      "noise_20_20k_vrms": 3.622537837628702e-05
+    },
+    {
+      "corner": "ss",
+      "temperature_c": 70,
+      "bias_a": 2e-07,
+      "pole_hz": 16468.9787,
+      "dc_gain": 0.996503256,
+      "dc_output_v": 2.50517,
+      "supply_a": 4.03155e-07,
+      "noise_20_20k_vrms": 3.2283416896134025e-05
+    }
+  ],
+  "large_signal": [
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-09,
+      "pole_hz": 251.188643,
+      "dc_gain": 0.996605058,
+      "dc_output_v": 2.506103,
+      "supply_a": 4.17303e-09,
+      "noise_20_20k_vrms": 3.1466198747156916e-05,
+      "input_peak_v": 0.01,
+      "fundamental_peak_v": 0.004405112716166749,
+      "thd_2_to_5": 0.0005959121854246223
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-09,
+      "pole_hz": 251.188643,
+      "dc_gain": 0.996605058,
+      "dc_output_v": 2.506103,
+      "supply_a": 4.17303e-09,
+      "noise_20_20k_vrms": 3.1466198747156916e-05,
+      "input_peak_v": 0.1,
+      "fundamental_peak_v": 0.03346027283715548,
+      "thd_2_to_5": 0.03440248609998317
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-09,
+      "pole_hz": 251.188643,
+      "dc_gain": 0.996605058,
+      "dc_output_v": 2.506103,
+      "supply_a": 4.17303e-09,
+      "noise_20_20k_vrms": 3.1466198747156916e-05,
+      "input_peak_v": 0.6,
+      "fundamental_peak_v": 0.04457491687986362,
+      "thd_2_to_5": 0.11171782394449112
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-08,
+      "pole_hz": 2238.72114,
+      "dc_gain": 0.99652991,
+      "dc_output_v": 2.505877,
+      "supply_a": 4.11092e-08,
+      "noise_20_20k_vrms": 3.3251899238361864e-05,
+      "input_peak_v": 0.01,
+      "fundamental_peak_v": 0.009722281084564263,
+      "thd_2_to_5": 7.814596826242172e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-08,
+      "pole_hz": 2238.72114,
+      "dc_gain": 0.99652991,
+      "dc_output_v": 2.505877,
+      "supply_a": 4.11092e-08,
+      "noise_20_20k_vrms": 3.3251899238361864e-05,
+      "input_peak_v": 0.1,
+      "fundamental_peak_v": 0.09712715473407665,
+      "thd_2_to_5": 0.00148768231951309
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 2e-08,
+      "pole_hz": 2238.72114,
+      "dc_gain": 0.99652991,
+      "dc_output_v": 2.505877,
+      "supply_a": 4.11092e-08,
+      "noise_20_20k_vrms": 3.3251899238361864e-05,
+      "input_peak_v": 0.6,
+      "fundamental_peak_v": 0.4243062916093401,
+      "thd_2_to_5": 0.09793391565352735
+    }
+  ]
+}

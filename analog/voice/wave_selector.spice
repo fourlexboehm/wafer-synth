@@ -1,0 +1,30 @@
+* Transistor/resistor triangle, saw, pulse and mute selector.
+* Triangle input is buffered before any resistor loading. With saw (w1)
+* selected the VCO itself resets its ramp, so the saw is the same buffer.
+.subckt voice_tgate a b en en_n vdd vss
+Xn a en b vss nfet_06v0 w=4u l=.7u
+Xp a en_n b vdd pfet_06v0 w=8u l=.7u
+.ends voice_tgate
+.subckt voice_wave_selector tri q wave ref ibuf vdd vss w0 w0n w1 w1n w2 w2n w3 w3n
+* Two-stage buffer: the single-stage follower's open-loop gain was too low
+* to hold the triangle shape into the selector load. cc_side=60 is stable
+* without a load cap; at 30 it rang ~0.15 V past the thresholds.
+Xtri tri tri_buf tri_buf ibuf vdd vss ota_voice_amp in_m=2 out_m=6 cc_side=60
+* Pulse divider: 0.3*q + 0.7*ref, nominally 1.75..3.25 V.
+Xpq0 q pq1 vss voice_res_unit
+Xpq1 pq1 pq2 vss voice_res_unit
+Xpq2 pq2 pq3 vss voice_res_unit
+Xpq3 pq3 pq4 vss voice_res_unit
+Xpq4 pq4 pq5 vss voice_res_unit
+Xpq5 pq5 pq6 vss voice_res_unit
+Xpq6 pq6 pulse vss voice_res_unit
+Xpr0 pulse pr1 vss voice_res_unit
+Xpr1 pr1 pr2 vss voice_res_unit
+Xpr2 pr2 ref vss voice_res_unit
+Xsel0 tri_buf selected w0 w0n vdd vss voice_tgate
+Xsel1 tri_buf selected w1 w1n vdd vss voice_tgate
+Xsel2 pulse selected w2 w2n vdd vss voice_tgate
+Xsel3 ref selected w3 w3n vdd vss voice_tgate
+Xout selected wave wave ibuf vdd vss ota_voice_buffer
+Xcout wave vss cap_mim_2f0_m4m5_noshield c_length=100u c_width=100u
+.ends voice_wave_selector

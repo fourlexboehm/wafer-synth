@@ -1,0 +1,127 @@
+{
+  "note": "Ideal equations and deterministic quantization only. No silicon accuracy, noise, mismatch or area claims.",
+  "range_midi": [
+    24,
+    120
+  ],
+  "timing_capacitance_f": 2e-11,
+  "triangle_swing_v": 1.5,
+  "current_range_a": [
+    1.9621917397544896e-09,
+    5.023210853771493e-07
+  ],
+  "current_q7_5_step_cents": 3.125,
+  "current_q7_5_max_rounding_error_cents": 1.5625,
+  "architectures": [
+    {
+      "architecture": "full_range_linear_current",
+      "bits": 12,
+      "max_quantization_error_cents": 52.734375000000334,
+      "bottom_adjacent_step_cents": 104.58233891409841
+    },
+    {
+      "architecture": "log_pitch_word",
+      "bits": 12,
+      "adjacent_step_cents": 2.3443223443223444,
+      "max_quantization_error_cents": 1.1721611721611722
+    },
+    {
+      "architecture": "full_range_linear_current",
+      "bits": 14,
+      "max_quantization_error_cents": 13.281249999999904,
+      "bottom_adjacent_step_cents": 26.73895147825783
+    },
+    {
+      "architecture": "log_pitch_word",
+      "bits": 14,
+      "adjacent_step_cents": 0.5859732649697857,
+      "max_quantization_error_cents": 0.2929866324848929
+    },
+    {
+      "architecture": "full_range_linear_current",
+      "bits": 16,
+      "max_quantization_error_cents": 3.3002368512072144,
+      "bottom_adjacent_step_cents": 6.723247475251193
+    },
+    {
+      "architecture": "log_pitch_word",
+      "bits": 16,
+      "adjacent_step_cents": 0.14648661020828566,
+      "max_quantization_error_cents": 0.07324330510414283
+    },
+    {
+      "architecture": "octave_plus_linear_fine_current",
+      "coarse_bits": 3,
+      "fine_bits": 9,
+      "total_control_bits": 12,
+      "max_quantization_error_cents": 1.6845166033192012,
+      "bottom_adjacent_step_cents": 3.384622874854299
+    },
+    {
+      "architecture": "octave_plus_linear_fine_current",
+      "coarse_bits": 3,
+      "fine_bits": 11,
+      "total_control_bits": 14,
+      "max_quantization_error_cents": 0.4148080967956659,
+      "bottom_adjacent_step_cents": 0.8455355719071992
+    },
+    {
+      "architecture": "octave_plus_linear_fine_current",
+      "coarse_bits": 3,
+      "fine_bits": 12,
+      "total_control_bits": 15,
+      "max_quantization_error_cents": 0.20801785100876874,
+      "bottom_adjacent_step_cents": 0.42271616595482414
+    }
+  ],
+  "one_cent_sensitivity": [
+    {
+      "note": 24,
+      "frequency_hz": 32.70319566257483,
+      "ideal_current_a": 1.9621917397544896e-09,
+      "one_cent_current_error_a": 1.1337337970787469e-12
+    },
+    {
+      "note": 36,
+      "frequency_hz": 65.40639132514966,
+      "ideal_current_a": 3.924383479508979e-09,
+      "one_cent_current_error_a": 2.2674675941574937e-12
+    },
+    {
+      "note": 69,
+      "frequency_hz": 440.0,
+      "ideal_current_a": 2.6399999999999998e-08,
+      "one_cent_current_error_a": 1.5253642973048008e-11
+    },
+    {
+      "note": 96,
+      "frequency_hz": 2093.004522404789,
+      "ideal_current_a": 1.2558027134428734e-07,
+      "one_cent_current_error_a": 7.25589630130398e-11
+    },
+    {
+      "note": 120,
+      "frequency_hz": 8372.018089619156,
+      "ideal_current_a": 5.023210853771493e-07,
+      "one_cent_current_error_a": 2.902358520521592e-10
+    }
+  ],
+  "assumed_additive_current_errors": [
+    {
+      "offset_a": 1e-12,
+      "bottom_pitch_error_cents": 0.882071316372357,
+      "top_pitch_error_cents": 0.0034464655700815307
+    },
+    {
+      "offset_a": 1e-11,
+      "bottom_pitch_error_cents": 8.800554323913454,
+      "top_pitch_error_cents": 0.034464346955224684
+    },
+    {
+      "offset_a": 1e-10,
+      "bottom_pitch_error_cents": 86.05494512880983,
+      "top_pitch_error_cents": 0.34461259916717984
+    }
+  ],
+  "one_cent_relative_current_error": 0.0005777895065548488
+}

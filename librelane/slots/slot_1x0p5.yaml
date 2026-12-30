@@ -1,0 +1,105 @@
+# Floorplanning
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 3932, 2531]
+CORE_AREA: [442, 442, 3490, 2089]
+
+VERILOG_DEFINES: ["SLOT_1X0P5"]
+
+# Specify the pad instances for the padring
+PAD_SOUTH: [
+    "bidir\\[20\\].io.pad",
+    "bidir\\[22\\].io.pad",
+    "bidir\\[0\\].io.pad",
+    "bidir\\[1\\].io.pad",
+
+    "dvss_pads\\[0\\].pad",
+    "dvdd_pads\\[0\\].pad",
+
+    "bidir\\[2\\].io.pad",
+    "bidir\\[3\\].io.pad",
+    "bidir\\[4\\].io.pad",
+    "bidir\\[5\\].io.pad",
+    "bidir\\[6\\].io.pad",
+    "bidir\\[7\\].io.pad",
+    "bidir\\[8\\].io.pad",
+    "bidir\\[9\\].io.pad",
+    "bidir\\[10\\].io.pad",
+    "bidir\\[11\\].io.pad",
+    "bidir\\[12\\].io.pad",
+    "bidir\\[13\\].io.pad",
+
+    "dvss_pads\\[1\\].pad",
+    "dvdd_pads\\[1\\].pad",
+
+    "bidir\\[14\\].io.pad",
+    "bidir\\[15\\].io.pad",
+    "bidir\\[16\\].io.pad",
+    "bidir\\[17\\].io.pad"
+]
+
+PAD_EAST: [
+    "dvss_pads\\[2\\].pad",
+    "dvdd_pads\\[2\\].pad",
+
+    "bidir\\[18\\].io.pad",
+    "bidir\\[19\\].io.pad",
+    rst_n_pad,
+    "bidir\\[21\\].io.pad",
+    clk_pad,
+    "bidir\\[23\\].io.pad",
+    "bidir\\[24\\].io.pad",
+    "bidir\\[25\\].io.pad",
+
+    "dvss_pads\\[3\\].pad",
+    "dvdd_pads\\[3\\].pad"
+]
+
+PAD_NORTH: [
+    "bidir\\[45\\].io.pad",
+    "bidir\\[44\\].io.pad",
+    "bidir\\[43\\].io.pad",
+    "bidir\\[42\\].io.pad",
+
+    "dvss_pads\\[5\\].pad",
+    "dvdd_pads\\[5\\].pad",
+
+    "bidir\\[41\\].io.pad",
+    "bidir\\[40\\].io.pad",
+    "bidir\\[39\\].io.pad",
+    "bidir\\[38\\].io.pad",
+    "bidir\\[37\\].io.pad",
+    "bidir\\[36\\].io.pad",
+    "bidir\\[35\\].io.pad",
+    "bidir\\[34\\].io.pad",
+    "bidir\\[33\\].io.pad",
+    "bidir\\[32\\].io.pad",
+    "bidir\\[31\\].io.pad",
+    "bidir\\[30\\].io.pad",
+
+    "dvss_pads\\[4\\].pad",
+    "dvdd_pads\\[4\\].pad",
+
+    "bidir\\[29\\].io.pad",
+    "bidir\\[28\\].io.pad",
+    "bidir\\[27\\].io.pad",
+    "bidir\\[26\\].io.pad"
+]
+
+
+PAD_WEST: [
+    "vss_pads\\[0\\].pad",
+    "vdd_pads\\[0\\].pad",
+
+    "inputs\\[3\\].pad",
+    "inputs\\[2\\].pad",
+    "inputs\\[1\\].pad",
+    "inputs\\[0\\].pad",
+
+    "analog\\[3\\].pad",
+    "analog\\[2\\].pad",
+    "analog\\[1\\].pad",
+    "analog\\[0\\].pad",
+
+    "dvss_pads\\[6\\].pad",
+    "dvdd_pads\\[6\\].pad"
+]

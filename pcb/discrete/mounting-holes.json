@@ -1,0 +1,58 @@
+{
+  "board_mm": [
+    190,
+    190
+  ],
+  "mounts": [
+    {
+      "reference": "H452",
+      "center_mm": [
+        4,
+        24
+      ],
+      "drill_mm": 3.2
+    },
+    {
+      "reference": "H453",
+      "center_mm": [
+        186,
+        8
+      ],
+      "drill_mm": 3.2
+    },
+    {
+      "reference": "H454",
+      "center_mm": [
+        4,
+        186
+      ],
+      "drill_mm": 3.2
+    },
+    {
+      "reference": "H455",
+      "center_mm": [
+        186,
+        186
+      ],
+      "drill_mm": 3.2
+    },
+    {
+      "reference": "MH5",
+      "center_mm": [
+        4,
+        95
+      ],
+      "drill_mm": 3.2
+    },
+    {
+      "reference": "MH6",
+      "center_mm": [
+        186,
+        120
+      ],
+      "drill_mm": 3.2
+    }
+  ],
+  "hardware": "M3 insulating standoffs/washer system; keep body diameter <=6mm. Length must be chosen from actual pot/panel stack.",
+  "status": "Full-board support pattern; enclosure/panel stack and pot-tab fit require dry fit."
+}

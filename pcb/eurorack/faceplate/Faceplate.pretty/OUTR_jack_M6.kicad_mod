@@ -1,0 +1,63 @@
+(footprint "OUTR_jack_M6"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "OUTR"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0e0a5f72-74e4-40f4-8f4b-10508d0edfac")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "jack_M6"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "531e8509-9779-48cc-bb89-77034c7d587a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f7f89a1-c095-4f45-b86d-972c71f7b297")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e11131ac-e18b-458f-9747-6afd806aef2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 6.2 6.2)
+		(drill 6.2)
+		(layers "*.Cu")
+		(uuid "d58a19a7-6daf-460e-bd90-00b1a48dc90d")
+	)
+	(embedded_fonts no)
+)

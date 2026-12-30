@@ -1,0 +1,20 @@
+wafer-synth
+Copyright 2026 Alex Boehm
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project includes or adapts third-party material, each under its own terms:
+
+- src/chip_top.sv, librelane/slots/, scripts/padring.py and
+  third_party/wafer-space/ip/ (ID, logo and marker cells) come from the
+  wafer.space GF180MCU project template. Apache-2.0, copyright the Project
+  Template Contributors and Leo Moser.
+- librelane/pdn/pdn_cfg.tcl is adapted from LibreLane / OpenLane.
+  Apache-2.0, copyright LibreLane Contributors and Efabless Corporation.
+- pcb/kicad/reference/ holds wafer.space chip-on-board reference PCBs.
+  Apache-2.0; see pcb/kicad/reference/NOTICE.md.
+- KiCad projects bundle standard footprints from the KiCad 9 libraries,
+  distributed under CC-BY-SA 4.0 with an exception permitting their use in
+  circuit and PCB designs: https://www.kicad.org/libraries/license/
+
+The GF180MCU PDK is not included; `make clone-pdk` fetches it separately.

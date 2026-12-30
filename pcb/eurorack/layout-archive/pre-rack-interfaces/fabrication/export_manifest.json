@@ -1,0 +1,37 @@
+{
+  "board_sha256": "0e1200a3e38d1d6fb9c4cebbc93acd55e62cae0c7ce2771fb6dddcece1ac80b7",
+  "schematic_sha256": {
+    "hold_bank_0.kicad_sch": "6965d9bca29dcf82c12d8beed0561440038c4a2ef5d5dabd4cbd31fd290c1cd0",
+    "voice_1.kicad_sch": "9c1e58d8cdd1ea78cfd949bfb1fd32bf6c0e0648a243369e62295212ca1084fc",
+    "hold_bank_1.kicad_sch": "e702cb4f072593e11832433801613baf3cd64930b867f7b8f3eff2d675194fc1",
+    "discrete.kicad_sch": "3781432316339521d37545000ac003e7546aecc8508c487697469855a282e911",
+    "voice_6.kicad_sch": "54d5ef03aa5b6c3a14376fb1d5acb87a89e543d018b8caad5c07ba432493a33f",
+    "control_logic.kicad_sch": "8d3c7f17808b7df08bc05d8474b1ae170e881fc3813f380da01f985e8e773fc6",
+    "controller.kicad_sch": "85a24b4f42bc4cbe89e02a77c9a925ee16ea2644cd6525c19a37dfef65d787d2",
+    "hold_bank_2.kicad_sch": "469fc457f4dd2e1b5a42be7692beafd2ba7910e9deb25c57ea5bb2a69c57bc4a",
+    "vca_and_output.kicad_sch": "052852eddd71f1ef363e01176a54a58030250ee27906ca86bb2c2d952d39ff9f",
+    "analog_power.kicad_sch": "1eb09d35d09ae1633e267e8779c3ad7a76048fa3431933dffc19daad3b33b1c5",
+    "voice_3.kicad_sch": "62a222c5a85e69f3f36174d66a0cdfec55fd0174cbb780f8d9501daf75b60dd3",
+    "voice_5.kicad_sch": "2e32a31dda3a64277c56ac9f8ca6d52749d52da56e719412826226dc4313d25e",
+    "dac_reference.kicad_sch": "dc7242925f39e49cafc6891a2aa313b431f0baa26708ce71f96637343941f6cc",
+    "voice_2.kicad_sch": "86df4443a4ec61e6b1a8a45fb152908340543bb144dfd87fefcddadd5f75ceaa",
+    "voice_4.kicad_sch": "9189162c84b243fed451264cedf5144e32dbba940ff3caa88b382c7b04f8b4ed",
+    "panel_controls.kicad_sch": "c4451223143ddd0ce027baa24bdf1af1907b62c20d9511e82d6b5d9a5a024c3b"
+  },
+  "archive_sha256": "bfd68a8c702cd1626a52d00893bf1cbf4849668bf70542492ea611670f4f2179",
+  "files": {
+    "discrete-In1_Cu.g1": "9887c7dbc24b9730631c4c65aa3297aa8877ec1bcc1c3fe21123acb4f50939d1",
+    "discrete-PTH.drl": "c26601de96c988005d2d7ec439eb602dc2f5058f48f2c954bfe7872f9c9ba03a",
+    "discrete-B_Mask.gbs": "6b1e0d174b7b8c4ed69f713cff14edd8cb02cea55e681b1ea9f39a050de80ba4",
+    "discrete-Edge_Cuts.gm1": "7acc593ec2c0a6d0981ff2da12d77bb8200994bdeda1ab63d08af9c5bda28582",
+    "discrete-NPTH.drl": "2cca300d4510445182d27288dbd42d96b0efe45036176bb2b0f0ab8023a73875",
+    "discrete-B_Silkscreen.gbo": "55e87c5e1c5d945a789cd947f06f87f804bbfb94ee5fa68c73e802fbb133efe5",
+    "discrete-F_Cu.gtl": "b0c3c1ecc572778762c206545ab9e05a61858671154b9981f797f7b35da97a05",
+    "discrete-F_Silkscreen.gto": "3d9d1466cd3a7f0a24da5d862a17fa476ba045b1d3f3decea7c379df7a306401",
+    "discrete-job.gbrjob": "2b891a8f646bc9079bebc7885b92b10d5d03dcc7f661d9c2b27a7296c6f59ce9",
+    "discrete-B_Cu.gbl": "7eeda985c1f1eec72dbb73676562748827e17ef6e74b2af1f517492b1b2d1f6b",
+    "discrete-F_Mask.gts": "52b20913d8e95572062d118140aeff704023e13a0f2b6dc4a975e26a282c5c30",
+    "discrete-In2_Cu.g2": "1f1e8b7eb50595ec313c2516aa067af4b22cfee76bc79517d1e68d9655231530"
+  },
+  "scope": "127 x 112 mm routing prototype of existing circuit. Not a completed Eurorack module: rack power conversion/protection, rack-powered MCU and final front MIDI/audio/USB circuitry are not implemented. DRC/ERC/parity pass does not qualify analog performance, USB impedance or mechanical fit."
+}

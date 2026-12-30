@@ -1,0 +1,23 @@
+{
+  "note": "10x smaller timestep and tighter tolerances versus initial cascode sweep. Differences prohibit a sub-cent accuracy claim from initial sweep.",
+  "cases": [
+    {
+      "note": 69,
+      "coarse_error_cents": 12.53578357739557,
+      "refined_error_cents": 12.758308713818746,
+      "change_cents": 0.22252513642317595
+    },
+    {
+      "note": 84,
+      "coarse_error_cents": 14.036332367933015,
+      "refined_error_cents": 11.063535447110713,
+      "change_cents": -2.9727969208223026
+    },
+    {
+      "note": 120,
+      "coarse_error_cents": 2.328035296835753,
+      "refined_error_cents": 0.03643129821170658,
+      "change_cents": -2.2916039986240464
+    }
+  ]
+}

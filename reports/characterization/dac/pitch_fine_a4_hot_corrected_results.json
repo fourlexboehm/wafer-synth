@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "temperature_c": 70.0,
+  "ideal_oscillator_current": false,
+  "comparator_caps": true,
+  "reset_fall_ns": 100,
+  "clamped": true,
+  "chgtol": 1e-16,
+  "step_factor": 1,
+  "netlist_sha256": "9d5ddb8876ad8eae90df943a8b7dc2a7fde3c01f71fd508c20b17a572120d0a6",
+  "note": "Physical ladder/current regulator/cascode reduction/eight switched octave branches including inactive devices. Ideal supply/reference, amplifier bias, digital rails and threshold references; typical models at the reported temperature, no mismatch/noise/PEX, no calibrated tuning claim. Static one-hot/fine inputs mapped by host; on-chip pitch decoder not integrated.",
+  "reference_rc": false,
+  "integration_method": "gear2",
+  "vco": true,
+  "cases": [
+    {
+      "note": 69,
+      "input_word": 2208,
+      "octave": 3,
+      "fine": 2742,
+      "desired_hz": 440.0,
+      "charge_a": 2.6397e-08,
+      "discharge_a": 2.639026e-08,
+      "ideal_needed_a": 2.6399999999999998e-08,
+      "dac_v": 1.67712,
+      "summed_v": 2.08856,
+      "frequency_hz": 440.00721611834433,
+      "triangle_pp_v": 1.49862,
+      "raw_pitch_error_cents": 0.028392471223634662
+    }
+  ]
+}

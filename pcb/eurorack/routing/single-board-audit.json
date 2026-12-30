@@ -1,0 +1,9 @@
+{
+  "component_count": 522,
+  "smd_count": 493,
+  "smd_side": "B.Cu",
+  "front_pots": 16,
+  "minimum_smd_body_gap_mm": 0.5,
+  "minimum_pot_pad_edge_to_smd_body_mm": 1.3449999999999989,
+  "scope": "Rack interface revision: side allocation, body spacing and manifest pins only; not electrical performance or mechanical qualification"
+}

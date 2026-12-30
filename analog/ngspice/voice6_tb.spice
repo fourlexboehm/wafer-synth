@@ -1,0 +1,31 @@
+* Independent six-voice filter architecture regression.
+.include ../models/voice6_behavioral.spice
+Vdd vdd 0 5
+Vref vref 0 2.5
+Vp0 p0 0 69
+Vp1 p1 0 81
+Vp2 p2 0 60
+Vp3 p3 0 64
+Vp4 p4 0 67
+Vp5 p5 0 72
+Vg g 0 PWL(0 0 1m 0 1.01m 1 60m 1 60.01m 0)
+Vcut cutoff 0 2000
+Vvol vol 0 0.8
+Xbank p0 p1 p2 p3 p4 p5 cutoff cutoff cutoff cutoff cutoff cutoff g g g g g g vol audio_l audio_r vref vdd 0 voice6_behavioral
+Xa4 p0 cutoff g a4 vref 0 synth_voice
+Xa5 p1 cutoff g a5 vref 0 synth_voice
+Vac testin 0 DC 2.5 AC 1
+Vlo flo 0 100
+Vhi fhi 0 2000
+Xlo testin flo caplo outlo vref 0 synth_filter
+Xhi testin fhi caphi outhi vref 0 synth_filter
+Clo caplo 0 20p IC=2.5
+Chi caphi 0 20p IC=2.5
+.tran 2u 100m uic
+.meas tran period_a4 TRIG v(a4) VAL=2.5 RISE=1 TD=20m TARG v(a4) VAL=2.5 RISE=2 TD=20m
+.meas tran period_a5 TRIG v(a5) VAL=2.5 RISE=1 TD=20m TARG v(a5) VAL=2.5 RISE=2 TD=20m
+.meas tran audio_pp PP v(audio_l) FROM=20m TO=50m
+.meas tran silent_pp PP v(audio_l) FROM=90m TO=100m
+.ac lin 1 440 440
+.print ac vm(outlo) vm(outhi)
+.end

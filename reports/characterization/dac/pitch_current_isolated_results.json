@@ -1,0 +1,116 @@
+{
+  "note": "Physical ladder/current regulator/cascode reduction/eight switched octave branches including inactive devices. Ideal supply/reference, amplifier bias, digital rails and threshold references; TT27, no mismatch/noise/PEX, no calibrated tuning claim. Static one-hot/fine inputs mapped by host; on-chip pitch decoder not integrated.",
+  "vco": false,
+  "cases": [
+    {
+      "note": 24,
+      "octave": 0,
+      "fine": 0,
+      "desired_hz": 32.70319566257483,
+      "charge_a": 2.01729e-09,
+      "discharge_a": 2.013043e-09,
+      "ideal_needed_a": 1.9621917397544896e-09,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622
+    },
+    {
+      "note": 36,
+      "octave": 1,
+      "fine": 0,
+      "desired_hz": 65.40639132514966,
+      "charge_a": 3.99672e-09,
+      "discharge_a": 3.991157e-09,
+      "ideal_needed_a": 3.924383479508979e-09,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622
+    },
+    {
+      "note": 48,
+      "octave": 2,
+      "fine": 0,
+      "desired_hz": 130.8127826502993,
+      "charge_a": 7.95568e-09,
+      "discharge_a": 7.947347e-09,
+      "ideal_needed_a": 7.848766959017958e-09,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622
+    },
+    {
+      "note": 60,
+      "octave": 3,
+      "fine": 0,
+      "desired_hz": 261.6255653005986,
+      "charge_a": 1.5873e-08,
+      "discharge_a": 1.585962e-08,
+      "ideal_needed_a": 1.5697533918035917e-08,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622
+    },
+    {
+      "note": 69,
+      "octave": 3,
+      "fine": 2793,
+      "desired_hz": 440.0,
+      "charge_a": 2.65032e-08,
+      "discharge_a": 2.648397e-08,
+      "ideal_needed_a": 2.6399999999999998e-08,
+      "dac_v": 1.70823,
+      "summed_v": 2.104115
+    },
+    {
+      "note": 72,
+      "octave": 4,
+      "fine": 0,
+      "desired_hz": 523.2511306011972,
+      "charge_a": 3.17057e-08,
+      "discharge_a": 3.168389e-08,
+      "ideal_needed_a": 3.1395067836071834e-08,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622
+    },
+    {
+      "note": 84,
+      "octave": 5,
+      "fine": 0,
+      "desired_hz": 1046.5022612023945,
+      "charge_a": 6.33666e-08,
+      "discharge_a": 6.333174e-08,
+      "ideal_needed_a": 6.279013567214367e-08,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622
+    },
+    {
+      "note": 96,
+      "octave": 6,
+      "fine": 0,
+      "desired_hz": 2093.004522404789,
+      "charge_a": 1.2668e-07,
+      "discharge_a": 1.266257e-07,
+      "ideal_needed_a": 1.2558027134428734e-07,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622
+    },
+    {
+      "note": 108,
+      "octave": 7,
+      "fine": 0,
+      "desired_hz": 4186.009044809578,
+      "charge_a": 2.53288e-07,
+      "discharge_a": 2.532086e-07,
+      "ideal_needed_a": 2.5116054268857467e-07,
+      "dac_v": 0.01244022,
+      "summed_v": 1.25622
+    },
+    {
+      "note": 120,
+      "octave": 7,
+      "fine": 4095,
+      "desired_hz": 8372.018089619156,
+      "charge_a": 5.02463e-07,
+      "discharge_a": 5.023558e-07,
+      "ideal_needed_a": 5.023210853771493e-07,
+      "dac_v": 2.499331,
+      "summed_v": 2.499666
+    }
+  ]
+}

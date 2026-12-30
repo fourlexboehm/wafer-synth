@@ -1,0 +1,148 @@
+{
+  "pdk": "pdk/gf180mcu/ciel/gf180mcu/versions/f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7/gf180mcuD",
+  "device_models": "6V MOS; typical P-poly resistor",
+  "note": "Ideal reference/volume bias; differential input from an ideal mirrored bench source (the filter mode tap supplies it in a voice). No envelope, DAC, mismatch or extraction. One VCA, not a complete voice.",
+  "small_signal": [
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 0,
+      "full_audio_gain_at_dc": 1.71254439e-07,
+      "pole_hz": null,
+      "dc_gain": 3.42508878e-06,
+      "dc_output_v": 2.500001,
+      "supply_a": 3.85313e-05,
+      "noise_20_20k_vrms": 2.0178268597932845e-07
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 1e-09,
+      "full_audio_gain_at_dc": 6.71921355e-06,
+      "pole_hz": 68.1292069,
+      "dc_gain": 0.000134384271,
+      "dc_output_v": 2.500001,
+      "supply_a": 3.85328e-05,
+      "noise_20_20k_vrms": 2.0342825447333732e-07
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 1e-06,
+      "full_audio_gain_at_dc": 0.004920924215,
+      "pole_hz": 60720.2196,
+      "dc_gain": 0.0984184843,
+      "dc_output_v": 2.500001,
+      "supply_a": 4.00444e-05,
+      "noise_20_20k_vrms": 1.065460028142544e-06
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 1e-05,
+      "full_audio_gain_at_dc": 0.03602161485,
+      "pole_hz": null,
+      "dc_gain": 0.720432297,
+      "dc_output_v": 2.500001,
+      "supply_a": 5.35624e-05,
+      "noise_20_20k_vrms": 2.6541927833028644e-06
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 0.0001,
+      "full_audio_gain_at_dc": 0.151422794,
+      "pole_hz": null,
+      "dc_gain": 3.02845588,
+      "dc_output_v": 2.499999,
+      "supply_a": 0.00018843,
+      "noise_20_20k_vrms": 6.498625500875449e-06
+    }
+  ],
+  "large_signal": [
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 1e-06,
+      "full_audio_gain_at_dc": 0.004920924215,
+      "pole_hz": 60720.2196,
+      "dc_gain": 0.0984184843,
+      "dc_output_v": 2.500001,
+      "supply_a": 4.00444e-05,
+      "noise_20_20k_vrms": 1.065460028142544e-06,
+      "input_peak_v": 0.1,
+      "fundamental_peak_v": 0.0004915894596592815,
+      "thd_2_to_5": 0.0004122205363785031
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 1e-06,
+      "full_audio_gain_at_dc": 0.004920924215,
+      "pole_hz": 60720.2196,
+      "dc_gain": 0.0984184843,
+      "dc_output_v": 2.500001,
+      "supply_a": 4.00444e-05,
+      "noise_20_20k_vrms": 1.065460028142544e-06,
+      "input_peak_v": 0.6,
+      "fundamental_peak_v": 0.0028377343411850964,
+      "thd_2_to_5": 0.013988307603344633
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 1e-05,
+      "full_audio_gain_at_dc": 0.03602161485,
+      "pole_hz": null,
+      "dc_gain": 0.720432297,
+      "dc_output_v": 2.500001,
+      "supply_a": 5.35624e-05,
+      "noise_20_20k_vrms": 2.6541927833028644e-06,
+      "input_peak_v": 0.1,
+      "fundamental_peak_v": 0.0035994457742362304,
+      "thd_2_to_5": 0.0002612437414843022
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 1e-05,
+      "full_audio_gain_at_dc": 0.03602161485,
+      "pole_hz": null,
+      "dc_gain": 0.720432297,
+      "dc_output_v": 2.500001,
+      "supply_a": 5.35624e-05,
+      "noise_20_20k_vrms": 2.6541927833028644e-06,
+      "input_peak_v": 0.6,
+      "fundamental_peak_v": 0.02102848805180378,
+      "thd_2_to_5": 0.009105598441749461
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 0.0001,
+      "full_audio_gain_at_dc": 0.151422794,
+      "pole_hz": null,
+      "dc_gain": 3.02845588,
+      "dc_output_v": 2.499999,
+      "supply_a": 0.00018843,
+      "noise_20_20k_vrms": 6.498625500875449e-06,
+      "input_peak_v": 0.1,
+      "fundamental_peak_v": 0.015140948194221982,
+      "thd_2_to_5": 3.866467257134867e-05
+    },
+    {
+      "corner": "typical",
+      "temperature_c": 27,
+      "bias_a": 0.0001,
+      "full_audio_gain_at_dc": 0.151422794,
+      "pole_hz": null,
+      "dc_gain": 3.02845588,
+      "dc_output_v": 2.499999,
+      "supply_a": 0.00018843,
+      "noise_20_20k_vrms": 6.498625500875449e-06,
+      "input_peak_v": 0.6,
+      "fundamental_peak_v": 0.09047563829105228,
+      "thd_2_to_5": 0.0014059053428657443
+    }
+  ]
+}

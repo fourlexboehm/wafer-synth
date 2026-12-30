@@ -1,0 +1,126 @@
+Reference,Value,Group,Fitted USD low,Fitted USD high,Source,Basis
+U1,RP2354A 2MB in-package flash,ICs / crystal / magnetics,1.3177,1.5,https://www.lcsc.com/product-detail/C41378174.html,catalog 1+ anchor $1.3177
+R10,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+SW1,BOOTSEL,switches / connectors,0.06,0.18,,Allowance: exact supplier MPN/MOQ not qualified
+R11,1k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+SW2,RESET,switches / connectors,0.06,0.18,,Allowance: exact supplier MPN/MOQ not qualified
+R12,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+Y1,ABM8-272-T3 12MHz CL10pF,ICs / crystal / magnetics,0.6257,0.8,https://www.lcsc.com/product-detail/C20625731.html,catalog 1+ anchor $0.6257
+R13,1k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C10,15p C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C11,15p C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U4,AP2112K-3.3,ICs / crystal / magnetics,0.15,0.25,https://www.lcsc.com/product-detail/C51118.html,allowance; manufacturer part retained
+C12,1u 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C13,1u 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C14,1u 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C15,1u 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C16,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C17,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C18,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C19,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C20,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C21,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C22,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C23,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C24,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+J3,Front USB-C harness: VBUS / D- / D+ / GND,switches / connectors,0.25,0.65,,Allowance: exact supplier MPN/MOQ not qualified
+R16,27R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R17,27R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+J4,SWD GND SWCLK SWDIO 3V3,switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+U2,TLV74311PDBVR 1.1V core LDO,ICs / crystal / magnetics,0.0686,0.12,https://www.lcsc.com/product-detail/C485147.html,catalog 5+ anchor $0.0686; fitted cost only
+C25,4.7u 16V X5R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C26,4.7u 16V X5R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C27,4.7u 16V X5R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C28,100n 10V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+J11,Eurorack 10-pin: RED -12V / GND / +12V,switches / connectors,0.25,0.65,,Allowance: exact supplier MPN/MOQ not qualified
+C207,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+TP12,+12V_A,test pads,0,0,,PCB copper; no purchased component
+C209,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+TP13,-12V_A,test pads,0,0,,PCB copper; no purchased component
+C211,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+TP14,+5V_A,test pads,0,0,,PCB copper; no purchased component
+TP15,GND,test pads,0,0,,PCB copper; no purchased component
+RV1,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV2,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV3,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV4,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV5,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV6,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV7,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV8,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV9,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV10,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV11,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV12,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV13,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV14,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV15,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV16,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+U58,CD74HC4067M96 pot scanner,ICs / crystal / magnetics,0.6635,0.8,https://www.lcsc.com/product-detail/C496123.html,catalog 1+ anchor $0.6635
+R216,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C225,100n 10V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C226,1n 50V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+F1,SMD1812P050TF/30 0.5A 30V PPTC,protection,0.08,0.22,,Allowance: exact supplier MPN/MOQ not qualified
+F2,SMD1812P050TF/30 0.5A 30V PPTC,protection,0.08,0.22,,Allowance: exact supplier MPN/MOQ not qualified
+D1,SS34 3A 40V reverse protection,protection,0.015,0.07,,Allowance: exact supplier MPN/MOQ not qualified
+D2,SS34 3A 40V reverse protection,protection,0.015,0.07,,Allowance: exact supplier MPN/MOQ not qualified
+U59,TPS54302DDCR 5V buck,ICs / crystal / magnetics,0.19,0.4,https://www.lcsc.com/product-detail/C311983.html,historical catalog anchor; widened allowance
+L1,SRP7050TA-100M 10uH 4A Isat7.5A,ICs / crystal / magnetics,0.97,1.5,https://www.lcsc.com/product-detail/C2041441.html,historical catalog $0.967; widened allowance
+C227,10u 50V X7R 10%,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C228,100n 50V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C229,100n 25V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C230,22u 16V X7R 10%,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C231,22u 16V X7R 10%,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R217,73.2k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R218,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C232,100p C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+L2,GZ2012D601TF 600R at100MHz 0.5A,ICs / crystal / magnetics,0.015,0.06,https://www.lcsc.com/product-detail/C1017.html,allowance
+C233,10u 50V X5R 10%,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+J12,Front audio L: tip / sleeve,switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+J13,Front audio R: tip / sleeve,switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+J14,Front TRS MIDI A: ring / tip (ISOLATED),switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+U60,H11L1SR2M MIDI Schmitt optocoupler,ICs / crystal / magnetics,0.5556,0.7,https://www.lcsc.com/product-detail/C20082.html,catalog 1+ anchor $0.5556
+R219,220R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+D3,1N4148W reverse LED protection,protection,0.015,0.07,,Allowance: exact supplier MPN/MOQ not qualified
+R220,2.2k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C234,100n 10V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+J15,Front SHIFT momentary: GPIO / GND,switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+R221,100k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R222,1M 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C235,1n 50V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+Q2,2N7002 USB VBUS detector (active LOW),protection,0.015,0.06,,Allowance: exact supplier MPN/MOQ not qualified
+R223,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U61,USBLC6-2SC6 USB ESD,ICs / crystal / magnetics,0.1844,0.25,https://www.lcsc.com/product-detail/C7519.html,catalog 5+ anchor $0.1844; fitted cost only
+C236,100n 10V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+J20,Wafersynth COB / Run2 candidate / CHECK BOND MAP,COB mating connector,0.8785,1.05,https://www.lcsc.com/product-detail/C19089292.html,"Catalog exact suffix; C19089292, not old C19089262"
+U70,SN74AHCT244PWR,ICs / crystal / magnetics,0.5305,0.72,https://www.lcsc.com/product-detail/C484743.html,catalog 1+ anchor $0.5305
+C300,100n 16V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R300,33,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R301,33,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R302,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R303,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R304,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R305,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R306,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R307,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R308,1.8k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R309,390k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R310,330 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U71,LM4040A25IDBZR 2.5V,ICs / crystal / magnetics,1.9928,2.25,https://www.lcsc.com/product-detail/C9421.html,catalog 1+ anchor $1.9928
+C301,10u 10V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C302,100n 16V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C303,100n 16V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C304,100n 16V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C305,100n 16V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C306,100n 16V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C307,10u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C308,10u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R311,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C309,10u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R312,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+TP30,SYNTH_VREF,test pads,0,0,,PCB copper; no purchased component
+TP31,SYNTH_IREF,test pads,0,0,,PCB copper; no purchased component
+TP32,SYNTH_CLK_5V,test pads,0,0,,PCB copper; no purchased component
+TP33,SYNTH_MISO_3V3,test pads,0,0,,PCB copper; no purchased component
+TP34,AUDIO_L_DC,test pads,0,0,,PCB copper; no purchased component
+TP35,AUDIO_R_DC,test pads,0,0,,PCB copper; no purchased component

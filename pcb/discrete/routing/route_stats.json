@@ -1,0 +1,1496 @@
+{
+  "track_segments": 7323,
+  "vias": 856,
+  "net_route_totals": {
+    "+12V_A": {
+      "length_mm": 886.5709662619033,
+      "vias": 20
+    },
+    "+1V1": {
+      "length_mm": 67.52273294419778,
+      "vias": 8
+    },
+    "+3V3": {
+      "length_mm": 892.8528747911524,
+      "vias": 30
+    },
+    "+5V_A": {
+      "length_mm": 710.5061137977515,
+      "vias": 23
+    },
+    "-12V_A": {
+      "length_mm": 1031.8651969633963,
+      "vias": 29
+    },
+    "AMP_CV_1": {
+      "length_mm": 186.96211847693633,
+      "vias": 6
+    },
+    "AMP_CV_2": {
+      "length_mm": 145.2692356084256,
+      "vias": 3
+    },
+    "AMP_CV_3": {
+      "length_mm": 142.74624681008282,
+      "vias": 3
+    },
+    "AMP_CV_4": {
+      "length_mm": 130.61501933776486,
+      "vias": 3
+    },
+    "AMP_CV_5": {
+      "length_mm": 171.85121219367707,
+      "vias": 6
+    },
+    "AMP_CV_6": {
+      "length_mm": 181.7988298422112,
+      "vias": 6
+    },
+    "AMP_FB_1": {
+      "length_mm": 43.51369558991417,
+      "vias": 0
+    },
+    "AMP_FB_2": {
+      "length_mm": 22.058318132577163,
+      "vias": 2
+    },
+    "AMP_FB_3": {
+      "length_mm": 38.93071935147039,
+      "vias": 4
+    },
+    "AMP_FB_4": {
+      "length_mm": 21.859707781109766,
+      "vias": 2
+    },
+    "AMP_FB_5": {
+      "length_mm": 36.3692101301278,
+      "vias": 2
+    },
+    "AMP_FB_6": {
+      "length_mm": 22.67521905965627,
+      "vias": 2
+    },
+    "AUDIO_RUN": {
+      "length_mm": 252.99151425605268,
+      "vias": 8
+    },
+    "BOOTSEL": {
+      "length_mm": 12.466168824543143,
+      "vias": 0
+    },
+    "BW_COMP_1": {
+      "length_mm": 4.078421440341597,
+      "vias": 0
+    },
+    "BW_COMP_2": {
+      "length_mm": 10.962626443821556,
+      "vias": 2
+    },
+    "BW_COMP_3": {
+      "length_mm": 12.993007876474225,
+      "vias": 2
+    },
+    "BW_COMP_4": {
+      "length_mm": 4.078421440341597,
+      "vias": 0
+    },
+    "BW_COMP_5": {
+      "length_mm": 12.732982962710512,
+      "vias": 2
+    },
+    "BW_COMP_6": {
+      "length_mm": 11.768782674066237,
+      "vias": 2
+    },
+    "BW_RC_1": {
+      "length_mm": 26.191827739604054,
+      "vias": 2
+    },
+    "BW_RC_2": {
+      "length_mm": 21.2292809224875,
+      "vias": 2
+    },
+    "BW_RC_3": {
+      "length_mm": 17.8833983197711,
+      "vias": 4
+    },
+    "BW_RC_4": {
+      "length_mm": 19.866532738419895,
+      "vias": 2
+    },
+    "BW_RC_5": {
+      "length_mm": 18.681460912794115,
+      "vias": 2
+    },
+    "BW_RC_6": {
+      "length_mm": 19.937772982497396,
+      "vias": 2
+    },
+    "CC1": {
+      "length_mm": 8.765153313703994,
+      "vias": 0
+    },
+    "CC2": {
+      "length_mm": 9.860355629816832,
+      "vias": 2
+    },
+    "CUTOFF_BIAS_1": {
+      "length_mm": 7.047838489947873,
+      "vias": 2
+    },
+    "CUTOFF_BIAS_2": {
+      "length_mm": 7.244410616097053,
+      "vias": 0
+    },
+    "CUTOFF_BIAS_3": {
+      "length_mm": 7.359768343056717,
+      "vias": 0
+    },
+    "CUTOFF_BIAS_4": {
+      "length_mm": 5.229001985416417,
+      "vias": 0
+    },
+    "CUTOFF_BIAS_5": {
+      "length_mm": 8.216971931812752,
+      "vias": 2
+    },
+    "CUTOFF_BIAS_6": {
+      "length_mm": 5.218985037332997,
+      "vias": 0
+    },
+    "CUTOFF_CV_1": {
+      "length_mm": 47.395542165978036,
+      "vias": 2
+    },
+    "CUTOFF_CV_2": {
+      "length_mm": 115.37924373765034,
+      "vias": 4
+    },
+    "CUTOFF_CV_3": {
+      "length_mm": 112.62859630797047,
+      "vias": 6
+    },
+    "CUTOFF_CV_4": {
+      "length_mm": 125.14030600657301,
+      "vias": 4
+    },
+    "CUTOFF_CV_5": {
+      "length_mm": 106.54111064456228,
+      "vias": 4
+    },
+    "CUTOFF_CV_6": {
+      "length_mm": 78.80765405874133,
+      "vias": 2
+    },
+    "CUTOFF_INV_1": {
+      "length_mm": 5.546345596729059,
+      "vias": 0
+    },
+    "CUTOFF_INV_2": {
+      "length_mm": 25.9302085958435,
+      "vias": 2
+    },
+    "CUTOFF_INV_3": {
+      "length_mm": 5.54634559672906,
+      "vias": 0
+    },
+    "CUTOFF_INV_4": {
+      "length_mm": 5.54634559672906,
+      "vias": 0
+    },
+    "CUTOFF_INV_5": {
+      "length_mm": 22.648809001082114,
+      "vias": 2
+    },
+    "CUTOFF_INV_6": {
+      "length_mm": 5.54634559672906,
+      "vias": 0
+    },
+    "CUTOFF_SUM_1": {
+      "length_mm": 7.9301563230582515,
+      "vias": 0
+    },
+    "CUTOFF_SUM_2": {
+      "length_mm": 28.799460339988396,
+      "vias": 2
+    },
+    "CUTOFF_SUM_3": {
+      "length_mm": 7.928913682371133,
+      "vias": 0
+    },
+    "CUTOFF_SUM_4": {
+      "length_mm": 7.9301563230582515,
+      "vias": 0
+    },
+    "CUTOFF_SUM_5": {
+      "length_mm": 22.396618469409525,
+      "vias": 2
+    },
+    "CUTOFF_SUM_6": {
+      "length_mm": 7.930156323058252,
+      "vias": 0
+    },
+    "D+": {
+      "length_mm": 32.518226457319,
+      "vias": 2
+    },
+    "D-": {
+      "length_mm": 33.100459812934034,
+      "vias": 2
+    },
+    "DAC_BUS": {
+      "length_mm": 209.2160688616747,
+      "vias": 9
+    },
+    "DAC_DRIVE": {
+      "length_mm": 4.219852813742386,
+      "vias": 0
+    },
+    "DAC_RAW": {
+      "length_mm": 29.2590713375433,
+      "vias": 2
+    },
+    "DAC_SYNC_N": {
+      "length_mm": 127.82932281723987,
+      "vias": 4
+    },
+    "EXPO_1": {
+      "length_mm": 7.663861857729452,
+      "vias": 0
+    },
+    "EXPO_2": {
+      "length_mm": 28.74960843696365,
+      "vias": 0
+    },
+    "EXPO_3": {
+      "length_mm": 7.130854778132731,
+      "vias": 0
+    },
+    "EXPO_4": {
+      "length_mm": 7.663861857729451,
+      "vias": 0
+    },
+    "EXPO_5": {
+      "length_mm": 21.678985887522824,
+      "vias": 0
+    },
+    "EXPO_6": {
+      "length_mm": 20.042982150527664,
+      "vias": 0
+    },
+    "EXPO_SCALE_1": {
+      "length_mm": 3.8884214403415966,
+      "vias": 0
+    },
+    "EXPO_SCALE_2": {
+      "length_mm": 7.329120998356425,
+      "vias": 2
+    },
+    "EXPO_SCALE_3": {
+      "length_mm": 9.047704717386573,
+      "vias": 2
+    },
+    "EXPO_SCALE_4": {
+      "length_mm": 3.888421440341597,
+      "vias": 0
+    },
+    "EXPO_SCALE_5": {
+      "length_mm": 7.543901298333389,
+      "vias": 0
+    },
+    "EXPO_SCALE_6": {
+      "length_mm": 10.815555618141573,
+      "vias": 2
+    },
+    "FC1A_1": {
+      "length_mm": 7.62134946137492,
+      "vias": 2
+    },
+    "FC1A_2": {
+      "length_mm": 10.733780132825004,
+      "vias": 2
+    },
+    "FC1A_3": {
+      "length_mm": 5.722354060257733,
+      "vias": 0
+    },
+    "FC1A_4": {
+      "length_mm": 5.7919129916806,
+      "vias": 0
+    },
+    "FC1A_5": {
+      "length_mm": 6.086987305235295,
+      "vias": 2
+    },
+    "FC1A_6": {
+      "length_mm": 5.722354060257734,
+      "vias": 0
+    },
+    "FC1B_1": {
+      "length_mm": 7.095902615579623,
+      "vias": 2
+    },
+    "FC1B_2": {
+      "length_mm": 8.687883655951934,
+      "vias": 2
+    },
+    "FC1B_3": {
+      "length_mm": 9.502578488927517,
+      "vias": 0
+    },
+    "FC1B_4": {
+      "length_mm": 9.663391928751683,
+      "vias": 0
+    },
+    "FC1B_5": {
+      "length_mm": 6.817959347280189,
+      "vias": 2
+    },
+    "FC1B_6": {
+      "length_mm": 4.834213158832562,
+      "vias": 0
+    },
+    "FC2A_1": {
+      "length_mm": 8.897487738511185,
+      "vias": 2
+    },
+    "FC2A_2": {
+      "length_mm": 7.31211496478023,
+      "vias": 0
+    },
+    "FC2A_3": {
+      "length_mm": 3.003394824266299,
+      "vias": 0
+    },
+    "FC2A_4": {
+      "length_mm": 8.7583948242663,
+      "vias": 0
+    },
+    "FC2A_5": {
+      "length_mm": 6.758394824266299,
+      "vias": 2
+    },
+    "FC2A_6": {
+      "length_mm": 5.510613691080416,
+      "vias": 0
+    },
+    "FC2B_1": {
+      "length_mm": 13.121707822105293,
+      "vias": 2
+    },
+    "FC2B_2": {
+      "length_mm": 5.479432435345607,
+      "vias": 0
+    },
+    "FC2B_3": {
+      "length_mm": 6.414081086031958,
+      "vias": 0
+    },
+    "FC2B_4": {
+      "length_mm": 11.562026112068525,
+      "vias": 0
+    },
+    "FC2B_5": {
+      "length_mm": 9.655734144872198,
+      "vias": 2
+    },
+    "FC2B_6": {
+      "length_mm": 2.624957344445203,
+      "vias": 0
+    },
+    "FC3A_1": {
+      "length_mm": 7.219794735060232,
+      "vias": 2
+    },
+    "FC3A_2": {
+      "length_mm": 7.482255106278261,
+      "vias": 2
+    },
+    "FC3A_3": {
+      "length_mm": 9.254550809413125,
+      "vias": 0
+    },
+    "FC3A_4": {
+      "length_mm": 6.70599195848704,
+      "vias": 2
+    },
+    "FC3A_5": {
+      "length_mm": 6.689765674164775,
+      "vias": 0
+    },
+    "FC3A_6": {
+      "length_mm": 7.562565674164775,
+      "vias": 2
+    },
+    "FC3B_1": {
+      "length_mm": 11.421521668020885,
+      "vias": 2
+    },
+    "FC3B_2": {
+      "length_mm": 11.225595918497362,
+      "vias": 2
+    },
+    "FC3B_3": {
+      "length_mm": 6.365753050130957,
+      "vias": 0
+    },
+    "FC3B_4": {
+      "length_mm": 9.320259260625011,
+      "vias": 2
+    },
+    "FC3B_5": {
+      "length_mm": 11.693749494717782,
+      "vias": 2
+    },
+    "FC3B_6": {
+      "length_mm": 4.460897899249662,
+      "vias": 0
+    },
+    "FC4A_1": {
+      "length_mm": 10.284711600095976,
+      "vias": 2
+    },
+    "FC4A_2": {
+      "length_mm": 12.2023948242663,
+      "vias": 2
+    },
+    "FC4A_3": {
+      "length_mm": 11.851342166415701,
+      "vias": 2
+    },
+    "FC4A_4": {
+      "length_mm": 13.21497032231474,
+      "vias": 2
+    },
+    "FC4A_5": {
+      "length_mm": 10.45843793773056,
+      "vias": 2
+    },
+    "FC4A_6": {
+      "length_mm": 9.530676876974558,
+      "vias": 2
+    },
+    "FC4B_1": {
+      "length_mm": 9.806306883766016,
+      "vias": 2
+    },
+    "FC4B_2": {
+      "length_mm": 15.211877949026993,
+      "vias": 2
+    },
+    "FC4B_3": {
+      "length_mm": 8.162322315602658,
+      "vias": 2
+    },
+    "FC4B_4": {
+      "length_mm": 15.059598977118773,
+      "vias": 2
+    },
+    "FC4B_5": {
+      "length_mm": 13.481268908647431,
+      "vias": 2
+    },
+    "FC4B_6": {
+      "length_mm": 8.823775150371116,
+      "vias": 2
+    },
+    "FILTER_AC_1": {
+      "length_mm": 28.030291725705972,
+      "vias": 2
+    },
+    "FILTER_AC_2": {
+      "length_mm": 8.382588566618322,
+      "vias": 2
+    },
+    "FILTER_AC_3": {
+      "length_mm": 4.859797974644667,
+      "vias": 0
+    },
+    "FILTER_AC_4": {
+      "length_mm": 25.437596668658607,
+      "vias": 2
+    },
+    "FILTER_AC_5": {
+      "length_mm": 7.935320761967853,
+      "vias": 2
+    },
+    "FILTER_AC_6": {
+      "length_mm": 4.859797974644667,
+      "vias": 0
+    },
+    "FILTER_IN_1": {
+      "length_mm": 20.309855451404697,
+      "vias": 0
+    },
+    "FILTER_IN_2": {
+      "length_mm": 23.56422411029015,
+      "vias": 2
+    },
+    "FILTER_IN_3": {
+      "length_mm": 12.449804945065864,
+      "vias": 0
+    },
+    "FILTER_IN_4": {
+      "length_mm": 25.991485289645865,
+      "vias": 0
+    },
+    "FILTER_IN_5": {
+      "length_mm": 29.49396005495163,
+      "vias": 0
+    },
+    "FILTER_IN_6": {
+      "length_mm": 12.449804945065864,
+      "vias": 0
+    },
+    "FILTER_OUT_I_1": {
+      "length_mm": 33.591121937338144,
+      "vias": 5
+    },
+    "FILTER_OUT_I_2": {
+      "length_mm": 28.25865883926594,
+      "vias": 2
+    },
+    "FILTER_OUT_I_3": {
+      "length_mm": 26.19956266331624,
+      "vias": 2
+    },
+    "FILTER_OUT_I_4": {
+      "length_mm": 36.092725113034376,
+      "vias": 2
+    },
+    "FILTER_OUT_I_5": {
+      "length_mm": 33.12500464920657,
+      "vias": 2
+    },
+    "FILTER_OUT_I_6": {
+      "length_mm": 21.59718135978716,
+      "vias": 0
+    },
+    "FREQ_IN_1": {
+      "length_mm": 23.364735871379693,
+      "vias": 2
+    },
+    "FREQ_IN_2": {
+      "length_mm": 51.60167037893202,
+      "vias": 2
+    },
+    "FREQ_IN_3": {
+      "length_mm": 16.8234658818746,
+      "vias": 0
+    },
+    "FREQ_IN_4": {
+      "length_mm": 24.162299925223948,
+      "vias": 2
+    },
+    "FREQ_IN_5": {
+      "length_mm": 48.15736333764482,
+      "vias": 2
+    },
+    "FREQ_IN_6": {
+      "length_mm": 16.532860831240722,
+      "vias": 0
+    },
+    "GND": {
+      "length_mm": 2427.1479798924383,
+      "vias": 41
+    },
+    "HF_TRACK_1": {
+      "length_mm": 10.82563604873522,
+      "vias": 0
+    },
+    "HF_TRACK_2": {
+      "length_mm": 31.135678549017182,
+      "vias": 0
+    },
+    "HF_TRACK_3": {
+      "length_mm": 10.822548328699217,
+      "vias": 0
+    },
+    "HF_TRACK_4": {
+      "length_mm": 10.82440660432323,
+      "vias": 0
+    },
+    "HF_TRACK_5": {
+      "length_mm": 33.844301668093394,
+      "vias": 3
+    },
+    "HF_TRACK_6": {
+      "length_mm": 11.175853615080381,
+      "vias": 0
+    },
+    "HOLD_AMP_1": {
+      "length_mm": 61.38048818982459,
+      "vias": 6
+    },
+    "HOLD_AMP_2": {
+      "length_mm": 50.09774661873496,
+      "vias": 2
+    },
+    "HOLD_AMP_3": {
+      "length_mm": 42.43753869827665,
+      "vias": 4
+    },
+    "HOLD_AMP_4": {
+      "length_mm": 32.97186059696538,
+      "vias": 3
+    },
+    "HOLD_AMP_5": {
+      "length_mm": 52.19237035266905,
+      "vias": 3
+    },
+    "HOLD_AMP_6": {
+      "length_mm": 34.04173637028469,
+      "vias": 2
+    },
+    "HOLD_CUTOFF_1": {
+      "length_mm": 27.751185445537644,
+      "vias": 3
+    },
+    "HOLD_CUTOFF_2": {
+      "length_mm": 35.74826322274856,
+      "vias": 3
+    },
+    "HOLD_CUTOFF_3": {
+      "length_mm": 25.184253291183644,
+      "vias": 2
+    },
+    "HOLD_CUTOFF_4": {
+      "length_mm": 23.428054220813635,
+      "vias": 2
+    },
+    "HOLD_CUTOFF_5": {
+      "length_mm": 37.61288690635888,
+      "vias": 4
+    },
+    "HOLD_CUTOFF_6": {
+      "length_mm": 28.746579943152696,
+      "vias": 0
+    },
+    "HOLD_EN_0": {
+      "length_mm": 119.8619412467329,
+      "vias": 2
+    },
+    "HOLD_EN_1": {
+      "length_mm": 99.03474919375671,
+      "vias": 4
+    },
+    "HOLD_EN_2": {
+      "length_mm": 159.0211564109513,
+      "vias": 4
+    },
+    "HOLD_PITCH_1": {
+      "length_mm": 31.50794337958819,
+      "vias": 3
+    },
+    "HOLD_PITCH_2": {
+      "length_mm": 36.78227585337843,
+      "vias": 3
+    },
+    "HOLD_PITCH_3": {
+      "length_mm": 26.838293039963656,
+      "vias": 2
+    },
+    "HOLD_PITCH_4": {
+      "length_mm": 31.231184934025105,
+      "vias": 2
+    },
+    "HOLD_PITCH_5": {
+      "length_mm": 36.75552124301662,
+      "vias": 4
+    },
+    "HOLD_PITCH_6": {
+      "length_mm": 42.542750282886004,
+      "vias": 2
+    },
+    "HOLD_RES_1": {
+      "length_mm": 41.28333063872616,
+      "vias": 0
+    },
+    "HOLD_RES_2": {
+      "length_mm": 40.9130834970716,
+      "vias": 0
+    },
+    "HOLD_RES_3": {
+      "length_mm": 32.36055362504991,
+      "vias": 3
+    },
+    "HOLD_RES_4": {
+      "length_mm": 27.98629661745952,
+      "vias": 3
+    },
+    "HOLD_RES_5": {
+      "length_mm": 38.482826755167466,
+      "vias": 3
+    },
+    "HOLD_RES_6": {
+      "length_mm": 27.700628092383162,
+      "vias": 2
+    },
+    "LINE_L": {
+      "length_mm": 6.66792305729691,
+      "vias": 0
+    },
+    "LINE_L_DC": {
+      "length_mm": 18.79485400800203,
+      "vias": 0
+    },
+    "LINE_L_SERIES": {
+      "length_mm": 40.04258363915231,
+      "vias": 2
+    },
+    "LINE_R": {
+      "length_mm": 8.135737725975567,
+      "vias": 0
+    },
+    "LINE_R_DC": {
+      "length_mm": 22.592626281333715,
+      "vias": 2
+    },
+    "LINE_R_SERIES": {
+      "length_mm": 18.362741699796953,
+      "vias": 0
+    },
+    "LIN_FREQ_1": {
+      "length_mm": 7.809956529711467,
+      "vias": 2
+    },
+    "LIN_FREQ_2": {
+      "length_mm": 17.601435534962548,
+      "vias": 2
+    },
+    "LIN_FREQ_3": {
+      "length_mm": 8.872334079243092,
+      "vias": 2
+    },
+    "LIN_FREQ_4": {
+      "length_mm": 6.577102448427662,
+      "vias": 2
+    },
+    "LIN_FREQ_5": {
+      "length_mm": 13.431598477157163,
+      "vias": 2
+    },
+    "LIN_FREQ_6": {
+      "length_mm": 8.150357028616462,
+      "vias": 0
+    },
+    "MASTER_L_IN_I": {
+      "length_mm": 29.756159752933947,
+      "vias": 2
+    },
+    "MASTER_L_OUT_I": {
+      "length_mm": 61.64884819700334,
+      "vias": 0
+    },
+    "MASTER_L_RC": {
+      "length_mm": 17.60384698787602,
+      "vias": 2
+    },
+    "MASTER_MUTE_CV": {
+      "length_mm": 26.699208599451005,
+      "vias": 2
+    },
+    "MASTER_R_IN_I": {
+      "length_mm": 45.01269358452829,
+      "vias": 4
+    },
+    "MASTER_R_OUT_I": {
+      "length_mm": 81.14858168048268,
+      "vias": 2
+    },
+    "MASTER_R_RC": {
+      "length_mm": 18.86294360832409,
+      "vias": 2
+    },
+    "MIX_L": {
+      "length_mm": 11.34754027486947,
+      "vias": 0
+    },
+    "MIX_L_SUM": {
+      "length_mm": 309.7427983343825,
+      "vias": 8
+    },
+    "MIX_R": {
+      "length_mm": 13.896211102149442,
+      "vias": 0
+    },
+    "MIX_R_SUM": {
+      "length_mm": 295.2932146978484,
+      "vias": 12
+    },
+    "MUX_A0": {
+      "length_mm": 192.2037770611928,
+      "vias": 5
+    },
+    "MUX_A1": {
+      "length_mm": 186.31345464960665,
+      "vias": 2
+    },
+    "MUX_A2": {
+      "length_mm": 196.58927038954786,
+      "vias": 10
+    },
+    "PITCH_CV_1": {
+      "length_mm": 38.37613254258919,
+      "vias": 2
+    },
+    "PITCH_CV_2": {
+      "length_mm": 86.03823972179946,
+      "vias": 7
+    },
+    "PITCH_CV_3": {
+      "length_mm": 74.79418599793625,
+      "vias": 2
+    },
+    "PITCH_CV_4": {
+      "length_mm": 173.62695847537023,
+      "vias": 5
+    },
+    "PITCH_CV_5": {
+      "length_mm": 133.25910482079047,
+      "vias": 6
+    },
+    "PITCH_CV_6": {
+      "length_mm": 104.25598110363181,
+      "vias": 3
+    },
+    "PITCH_FB_1": {
+      "length_mm": 9.305662901199087,
+      "vias": 0
+    },
+    "PITCH_FB_2": {
+      "length_mm": 28.130345275798536,
+      "vias": 0
+    },
+    "PITCH_FB_3": {
+      "length_mm": 10.306993722382565,
+      "vias": 0
+    },
+    "PITCH_FB_4": {
+      "length_mm": 27.04469754858378,
+      "vias": 2
+    },
+    "PITCH_FB_5": {
+      "length_mm": 12.44572096862107,
+      "vias": 0
+    },
+    "PITCH_FB_6": {
+      "length_mm": 25.400428709172964,
+      "vias": 0
+    },
+    "PULSE_1": {
+      "length_mm": 168.27790258832007,
+      "vias": 4
+    },
+    "PULSE_2": {
+      "length_mm": 108.38867413532384,
+      "vias": 4
+    },
+    "PULSE_3": {
+      "length_mm": 96.17775236534246,
+      "vias": 2
+    },
+    "PULSE_4": {
+      "length_mm": 208.34491886195474,
+      "vias": 6
+    },
+    "PULSE_5": {
+      "length_mm": 163.78118015315707,
+      "vias": 3
+    },
+    "PULSE_6": {
+      "length_mm": 144.50646002827273,
+      "vias": 5
+    },
+    "PWM_1V25": {
+      "length_mm": 356.3519675598006,
+      "vias": 12
+    },
+    "QSPI_SS": {
+      "length_mm": 25.669446265955855,
+      "vias": 3
+    },
+    "Q_IN_1": {
+      "length_mm": 18.67495680709557,
+      "vias": 2
+    },
+    "Q_IN_2": {
+      "length_mm": 14.475842002871243,
+      "vias": 0
+    },
+    "Q_IN_3": {
+      "length_mm": 8.536772398431502,
+      "vias": 0
+    },
+    "Q_IN_4": {
+      "length_mm": 17.668433559312028,
+      "vias": 2
+    },
+    "Q_IN_5": {
+      "length_mm": 32.84281013056546,
+      "vias": 3
+    },
+    "Q_IN_6": {
+      "length_mm": 8.678751338053473,
+      "vias": 0
+    },
+    "Q_RC_1": {
+      "length_mm": 26.272099509366626,
+      "vias": 4
+    },
+    "Q_RC_2": {
+      "length_mm": 16.683438742260737,
+      "vias": 2
+    },
+    "Q_RC_3": {
+      "length_mm": 32.03705298767169,
+      "vias": 4
+    },
+    "Q_RC_4": {
+      "length_mm": 32.861355169975425,
+      "vias": 2
+    },
+    "Q_RC_5": {
+      "length_mm": 15.323777488566638,
+      "vias": 4
+    },
+    "Q_RC_6": {
+      "length_mm": 29.54608365912177,
+      "vias": 2
+    },
+    "RES_CV_1": {
+      "length_mm": 29.3525958949204,
+      "vias": 2
+    },
+    "RES_CV_2": {
+      "length_mm": 76.19474538770625,
+      "vias": 2
+    },
+    "RES_CV_3": {
+      "length_mm": 74.59721517267135,
+      "vias": 4
+    },
+    "RES_CV_4": {
+      "length_mm": 125.67601441274418,
+      "vias": 4
+    },
+    "RES_CV_5": {
+      "length_mm": 123.25885647369152,
+      "vias": 4
+    },
+    "RES_CV_6": {
+      "length_mm": 75.74726501787372,
+      "vias": 2
+    },
+    "RUN": {
+      "length_mm": 110.58213698831239,
+      "vias": 3
+    },
+    "SAW_1": {
+      "length_mm": 23.83808352425606,
+      "vias": 2
+    },
+    "SAW_2": {
+      "length_mm": 17.406858284897705,
+      "vias": 2
+    },
+    "SAW_3": {
+      "length_mm": 21.78793638875987,
+      "vias": 0
+    },
+    "SAW_4": {
+      "length_mm": 21.484724816904976,
+      "vias": 2
+    },
+    "SAW_5": {
+      "length_mm": 23.859272031403666,
+      "vias": 2
+    },
+    "SAW_6": {
+      "length_mm": 22.631168138516728,
+      "vias": 2
+    },
+    "SHIFT_CHAIN": {
+      "length_mm": 23.544857600365567,
+      "vias": 0
+    },
+    "SPI_MOSI": {
+      "length_mm": 128.15352300753108,
+      "vias": 6
+    },
+    "SPI_SCLK": {
+      "length_mm": 130.9764748260144,
+      "vias": 4
+    },
+    "SWCLK": {
+      "length_mm": 35.27740550150963,
+      "vias": 1
+    },
+    "SWDIO": {
+      "length_mm": 43.5159780475613,
+      "vias": 3
+    },
+    "TCAP_1": {
+      "length_mm": 2.4449494936611664,
+      "vias": 0
+    },
+    "TCAP_2": {
+      "length_mm": 11.263177315256282,
+      "vias": 2
+    },
+    "TCAP_3": {
+      "length_mm": 2.4449494936611664,
+      "vias": 0
+    },
+    "TCAP_4": {
+      "length_mm": 2.4449494936611664,
+      "vias": 0
+    },
+    "TCAP_5": {
+      "length_mm": 9.96994139883589,
+      "vias": 0
+    },
+    "TCAP_6": {
+      "length_mm": 2.4449494936611664,
+      "vias": 0
+    },
+    "TRI_1": {
+      "length_mm": 16.421901956737674,
+      "vias": 2
+    },
+    "TRI_2": {
+      "length_mm": 16.214150290538672,
+      "vias": 2
+    },
+    "TRI_3": {
+      "length_mm": 15.908367145808521,
+      "vias": 2
+    },
+    "TRI_4": {
+      "length_mm": 17.953153858268635,
+      "vias": 2
+    },
+    "TRI_5": {
+      "length_mm": 17.176300055425543,
+      "vias": 2
+    },
+    "TRI_6": {
+      "length_mm": 17.065966580217808,
+      "vias": 2
+    },
+    "TUNE_1": {
+      "length_mm": 98.04942717357565,
+      "vias": 4
+    },
+    "TUNE_2": {
+      "length_mm": 97.02947483876883,
+      "vias": 4
+    },
+    "TUNE_3": {
+      "length_mm": 104.33310344755675,
+      "vias": 4
+    },
+    "TUNE_4": {
+      "length_mm": 107.2971936537649,
+      "vias": 4
+    },
+    "TUNE_5": {
+      "length_mm": 100.69185654774897,
+      "vias": 4
+    },
+    "TUNE_6": {
+      "length_mm": 113.21443861777986,
+      "vias": 4
+    },
+    "USB_DM": {
+      "length_mm": 7.757590180780452,
+      "vias": 0
+    },
+    "USB_DP": {
+      "length_mm": 7.177691193458119,
+      "vias": 0
+    },
+    "VBUS": {
+      "length_mm": 84.01242738744389,
+      "vias": 2
+    },
+    "VCA_IN_I_1": {
+      "length_mm": 125.71169013382149,
+      "vias": 4
+    },
+    "VCA_IN_I_2": {
+      "length_mm": 114.39894773504871,
+      "vias": 2
+    },
+    "VCA_IN_I_3": {
+      "length_mm": 152.43205472263213,
+      "vias": 6
+    },
+    "VCA_IN_I_4": {
+      "length_mm": 87.31107017680782,
+      "vias": 2
+    },
+    "VCA_IN_I_5": {
+      "length_mm": 51.757206236184246,
+      "vias": 2
+    },
+    "VCA_IN_I_6": {
+      "length_mm": 114.83461895277527,
+      "vias": 4
+    },
+    "VCA_OUT_I_1": {
+      "length_mm": 99.38733965254023,
+      "vias": 2
+    },
+    "VCA_OUT_I_2": {
+      "length_mm": 116.81670361929163,
+      "vias": 2
+    },
+    "VCA_OUT_I_3": {
+      "length_mm": 153.13709867863375,
+      "vias": 2
+    },
+    "VCA_OUT_I_4": {
+      "length_mm": 59.73820212662181,
+      "vias": 2
+    },
+    "VCA_OUT_I_5": {
+      "length_mm": 56.43048828960421,
+      "vias": 3
+    },
+    "VCA_OUT_I_6": {
+      "length_mm": 118.58857757751633,
+      "vias": 4
+    },
+    "VCA_RC_1": {
+      "length_mm": 16.993832765604363,
+      "vias": 2
+    },
+    "VCA_RC_2": {
+      "length_mm": 15.663057183451635,
+      "vias": 2
+    },
+    "VCA_RC_3": {
+      "length_mm": 19.738521416764634,
+      "vias": 2
+    },
+    "VCA_RC_4": {
+      "length_mm": 13.324699950295184,
+      "vias": 2
+    },
+    "VCA_RC_5": {
+      "length_mm": 15.245640708145357,
+      "vias": 2
+    },
+    "VCA_RC_6": {
+      "length_mm": 20.368477428039316,
+      "vias": 2
+    },
+    "VOICE_AUDIO_1": {
+      "length_mm": 28.210427984701905,
+      "vias": 0
+    },
+    "VOICE_AUDIO_2": {
+      "length_mm": 15.22955916270966,
+      "vias": 0
+    },
+    "VOICE_AUDIO_3": {
+      "length_mm": 16.58362975158599,
+      "vias": 0
+    },
+    "VOICE_AUDIO_4": {
+      "length_mm": 16.293152364545147,
+      "vias": 0
+    },
+    "VOICE_AUDIO_5": {
+      "length_mm": 15.298170282813485,
+      "vias": 0
+    },
+    "VOICE_AUDIO_6": {
+      "length_mm": 16.444016877899706,
+      "vias": 0
+    },
+    "VREF_2V5": {
+      "length_mm": 567.7623730420582,
+      "vias": 21
+    },
+    "VREF_RAW": {
+      "length_mm": 40.89408389700462,
+      "vias": 0
+    },
+    "WAVE_1_0": {
+      "length_mm": 112.17908577298914,
+      "vias": 2
+    },
+    "WAVE_1_1": {
+      "length_mm": 99.73409483949656,
+      "vias": 2
+    },
+    "WAVE_2_0": {
+      "length_mm": 79.92190373805177,
+      "vias": 2
+    },
+    "WAVE_2_1": {
+      "length_mm": 81.8329776824654,
+      "vias": 2
+    },
+    "WAVE_3_0": {
+      "length_mm": 150.31094428881107,
+      "vias": 4
+    },
+    "WAVE_3_1": {
+      "length_mm": 155.08226807605743,
+      "vias": 4
+    },
+    "WAVE_4_0": {
+      "length_mm": 144.13484800601805,
+      "vias": 2
+    },
+    "WAVE_4_1": {
+      "length_mm": 140.45422098789652,
+      "vias": 4
+    },
+    "WAVE_5_0": {
+      "length_mm": 127.0371749972115,
+      "vias": 2
+    },
+    "WAVE_5_1": {
+      "length_mm": 129.37397330404687,
+      "vias": 2
+    },
+    "WAVE_6_0": {
+      "length_mm": 156.0537049639036,
+      "vias": 4
+    },
+    "WAVE_6_1": {
+      "length_mm": 164.31763537178068,
+      "vias": 4
+    },
+    "WAVE_AC_1": {
+      "length_mm": 26.98183258569795,
+      "vias": 0
+    },
+    "WAVE_AC_2": {
+      "length_mm": 7.562741699796953,
+      "vias": 0
+    },
+    "WAVE_AC_3": {
+      "length_mm": 43.298803811952496,
+      "vias": 2
+    },
+    "WAVE_AC_4": {
+      "length_mm": 28.701444549214255,
+      "vias": 0
+    },
+    "WAVE_AC_5": {
+      "length_mm": 7.858753860819525,
+      "vias": 0
+    },
+    "WAVE_AC_6": {
+      "length_mm": 35.57506278692178,
+      "vias": 2
+    },
+    "WAVE_LATCH": {
+      "length_mm": 74.46914778686674,
+      "vias": 2
+    },
+    "WAVE_OE_N": {
+      "length_mm": 90.06996232496712,
+      "vias": 7
+    },
+    "WAVE_OUT_1": {
+      "length_mm": 22.064171443730274,
+      "vias": 2
+    },
+    "WAVE_OUT_2": {
+      "length_mm": 7.397740038480897,
+      "vias": 0
+    },
+    "WAVE_OUT_3": {
+      "length_mm": 4.274784450716211,
+      "vias": 0
+    },
+    "WAVE_OUT_4": {
+      "length_mm": 21.980847114032454,
+      "vias": 2
+    },
+    "WAVE_OUT_5": {
+      "length_mm": 5.786086704807445,
+      "vias": 0
+    },
+    "WAVE_OUT_6": {
+      "length_mm": 8.191247040131724,
+      "vias": 2
+    },
+    "XIN": {
+      "length_mm": 24.086953312209715,
+      "vias": 2
+    },
+    "XOUT": {
+      "length_mm": 6.058202128991416,
+      "vias": 2
+    },
+    "XTAL_OUT": {
+      "length_mm": 11.050549737264745,
+      "vias": 0
+    },
+    "POT_WIPER_15": {
+      "length_mm": 189.881016628806,
+      "vias": 4
+    },
+    "POT_WIPER_7": {
+      "length_mm": 151.29068902153924,
+      "vias": 1
+    },
+    "POT_WIPER_13": {
+      "length_mm": 125.68357036032171,
+      "vias": 1
+    },
+    "POT_ADC": {
+      "length_mm": 31.654571552468134,
+      "vias": 4
+    },
+    "POT_WIPER_2": {
+      "length_mm": 63.835342547435886,
+      "vias": 1
+    },
+    "POT_WIPER_1": {
+      "length_mm": 21.40071492888648,
+      "vias": 1
+    },
+    "POT_S2": {
+      "length_mm": 51.34444893036496,
+      "vias": 4
+    },
+    "POT_WIPER_11": {
+      "length_mm": 156.9080262738623,
+      "vias": 4
+    },
+    "POT_S3": {
+      "length_mm": 60.496562916685704,
+      "vias": 4
+    },
+    "POT_WIPER_6": {
+      "length_mm": 95.73922626453408,
+      "vias": 2
+    },
+    "POT_WIPER_0": {
+      "length_mm": 21.665128060534578,
+      "vias": 0
+    },
+    "POT_WIPER_8": {
+      "length_mm": 100.52269471527207,
+      "vias": 2
+    },
+    "POT_WIPER_4": {
+      "length_mm": 55.513506549024434,
+      "vias": 1
+    },
+    "POT_S1": {
+      "length_mm": 39.96594480108946,
+      "vias": 2
+    },
+    "POT_WIPER_12": {
+      "length_mm": 136.85449416325855,
+      "vias": 1
+    },
+    "POT_COMMON": {
+      "length_mm": 5.087487373415292,
+      "vias": 0
+    },
+    "POT_WIPER_5": {
+      "length_mm": 58.657597701924686,
+      "vias": 1
+    },
+    "POT_WIPER_10": {
+      "length_mm": 120.18953745748205,
+      "vias": 3
+    },
+    "POT_WIPER_3": {
+      "length_mm": 112.90602870618444,
+      "vias": 1
+    },
+    "POT_S0": {
+      "length_mm": 33.31012685158854,
+      "vias": 2
+    },
+    "POT_WIPER_14": {
+      "length_mm": 149.67831536507586,
+      "vias": 4
+    },
+    "POT_WIPER_9": {
+      "length_mm": 89.63955214108938,
+      "vias": 1
+    },
+    "unconnected-(RV1-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV2-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV3-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV4-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV5-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV6-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV7-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV8-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV9-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV10-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV11-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV12-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV13-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV14-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV15-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    },
+    "unconnected-(RV16-MOUNT-PadMP)": {
+      "length_mm": 8.8,
+      "vias": 0
+    }
+  },
+  "copper_layers": [
+    "F.Cu signals/power",
+    "In1.Cu GND",
+    "In2.Cu GND",
+    "B.Cu signals/power"
+  ]
+}

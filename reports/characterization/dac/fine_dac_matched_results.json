@@ -1,0 +1,80 @@
+{
+  "note": "Unbuffered resistor/MOS-switch DAC. Ideal voltage references/digital drivers. No mismatch, noise, settling, octave scaling, voltage-to-current converter or extraction. res_typical used for all runs; FET corner sections do not necessarily vary 6V devices.",
+  "cases": [
+    {
+      "switch_scale": 64,
+      "corner": "typical",
+      "temperature_c": 27,
+      "codes": 4096,
+      "zero_v": 5.20847902523e-09,
+      "fullscale_v": 2.499388049589,
+      "endpoint_lsb_v": 0.0006103511707888941,
+      "max_abs_inl_lsb": 0.5091082511275999,
+      "min_dnl_lsb": -0.6407183249661494,
+      "max_dnl_lsb": 0.002057735401490346,
+      "monotonic": true,
+      "peak_abs_untrimmed_fine_pitch_error_cents": 0.14382851214616216,
+      "max_reference_current_a": 0.0003312980292901
+    },
+    {
+      "switch_scale": 64,
+      "corner": "ff",
+      "temperature_c": 27,
+      "codes": 4096,
+      "zero_v": 6.599644397805e-09,
+      "fullscale_v": 2.499388399933,
+      "endpoint_lsb_v": 0.0006103512560032615,
+      "max_abs_inl_lsb": 0.382886936047953,
+      "min_dnl_lsb": -0.520180323839079,
+      "max_dnl_lsb": 0.0015834373852254835,
+      "monotonic": true,
+      "peak_abs_untrimmed_fine_pitch_error_cents": 0.10817855968160008,
+      "max_reference_current_a": 0.0003313256327681
+    },
+    {
+      "switch_scale": 64,
+      "corner": "ss",
+      "temperature_c": 27,
+      "codes": 4096,
+      "zero_v": 6.030433047665e-09,
+      "fullscale_v": 2.499387449089,
+      "endpoint_lsb_v": 0.0006103510239459259,
+      "max_abs_inl_lsb": 0.7259391502695962,
+      "min_dnl_lsb": -0.840365613921554,
+      "max_dnl_lsb": 0.0028664276543177714,
+      "monotonic": true,
+      "peak_abs_untrimmed_fine_pitch_error_cents": 0.2050708776506638,
+      "max_reference_current_a": 0.0003312582455554
+    },
+    {
+      "switch_scale": 64,
+      "corner": "typical",
+      "temperature_c": 0,
+      "codes": 4096,
+      "zero_v": 4.651644099129e-09,
+      "fullscale_v": 2.499388202377,
+      "endpoint_lsb_v": 0.0006103512082357403,
+      "max_abs_inl_lsb": 0.45972462027430083,
+      "min_dnl_lsb": -0.5784177478015518,
+      "max_dnl_lsb": 0.0018578250508587413,
+      "monotonic": true,
+      "peak_abs_untrimmed_fine_pitch_error_cents": 0.12987713737910936,
+      "max_reference_current_a": 0.0003302245946379
+    },
+    {
+      "switch_scale": 64,
+      "corner": "typical",
+      "temperature_c": 70,
+      "codes": 4096,
+      "zero_v": 7.991734201261e-09,
+      "fullscale_v": 2.499387797894,
+      "endpoint_lsb_v": 0.0006103511086452419,
+      "max_abs_inl_lsb": 0.5890290983288651,
+      "min_dnl_lsb": -0.7427631656988614,
+      "max_dnl_lsb": 0.002382910973662389,
+      "monotonic": true,
+      "peak_abs_untrimmed_fine_pitch_error_cents": 0.16640778136912177,
+      "max_reference_current_a": 0.0003323188800464
+    }
+  ]
+}

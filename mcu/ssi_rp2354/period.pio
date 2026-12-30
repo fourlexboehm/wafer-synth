@@ -1,0 +1,21 @@
+.program ssi_period
+; Measure one rising-edge period with a three-clock counting quantum.
+; Both high/low polling paths have three clocks per decrement; the final
+; low path exits one clock early, offset by the initial mov x instruction.
+.wrap_target
+ wait 0 pin 0
+ wait 1 pin 0
+ mov x, ~null
+high:
+ jmp x-- high_test
+high_test:
+ jmp pin high [1]
+low:
+ jmp x-- low_test
+low_test:
+ jmp pin done
+ jmp low
+done:
+ mov isr, x
+ push noblock
+.wrap

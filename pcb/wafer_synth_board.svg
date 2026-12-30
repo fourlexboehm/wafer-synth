@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1260" viewBox="0 0 2200 1260" font-family="Helvetica, Arial, sans-serif">
+<rect width="2200" height="1260" fill="#ffffff"/>
+<text x="40" y="52.0" font-size="26" text-anchor="start" font-weight="bold" fill="#222">wafer-synth — minimal board: Teensy 3.6 + chip</text>
+<text x="40" y="82.0" font-size="15" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">Preliminary. Pads are named, not package pins (bond map still open). See pcb/README.md.</text>
+<rect x="1000" y="330" width="360" height="670" rx="6" fill="#eaf1ff" stroke="#2b4c8c" stroke-width="3"/>
+<text x="1180" y="800.0" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b4c8c">U1  wafer-synth</text>
+<text x="1180" y="828.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#2b4c8c">6 analog voices · SPI control</text>
+<text x="1180" y="846.8" font-size="15" text-anchor="middle" font-weight="normal" fill="#2b4c8c">GF180MCU · 5 V</text>
+<text x="1008" y="475.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">CLK</text>
+<text x="1008" y="535.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">RST_N</text>
+<text x="1008" y="625.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">bidir[23]  CS_N</text>
+<text x="1008" y="685.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">bidir[21]  SCLK</text>
+<text x="1008" y="745.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">bidir[19]  MOSI</text>
+<text x="1008" y="865.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">bidir[24]  MISO</text>
+<text x="1352" y="455.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">AUDIO_L  analog[0]</text>
+<text x="1352" y="615.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">AUDIO_R  analog[1]</text>
+<text x="1352" y="765.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">IREF  analog[2]</text>
+<text x="1352" y="885.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">VREF  analog[3]</text>
+<text x="1180" y="348.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">VDD / DVDD</text>
+<text x="1180" y="992.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">VSS / DVSS</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1180,1000 1180,1018"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1166,1018 1194,1018"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1171,1023 1189,1023"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1176,1028 1184,1028"/>
+<rect x="300" y="330" width="260" height="610" rx="6" fill="#eefaf0" stroke="#2b7a4c" stroke-width="3"/>
+<text x="430" y="790.0" font-size="21" text-anchor="middle" font-weight="bold" fill="#2b7a4c">U2  Teensy 3.6</text>
+<text x="430" y="816.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#2b7a4c">USB MIDI → SPI control</text>
+<text x="430" y="832.2" font-size="13" text-anchor="middle" font-weight="normal" fill="#2b7a4c">3.3 V I/O, not 5 V tolerant</text>
+<text x="552" y="475.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">pin 3  10 MHz PWM</text>
+<text x="552" y="535.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">pin 9</text>
+<text x="552" y="625.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">pin 10  CS0</text>
+<text x="552" y="685.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">pin 13  SCK0</text>
+<text x="552" y="745.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">pin 11  MOSI0</text>
+<text x="552" y="865.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">pin 12  MISO0</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="560,470 1000,470"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="560,530 1000,530"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="560,620 1000,620"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="560,680 1000,680"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="560,740 1000,740"/>
+<text x="308" y="455.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">USB device</text>
+<text x="308" y="525.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">USB host</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="300,450 210,450"/>
+<circle cx="204" cy="450" r="6" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="192" y="446.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">computer / DAW</text>
+<text x="192" y="462.2" font-size="13" text-anchor="end" font-weight="normal" fill="#222">(USB MIDI + power)</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="300,520 210,520"/>
+<circle cx="204" cy="520" r="6" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="192" y="516.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">USB MIDI keyboard</text>
+<text x="192" y="532.2" font-size="13" text-anchor="end" font-weight="normal" fill="#222">(optional)</text>
+<text x="430" y="932.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">GND</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="430,940 430,958"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="416,958 444,958"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="421,963 439,963"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="426,968 434,968"/>
+<text x="430" y="348.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">VIN  (USB 5 V)</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="430,330 430,190 620,190"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="620,190 650.0,190"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="690.0,190 720,190"/>
+<rect x="650.0" y="181" width="40" height="18" rx="3" fill="#555"/>
+<text x="670.0" y="174.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">ferrite bead</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="720,190 1180,190 1180,330"/>
+<circle cx="780" cy="190" r="4.5" fill="#222"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="780,190 780,220.0"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="780,230.0 780,260"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="766,220.0 794,220.0"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="766,230.0 794,230.0"/>
+<text x="794" y="221.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">100 µF</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="780,260 780,278"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="766,278 794,278"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="771,283 789,283"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="776,288 784,288"/>
+<circle cx="900" cy="190" r="4.5" fill="#222"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="900,190 900,220.0"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="900,230.0 900,260"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="886,220.0 914,220.0"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="886,230.0 914,230.0"/>
+<text x="914" y="221.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">100 nF at every</text>
+<text x="914" y="237.2" font-size="13" text-anchor="start" font-weight="normal" fill="#222">VDD/DVDD pad</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="900,260 900,278"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="886,278 914,278"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="891,283 909,283"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="896,288 904,288"/>
+<text x="1188" y="178.0" font-size="15" text-anchor="start" font-weight="bold" fill="#b03030">+5V_A</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1000,860 880.0,860 885.0,851 895.0,869 905.0,851 915.0,869 925.0,851 935.0,869 940.0,860 820,860"/>
+<text x="910.0" y="844.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">1 kΩ</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="820,860 560,860"/>
+<circle cx="740" cy="860" r="4.5" fill="#222"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="740,860 740,877.0 731,881.6666666666666 749,891.0 731,900.3333333333334 749,909.6666666666666 731,919.0 749,928.3333333333334 740,933.0 740,950"/>
+<text x="756" y="899.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">2 kΩ</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="740,950 740,968"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="726,968 754,968"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="731,973 749,973"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="736,978 744,978"/>
+<text x="640" y="846.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">≈ 3.3 V</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1360,760 1470,760"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1470,760 1470,772.0 1461,776.6666666666666 1479,786.0 1461,795.3333333333334 1479,804.6666666666666 1461,814.0 1479,823.3333333333334 1470,828.0 1470,840"/>
+<text x="1486" y="794.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">R1  390 kΩ 1 %</text>
+<text x="1486" y="810.2" font-size="13" text-anchor="start" font-weight="normal" fill="#222">sets the 10 µA bias</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1470,840 1470,858"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1456,858 1484,858"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1461,863 1479,863"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1466,868 1474,868"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1360,880 1760,880"/>
+<circle cx="1640" cy="880" r="4.5" fill="#222"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1640,880 1640,915.0"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1640,925.0 1640,960"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="1626,915.0 1654,915.0"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="1626,925.0 1654,925.0"/>
+<text x="1626" y="916.0" font-size="13" text-anchor="end" font-weight="normal" fill="#222">10 µF</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1640,960 1640,978"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1626,978 1654,978"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1631,983 1649,983"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1636,988 1644,988"/>
+<circle cx="1760" cy="880" r="4.5" fill="#222"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1760,880 1760,910.0"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1760,930.0 1760,960"/>
+<polygon points="1749,930.0 1771,930.0 1760,910.0" fill="#222"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="1745,905.0 1749,910.0 1771,910.0 1775,915.0"/>
+<text x="1780" y="916.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">U3  LM4040-2.5</text>
+<text x="1780" y="932.2" font-size="13" text-anchor="start" font-weight="normal" fill="#222">shunt reference</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1760,960 1760,978"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1746,978 1774,978"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1751,983 1769,983"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1756,988 1764,988"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1760,780 1760,802.0 1751,806.6666666666666 1769,816.0 1751,825.3333333333334 1769,834.6666666666666 1751,844.0 1769,853.3333333333334 1760,858.0 1760,880"/>
+<text x="1776" y="824.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">560 Ω</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1760,780 1760,758"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1749,758 1771,758"/>
+<text x="1760" y="751.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#b03030">+5V_A</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1360,450 1455.0,450"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1465.0,450 1560,450"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="1455.0,436 1455.0,464"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="1465.0,436 1465.0,464"/>
+<text x="1460.0" y="428.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">10 µF</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1560,450 1980,450"/>
+<circle cx="1660" cy="450" r="4.5" fill="#222"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1660,450 1660,462.0 1651,466.6666666666667 1669,476.0 1651,485.3333333333333 1669,494.6666666666667 1651,504.0 1669,513.3333333333334 1660,518.0 1660,530"/>
+<text x="1676" y="484.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">100 kΩ</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1660,530 1660,548"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1646,548 1674,548"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1651,553 1669,553"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1656,558 1664,558"/>
+<circle cx="1986" cy="450" r="6" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="2000" y="448.0" font-size="14" text-anchor="start" font-weight="bold" fill="#222">AUDIO L</text>
+<text x="2000" y="465.5" font-size="14" text-anchor="start" font-weight="bold" fill="#222">→ line in</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1360,610 1455.0,610"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1465.0,610 1560,610"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="1455.0,596 1455.0,624"/>
+<polyline fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" points="1465.0,596 1465.0,624"/>
+<text x="1460.0" y="588.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">10 µF</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1560,610 1980,610"/>
+<circle cx="1660" cy="610" r="4.5" fill="#222"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1660,610 1660,622.0 1651,626.6666666666666 1669,636.0 1651,645.3333333333334 1669,654.6666666666666 1651,664.0 1669,673.3333333333334 1660,678.0 1660,690"/>
+<text x="1676" y="644.0" font-size="13" text-anchor="start" font-weight="normal" fill="#222">100 kΩ</text>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1660,690 1660,708"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1646,708 1674,708"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1651,713 1669,713"/>
+<polyline fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" points="1656,718 1664,718"/>
+<circle cx="1986" cy="610" r="6" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="2000" y="608.0" font-size="14" text-anchor="start" font-weight="bold" fill="#222">AUDIO R</text>
+<text x="2000" y="625.5" font-size="14" text-anchor="start" font-weight="bold" fill="#222">→ line in</text>
+<text x="1560" y="360.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">On-chip line amplifiers at ~2.5 V DC,</text>
+<text x="1560" y="376.2" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">~0.5 Vpp per voice, up to ~2.2 Vpp:</text>
+<text x="1560" y="392.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">connect to a line input, no preamp.</text>
+<rect x="40" y="1060" width="2120" height="160" rx="6" fill="#fafafa" stroke="#bbb" stroke-width="1"/>
+<text x="64" y="1096.0" font-size="15" text-anchor="start" font-weight="normal" fill="#222">•  SPI inputs switch at ~1.45 V with 5 V DVDD (pad netlist, ngspice), so 3.3 V Teensy outputs drive CLK, RST_N, CS_N, SCLK and MOSI directly.</text>
+<text x="64" y="1128.0" font-size="15" text-anchor="start" font-weight="normal" fill="#222">•  MISO swings to 5 V and the Teensy 3.6 is not 5 V tolerant, hence the 1 kΩ / 2 kΩ divider.</text>
+<text x="64" y="1160.0" font-size="15" text-anchor="start" font-weight="normal" fill="#222">•  Firmware starts the 10 MHz clock on pin 3, holds RST_N low on pin 9, then releases it. One ground plane; keep clock/SPI away from IREF, VREF and audio.</text>
+<text x="64" y="1192.0" font-size="15" text-anchor="start" font-weight="normal" fill="#222">•  VREF loads (24 R-2R DACs, ~1–2 mA, code-dependent) need the shunt reference; a resistor divider would sag and let voices modulate each other.</text>
+</svg>

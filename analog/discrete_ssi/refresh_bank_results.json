@@ -1,0 +1,946 @@
+{
+  "manifest_sha256": "ab901d11737c6bc83efbd9eb230cb516eee45e114e5b99d6e99ced17a5a3bb15",
+  "entries": [
+    {
+      "bank": 0,
+      "address": 0,
+      "mux": "U15",
+      "node": "HOLD_PITCH_1",
+      "type": "PITCH",
+      "voice": 1,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 0,
+      "address": 1,
+      "mux": "U15",
+      "node": "HOLD_CUTOFF_1",
+      "type": "CUTOFF",
+      "voice": 1,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 0,
+      "address": 2,
+      "mux": "U15",
+      "node": "HOLD_RES_1",
+      "type": "RES",
+      "voice": 1,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 0,
+      "address": 3,
+      "mux": "U15",
+      "node": "HOLD_AMP_1",
+      "type": "AMP",
+      "voice": 1,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 0,
+      "address": 4,
+      "mux": "U15",
+      "node": "HOLD_PITCH_2",
+      "type": "PITCH",
+      "voice": 2,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 0,
+      "address": 5,
+      "mux": "U15",
+      "node": "HOLD_CUTOFF_2",
+      "type": "CUTOFF",
+      "voice": 2,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 0,
+      "address": 6,
+      "mux": "U15",
+      "node": "HOLD_RES_2",
+      "type": "RES",
+      "voice": 2,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 0,
+      "address": 7,
+      "mux": "U15",
+      "node": "HOLD_AMP_2",
+      "type": "AMP",
+      "voice": 2,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 1,
+      "address": 0,
+      "mux": "U18",
+      "node": "HOLD_PITCH_3",
+      "type": "PITCH",
+      "voice": 3,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 1,
+      "address": 1,
+      "mux": "U18",
+      "node": "HOLD_CUTOFF_3",
+      "type": "CUTOFF",
+      "voice": 3,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 1,
+      "address": 2,
+      "mux": "U18",
+      "node": "HOLD_RES_3",
+      "type": "RES",
+      "voice": 3,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 1,
+      "address": 3,
+      "mux": "U18",
+      "node": "HOLD_AMP_3",
+      "type": "AMP",
+      "voice": 3,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 1,
+      "address": 4,
+      "mux": "U18",
+      "node": "HOLD_PITCH_4",
+      "type": "PITCH",
+      "voice": 4,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 1,
+      "address": 5,
+      "mux": "U18",
+      "node": "HOLD_CUTOFF_4",
+      "type": "CUTOFF",
+      "voice": 4,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 1,
+      "address": 6,
+      "mux": "U18",
+      "node": "HOLD_RES_4",
+      "type": "RES",
+      "voice": 4,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 1,
+      "address": 7,
+      "mux": "U18",
+      "node": "HOLD_AMP_4",
+      "type": "AMP",
+      "voice": 4,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 2,
+      "address": 0,
+      "mux": "U21",
+      "node": "HOLD_PITCH_5",
+      "type": "PITCH",
+      "voice": 5,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 2,
+      "address": 1,
+      "mux": "U21",
+      "node": "HOLD_CUTOFF_5",
+      "type": "CUTOFF",
+      "voice": 5,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 2,
+      "address": 2,
+      "mux": "U21",
+      "node": "HOLD_RES_5",
+      "type": "RES",
+      "voice": 5,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 2,
+      "address": 3,
+      "mux": "U21",
+      "node": "HOLD_AMP_5",
+      "type": "AMP",
+      "voice": 5,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 2,
+      "address": 4,
+      "mux": "U21",
+      "node": "HOLD_PITCH_6",
+      "type": "PITCH",
+      "voice": 6,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 2,
+      "address": 5,
+      "mux": "U21",
+      "node": "HOLD_CUTOFF_6",
+      "type": "CUTOFF",
+      "voice": 6,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 2,
+      "address": 6,
+      "mux": "U21",
+      "node": "HOLD_RES_6",
+      "type": "RES",
+      "voice": 6,
+      "cap_f": 1e-08
+    },
+    {
+      "bank": 2,
+      "address": 7,
+      "mux": "U21",
+      "node": "HOLD_AMP_6",
+      "type": "AMP",
+      "voice": 6,
+      "cap_f": 1e-08
+    }
+  ],
+  "results": [
+    {
+      "name": "nominal",
+      "rate": 2000,
+      "tau_us": 0.5,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 0,
+      "slot_us": 20.833333333333332,
+      "acquisition_us": 14.000000000333333,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 0.4681967451851321,
+          "max_acquisition_error_cents": 0.04864198265527086,
+          "best_static_trim_residual_cents": 0.06856676428988573,
+          "best_static_trim_offset_cents": -0.3996299808952464,
+          "rms_held_error_cents": 0.40158419499920844,
+          "ideal_vco_average_error_cents": -0.39962735461021115
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 0.4418328111417402,
+          "max_acquisition_error_cents": 0.022275151839377116,
+          "best_static_trim_residual_cents": 0.0685673298399525,
+          "best_static_trim_offset_cents": -0.3732654813017877,
+          "rms_held_error_cents": 0.3753540156364245,
+          "ideal_vco_average_error_cents": -0.37325971719119955
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 0.41544218520293436,
+          "max_acquisition_error_cents": 0.004095000877271104,
+          "best_static_trim_residual_cents": 0.06855489344491869,
+          "best_static_trim_offset_cents": -0.3468872917580157,
+          "rms_held_error_cents": 0.3491324267564817,
+          "ideal_vco_average_error_cents": -0.34688073584695917
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 0.38909696014094663,
+          "max_acquisition_error_cents": 0.030461140847464204,
+          "best_static_trim_residual_cents": 0.06856538399127032,
+          "best_static_trim_offset_cents": -0.3205315761496763,
+          "rms_held_error_cents": 0.3229587784474673,
+          "ideal_vco_average_error_cents": -0.3205227161390349
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 0.4725978230562333,
+          "max_acquisition_error_cents": 0.053039335307758506,
+          "best_static_trim_residual_cents": 0.06856743682373437,
+          "best_static_trim_offset_cents": -0.404030386232499,
+          "rms_held_error_cents": 0.405960008723581,
+          "ideal_vco_average_error_cents": -0.40402434972514706
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 0.3715044758146746,
+          "max_acquisition_error_cents": 0.04803783706435638,
+          "best_static_trim_residual_cents": 0.06855753568750345,
+          "best_static_trim_offset_cents": -0.30294694012717116,
+          "rms_held_error_cents": 0.30551716126149536,
+          "ideal_vco_average_error_cents": -0.3029413256169818
+        }
+      ],
+      "max_held_error_cents": 0.4725978230562333,
+      "within_one_cent_model_goal": true,
+      "within_one_cent_after_ideal_static_trim": true
+    },
+    {
+      "name": "coupling_0p2pf",
+      "rate": 2000,
+      "tau_us": 0.5,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 0.2,
+      "slot_us": 20.833333333333332,
+      "acquisition_us": 14.000000000333333,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 0.47249759676180947,
+          "max_acquisition_error_cents": 0.048642118062836026,
+          "best_static_trim_residual_cents": 0.1375544573487919,
+          "best_static_trim_offset_cents": -0.33494313941301757,
+          "rms_held_error_cents": 0.33570774693665234,
+          "ideal_vco_average_error_cents": -0.3287865064050411
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 0.4687208045292124,
+          "max_acquisition_error_cents": 0.022275289093585116,
+          "best_static_trim_residual_cents": 0.13758954581682303,
+          "best_static_trim_offset_cents": -0.33113125871238935,
+          "rms_held_error_cents": 0.3357466071097606,
+          "ideal_vco_average_error_cents": -0.3274676039584819
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 0.46494343769580837,
+          "max_acquisition_error_cents": 0.0040948790134720525,
+          "best_static_trim_residual_cents": 0.137623513740337,
+          "best_static_trim_offset_cents": -0.3273199239554714,
+          "rms_held_error_cents": 0.33518045405344626,
+          "ideal_vco_average_error_cents": -0.3261397883955982
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 0.4611656191104885,
+          "max_acquisition_error_cents": 0.030461013620595168,
+          "best_static_trim_residual_cents": 0.13766197328212826,
+          "best_static_trim_offset_cents": -0.3235036458283602,
+          "rms_held_error_cents": 0.3340512041200492,
+          "ideal_vco_average_error_cents": -0.32484747010635917
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 0.5672486048572978,
+          "max_acquisition_error_cents": 0.05303948518083246,
+          "best_static_trim_residual_cents": 0.13770765530637163,
+          "best_static_trim_offset_cents": -0.42954094955092614,
+          "rms_held_error_cents": 0.4399929296397378,
+          "ideal_vco_average_error_cents": -0.43341443942414126
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 0.5057057943359666,
+          "max_acquisition_error_cents": 0.048037702491683376,
+          "best_static_trim_residual_cents": 0.13788580517882565,
+          "best_static_trim_offset_cents": -0.367819989157141,
+          "rms_held_error_cents": 0.3812852261665761,
+          "ideal_vco_average_error_cents": -0.3748680517508722
+        }
+      ],
+      "max_held_error_cents": 0.5672486048572978,
+      "within_one_cent_model_goal": true,
+      "within_one_cent_after_ideal_static_trim": true
+    },
+    {
+      "name": "coupling_1pf",
+      "rate": 2000,
+      "tau_us": 0.5,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 1,
+      "slot_us": 20.833333333333332,
+      "acquisition_us": 14.000000000333333,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 0.49504557095801255,
+          "max_acquisition_error_cents": 0.048642659542097455,
+          "best_static_trim_residual_cents": 0.41973152263243607,
+          "best_static_trim_offset_cents": -0.0753140483255765,
+          "rms_held_error_cents": 0.2994442025720589,
+          "ideal_vco_average_error_cents": -0.04544360825261638
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 0.581613148367488,
+          "max_acquisition_error_cents": 0.022275838139833578,
+          "best_static_trim_residual_cents": 0.41978094845193326,
+          "best_static_trim_offset_cents": -0.16183219991555475,
+          "rms_held_error_cents": 0.3389648673982425,
+          "ideal_vco_average_error_cents": -0.14430950206990587
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 0.6681801826897882,
+          "max_acquisition_error_cents": 0.004094392952040948,
+          "best_static_trim_residual_cents": 0.4198159819565106,
+          "best_static_trim_offset_cents": -0.24836420073327758,
+          "rms_held_error_cents": 0.3959657115830106,
+          "ideal_vco_average_error_cents": -0.24317665089220458
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 0.7547467579978218,
+          "max_acquisition_error_cents": 0.030460505447251762,
+          "best_static_trim_residual_cents": 0.4198542023606322,
+          "best_static_trim_offset_cents": -0.33489255563718956,
+          "rms_held_error_cents": 0.4640767630057992,
+          "ideal_vco_average_error_cents": -0.3421373790608491
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 0.9511655170319955,
+          "max_acquisition_error_cents": 0.05304008632172951,
+          "best_static_trim_residual_cents": 0.4199000897233418,
+          "best_static_trim_offset_cents": -0.5312654273086537,
+          "rms_held_error_cents": 0.6321419408435811,
+          "ideal_vco_average_error_cents": -0.5509561604009623
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 1.0477296876500475,
+          "max_acquisition_error_cents": 0.04803716394135903,
+          "best_static_trim_residual_cents": 0.4200776400830364,
+          "best_static_trim_offset_cents": -0.6276520475670111,
+          "rms_held_error_cents": 0.7264129669156782,
+          "ideal_vco_average_error_cents": -0.6625447644224051
+        }
+      ],
+      "max_held_error_cents": 1.0477296876500475,
+      "within_one_cent_model_goal": false,
+      "within_one_cent_after_ideal_static_trim": true
+    },
+    {
+      "name": "refresh_1khz",
+      "rate": 1000,
+      "tau_us": 0.5,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 0.2,
+      "slot_us": 41.666666666666664,
+      "acquisition_us": 34.833333333666666,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 0.6077939082164673,
+          "max_acquisition_error_cents": 0.04864092814575116,
+          "best_static_trim_residual_cents": 0.20520314334620865,
+          "best_static_trim_offset_cents": -0.40259076487025863,
+          "rms_held_error_cents": 0.4068384510243724,
+          "ideal_vco_average_error_cents": -0.3956396364830887
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 0.6040149756063151,
+          "max_acquisition_error_cents": 0.02227374407507199,
+          "best_static_trim_residual_cents": 0.20523521294598446,
+          "best_static_trim_offset_cents": -0.39877976266033066,
+          "rms_held_error_cents": 0.4079580482854875,
+          "ideal_vco_average_error_cents": -0.39459171596820686
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 0.6002362402943007,
+          "max_acquisition_error_cents": 0.004093444597366158,
+          "best_static_trim_residual_cents": 0.20526921684895783,
+          "best_static_trim_offset_cents": -0.39496702344534285,
+          "rms_held_error_cents": 0.40814376917108075,
+          "ideal_vco_average_error_cents": -0.3935692246642048
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 0.5964575208945178,
+          "max_acquisition_error_cents": 0.030460621636549945,
+          "best_static_trim_residual_cents": 0.2053077143416715,
+          "best_static_trim_offset_cents": -0.39114980655284626,
+          "rms_held_error_cents": 0.40735961594198633,
+          "ideal_vco_average_error_cents": -0.3925391158774817
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 0.7025399166179368,
+          "max_acquisition_error_cents": 0.05303547778161999,
+          "best_static_trim_residual_cents": 0.20535343247814802,
+          "best_static_trim_offset_cents": -0.4971864841397888,
+          "rms_held_error_cents": 0.5124535669277912,
+          "ideal_vco_average_error_cents": -0.5013669826540498
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 0.6409965334263745,
+          "max_acquisition_error_cents": 0.048038753125183575,
+          "best_static_trim_residual_cents": 0.20553163982782507,
+          "best_static_trim_offset_cents": -0.43546489359854945,
+          "rms_held_error_cents": 0.4538510525321987,
+          "ideal_vco_average_error_cents": -0.4432075714228684
+        }
+      ],
+      "max_held_error_cents": 0.7025399166179368,
+      "within_one_cent_model_goal": true,
+      "within_one_cent_after_ideal_static_trim": true
+    },
+    {
+      "name": "refresh_4khz",
+      "rate": 4000,
+      "tau_us": 0.5,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 0.2,
+      "slot_us": 10.416666666666666,
+      "acquisition_us": 3.5833333336666664,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 0.4264249289245603,
+          "max_acquisition_error_cents": 0.07554230894899927,
+          "best_static_trim_residual_cents": 0.1484478930671851,
+          "best_static_trim_offset_cents": -0.2779770358573752,
+          "rms_held_error_cents": 0.291273806269262,
+          "ideal_vco_average_error_cents": -0.2846863975202768
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 0.42749790660698395,
+          "max_acquisition_error_cents": 0.05144600269630928,
+          "best_static_trim_residual_cents": 0.13743070266099444,
+          "best_static_trim_offset_cents": -0.2900672039459895,
+          "rms_held_error_cents": 0.30408741801898836,
+          "ideal_vco_average_error_cents": -0.29618060651207273
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 0.49835616824488227,
+          "max_acquisition_error_cents": 0.10694494221013429,
+          "best_static_trim_residual_cents": 0.1644054619203139,
+          "best_static_trim_offset_cents": -0.33395070632456836,
+          "rms_held_error_cents": 0.33878623351680665,
+          "ideal_vco_average_error_cents": -0.3293988488701491
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 0.5627538007431099,
+          "max_acquisition_error_cents": 0.1553725924910765,
+          "best_static_trim_residual_cents": 0.19138332723688478,
+          "best_static_trim_offset_cents": -0.3713704735062251,
+          "rms_held_error_cents": 0.3721166792467335,
+          "ideal_vco_average_error_cents": -0.3593417015007675
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 0.7327307366756486,
+          "max_acquisition_error_cents": 0.30897730344882746,
+          "best_static_trim_residual_cents": 0.21836919397554055,
+          "best_static_trim_offset_cents": -0.514361542700108,
+          "rms_held_error_cents": 0.511251546612468,
+          "ideal_vco_average_error_cents": -0.4978801545067237
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 0.7770091629566878,
+          "max_acquisition_error_cents": 0.3240347997488868,
+          "best_static_trim_residual_cents": 0.26568751518148304,
+          "best_static_trim_offset_cents": -0.5113216477752047,
+          "rms_held_error_cents": 0.5164351791833405,
+          "ideal_vco_average_error_cents": -0.4943729734046519
+        }
+      ],
+      "max_held_error_cents": 0.7770091629566878,
+      "within_one_cent_model_goal": true,
+      "within_one_cent_after_ideal_static_trim": true
+    },
+    {
+      "name": "note_jump_2khz",
+      "rate": 2000,
+      "tau_us": 0.5,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 0.2,
+      "note_jump": true,
+      "slot_us": 20.833333333333332,
+      "acquisition_us": 14.000000000333333,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 0.5217584723132518,
+          "max_acquisition_error_cents": 0.031018048052056102,
+          "best_static_trim_residual_cents": 0.17021119188135758,
+          "best_static_trim_offset_cents": -0.3515472804318942,
+          "rms_held_error_cents": 0.34463597045041455,
+          "ideal_vco_average_error_cents": -0.3345338085341723
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 0.5140763474454957,
+          "max_acquisition_error_cents": 0.010779185022169457,
+          "best_static_trim_residual_cents": 0.16550232033584855,
+          "best_static_trim_offset_cents": -0.34857402710964713,
+          "rms_held_error_cents": 0.34575197529580787,
+          "ideal_vco_average_error_cents": -0.33556301661215104
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 0.5122697689817102,
+          "max_acquisition_error_cents": 0.010062342717773731,
+          "best_static_trim_residual_cents": 0.1637297101667201,
+          "best_static_trim_offset_cents": -0.34854005881499006,
+          "rms_held_error_cents": 0.3472393391063049,
+          "ideal_vco_average_error_cents": -0.3371703545432853
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 0.5104634096386462,
+          "max_acquisition_error_cents": 0.030298907492394278,
+          "best_static_trim_residual_cents": 0.1619618093003794,
+          "best_static_trim_offset_cents": -0.3485016003382668,
+          "rms_held_error_cents": 0.34910704929724107,
+          "ideal_vco_average_error_cents": -0.33938143196868437
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 0.5735303692299709,
+          "max_acquisition_error_cents": 0.059930241431231934,
+          "best_static_trim_residual_cents": 0.2190342399578249,
+          "best_static_trim_offset_cents": -0.354496129272146,
+          "rms_held_error_cents": 0.39397661970833675,
+          "ideal_vco_average_error_cents": -0.37879272309645245
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 0.5217599699773245,
+          "max_acquisition_error_cents": 0.031018599019447812,
+          "best_static_trim_residual_cents": 0.1672637725415438,
+          "best_static_trim_offset_cents": -0.35449619743578076,
+          "rms_held_error_cents": 0.37383478840902296,
+          "ideal_vco_average_error_cents": -0.36452987998499525
+        }
+      ],
+      "max_held_error_cents": 0.5735303692299709,
+      "within_one_cent_model_goal": true,
+      "within_one_cent_after_ideal_static_trim": true
+    },
+    {
+      "name": "note_jump_4khz",
+      "rate": 4000,
+      "tau_us": 0.5,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 0.2,
+      "note_jump": true,
+      "slot_us": 10.416666666666666,
+      "acquisition_us": 3.5833333336666664,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 230.91343630802712,
+          "max_acquisition_error_cents": 252.9567926145269,
+          "best_static_trim_residual_cents": 230.57671499817718,
+          "best_static_trim_offset_cents": -0.33672130984993487,
+          "rms_held_error_cents": 230.27278395551946,
+          "ideal_vco_average_error_cents": 89.59055467290847
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 150.80789461710265,
+          "max_acquisition_error_cents": 165.03473909088603,
+          "best_static_trim_residual_cents": 150.47360299550832,
+          "best_static_trim_offset_cents": -0.3342916215943319,
+          "rms_held_error_cents": 150.18713133185247,
+          "ideal_vco_average_error_cents": 55.39008107184547
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 70.63262346940448,
+          "max_acquisition_error_cents": 77.05710160771794,
+          "best_static_trim_residual_cents": 70.29931239242603,
+          "best_static_trim_offset_cents": -0.33331107697843976,
+          "rms_held_error_cents": 70.02762931415843,
+          "ideal_vco_average_error_cents": 24.2495660588877
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 10.571542774522554,
+          "max_acquisition_error_cents": 11.144240043455937,
+          "best_static_trim_residual_cents": 10.155102335101454,
+          "best_static_trim_offset_cents": -0.416440439421101,
+          "rms_held_error_cents": 10.135959806246543,
+          "ideal_vco_average_error_cents": -3.6826730291889964
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 90.78582415067693,
+          "max_acquisition_error_cents": 99.16448134360841,
+          "best_static_trim_residual_cents": 90.39540787563001,
+          "best_static_trim_offset_cents": -0.3904162750469169,
+          "rms_held_error_cents": 90.38434519443503,
+          "ideal_vco_average_error_cents": -28.333279829617616
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 230.92735807367717,
+          "max_acquisition_error_cents": 252.9827285929069,
+          "best_static_trim_residual_cents": 230.58240624598227,
+          "best_static_trim_offset_cents": -0.3449518276949135,
+          "rms_held_error_cents": 230.5931346160872,
+          "ideal_vco_average_error_cents": -63.15234515004343
+        }
+      ],
+      "max_held_error_cents": 230.92735807367717,
+      "within_one_cent_model_goal": false,
+      "within_one_cent_after_ideal_static_trim": false
+    },
+    {
+      "name": "slow_dac",
+      "rate": 2000,
+      "tau_us": 1,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 0.2,
+      "slot_us": 20.833333333333332,
+      "acquisition_us": 14.000000000333333,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 0.4699706177514073,
+          "max_acquisition_error_cents": 0.04870379076110431,
+          "best_static_trim_residual_cents": 0.13516527077499063,
+          "best_static_trim_offset_cents": -0.3348053469764167,
+          "rms_held_error_cents": 0.3346285525979003,
+          "ideal_vco_average_error_cents": -0.3279851355851224
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 0.46684545337212663,
+          "max_acquisition_error_cents": 0.022616484602071548,
+          "best_static_trim_residual_cents": 0.1366734172601269,
+          "best_static_trim_offset_cents": -0.33017203611199974,
+          "rms_held_error_cents": 0.33443848076651145,
+          "ideal_vco_average_error_cents": -0.3263222747853047
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 0.4636036213947037,
+          "max_acquisition_error_cents": 0.005560445279257919,
+          "best_static_trim_residual_cents": 0.1369252434467505,
+          "best_static_trim_offset_cents": -0.3266783779479532,
+          "rms_held_error_cents": 0.3343193839004092,
+          "ideal_vco_average_error_cents": -0.3254547444004838
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 0.4602639910723383,
+          "max_acquisition_error_cents": 0.03144386337545768,
+          "best_static_trim_residual_cents": 0.13713205187521282,
+          "best_static_trim_offset_cents": -0.32313193919712546,
+          "rms_held_error_cents": 0.3335936360574282,
+          "ideal_vco_average_error_cents": -0.3245801850033212
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 0.5667081770850046,
+          "max_acquisition_error_cents": 0.05464100764172031,
+          "best_static_trim_residual_cents": 0.13730187385281312,
+          "best_static_trim_offset_cents": -0.42940630323219153,
+          "rms_held_error_cents": 0.43996303260169395,
+          "ideal_vco_average_error_cents": -0.43354060207004674
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 0.5056499991799512,
+          "max_acquisition_error_cents": 0.0480993369370708,
+          "best_static_trim_residual_cents": 0.13765432909956132,
+          "best_static_trim_offset_cents": -0.3679956700803899,
+          "rms_held_error_cents": 0.3818871497584224,
+          "ideal_vco_average_error_cents": -0.3756695035237229
+        }
+      ],
+      "max_held_error_cents": 0.5667081770850046,
+      "within_one_cent_model_goal": true,
+      "within_one_cent_after_ideal_static_trim": true
+    },
+    {
+      "name": "leak_charge_stress",
+      "rate": 2000,
+      "tau_us": 0.5,
+      "leak_na": 20,
+      "q_pc": -20,
+      "coupling_pf": 1,
+      "slot_us": 20.833333333333332,
+      "acquisition_us": 14.000000000333333,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 8.44631987432908,
+          "max_acquisition_error_cents": 0.05439515062377609,
+          "best_static_trim_residual_cents": 1.6942617356616108,
+          "best_static_trim_offset_cents": -6.7520581386674685,
+          "rms_held_error_cents": 6.768609641630117,
+          "ideal_vco_average_error_cents": -6.719187371787495
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 8.53288826244194,
+          "max_acquisition_error_cents": 0.028028327516835816,
+          "best_static_trim_residual_cents": 1.6949051978612943,
+          "best_static_trim_offset_cents": -6.837983064580646,
+          "rms_held_error_cents": 6.872707103524852,
+          "ideal_vco_average_error_cents": -6.818031607342752
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 8.619455270213479,
+          "max_acquisition_error_cents": 0.0016616786708212314,
+          "best_static_trim_residual_cents": 1.6955873313710512,
+          "best_static_trim_offset_cents": -6.923867938842427,
+          "rms_held_error_cents": 6.973740038836896,
+          "ideal_vco_average_error_cents": -6.916641018720529
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 8.706021824978265,
+          "max_acquisition_error_cents": 0.024708004189193385,
+          "best_static_trim_residual_cents": 1.696351590366021,
+          "best_static_trim_offset_cents": -7.009670234612244,
+          "rms_held_error_cents": 7.072613725124573,
+          "ideal_vco_average_error_cents": -7.015756044277891
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 8.902440294503222,
+          "max_acquisition_error_cents": 0.05879255885396617,
+          "best_static_trim_residual_cents": 1.6972665716219026,
+          "best_static_trim_offset_cents": -7.2051737228813195,
+          "rms_held_error_cents": 7.277883838993261,
+          "ideal_vco_average_error_cents": -7.224671754666003
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 8.999004451268036,
+          "max_acquisition_error_cents": 0.042284672252606015,
+          "best_static_trim_residual_cents": 1.700827719114315,
+          "best_static_trim_offset_cents": -7.2981767321537205,
+          "rms_held_error_cents": 7.383135371793199,
+          "ideal_vco_average_error_cents": -7.336066594343338
+        }
+      ],
+      "max_held_error_cents": 8.999004451268036,
+      "within_one_cent_model_goal": false,
+      "within_one_cent_after_ideal_static_trim": false
+    },
+    {
+      "name": "unsafe_dac_write_while_enabled",
+      "rate": 2000,
+      "tau_us": 0.5,
+      "leak_na": 1,
+      "q_pc": -1,
+      "coupling_pf": 0.2,
+      "unsafe": true,
+      "slot_us": 20.833333333333332,
+      "acquisition_us": 14.000000000333333,
+      "voices": [
+        {
+          "voice": 1,
+          "max_held_error_cents": 6911.184686168539,
+          "max_acquisition_error_cents": 0.04865937098796458,
+          "best_static_trim_residual_cents": 3599.2429918073053,
+          "best_static_trim_offset_cents": 3311.9416943612337,
+          "rms_held_error_cents": 4613.12289426343,
+          "ideal_vco_average_error_cents": 5320.24629937324
+        },
+        {
+          "voice": 2,
+          "max_held_error_cents": 0.4877108314958178,
+          "max_acquisition_error_cents": 0.1267502618542693,
+          "best_static_trim_residual_cents": 0.21635243453361316,
+          "best_static_trim_offset_cents": -0.27135839696220465,
+          "rms_held_error_cents": 0.26649372255261083,
+          "ideal_vco_average_error_cents": -0.24106201217495823
+        },
+        {
+          "voice": 3,
+          "max_held_error_cents": 0.5079806154476074,
+          "max_acquisition_error_cents": 0.11129576150665342,
+          "best_static_trim_residual_cents": 0.20868361505041122,
+          "best_static_trim_offset_cents": -0.2992970003971962,
+          "rms_held_error_cents": 0.29440409450215976,
+          "ideal_vco_average_error_cents": -0.27433541540121703
+        },
+        {
+          "voice": 4,
+          "max_held_error_cents": 0.5331063138884673,
+          "max_acquisition_error_cents": 0.1028590669956486,
+          "best_static_trim_residual_cents": 0.207019437107121,
+          "best_static_trim_offset_cents": -0.3260868767813463,
+          "rms_held_error_cents": 0.321567012046351,
+          "ideal_vco_average_error_cents": -0.30480354398260073
+        },
+        {
+          "voice": 5,
+          "max_held_error_cents": 0.67393314421615,
+          "max_acquisition_error_cents": 0.1711276774985748,
+          "best_static_trim_residual_cents": 0.21098510814379523,
+          "best_static_trim_offset_cents": -0.4629480360723548,
+          "rms_held_error_cents": 0.4544076645588448,
+          "ideal_vco_average_error_cents": -0.44335344215339983
+        },
+        {
+          "voice": 6,
+          "max_held_error_cents": 0.690885197181359,
+          "max_acquisition_error_cents": 0.15241549602450277,
+          "best_static_trim_residual_cents": 0.23200528222481864,
+          "best_static_trim_offset_cents": -0.45887991495654035,
+          "rms_held_error_cents": 0.44856456031904757,
+          "ideal_vco_average_error_cents": -0.43605363346555726
+        }
+      ],
+      "max_held_error_cents": 6911.184686168539,
+      "within_one_cent_model_goal": false,
+      "within_one_cent_after_ideal_static_trim": false
+    }
+  ],
+  "dac_pitch_lsb_cents": 0.10986328125,
+  "resistor_slope_corner_cents_at_six_octaves": [
+    -22.7604563268895,
+    22.839656473286674
+  ],
+  "proposed_schedule": {
+    "full_bank_refresh_hz": 2000,
+    "slot_us": 20.833333333333332,
+    "spi_clock_hz": 20000000,
+    "spi_frame_bits": 24,
+    "all_muxes_disabled_before_write": true,
+    "acquire_start_us": 6,
+    "acquire_end_us": 20,
+    "release_before_next_slot_us": 0.833333,
+    "audio_run_must_remain_low_until_all_channels_primed": true,
+    "status": "Implemented by the initial SSI firmware; host-tested but untested on hardware"
+  },
+  "assumptions": {
+    "dac": "Quantized 16-bit 2.5 V range; 24-bit SPI at 20 MHz, 2 V/us commanded ramp, 0.5/1 us first-order settling proxies. TI 5 us settling is typical under specified conditions, not a guaranteed full-scale bound.",
+    "mux": "4.5 ohm Ron (published up to 85 C); 10nF C0G at +2% tolerance; 195pF common-bus capacitance proxy; selected channel ideal switch plus specified sensitivity assumptions.",
+    "buffer": "Ideal follower plus 10 MHz single-pole proxy. Does not model actual capacitive-load stability/current limit, PSRR, offset, noise or thermal behavior.",
+    "feedthrough": "Explicit assumed D-S coupling of 0, 0.2 or 1 pF. Published pin capacitances are not substituted for D-S coupling. Charge injection is explicit -1 or -20pC sensitivity.",
+    "pitch": "2.4 gain from manifest and assumed calibrated 1 V/oct; ideal VCO integrates exponential control law. SSI2131 transistor nonlinearity/drift/startup not modeled.",
+    "scope": "24 real capacitor values/topology; valid switch schedule and deliberate invalid schedule. Actual production refresh sequencing is tested separately by firmware_integration.py; this sensitivity suite uses a synthetic schedule."
+  },
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/dac80501.pdf",
+    "https://www.ti.com/lit/ds/symlink/tmux1108.pdf",
+    "https://www.ti.com/lit/ds/symlink/opa2192.pdf"
+  ]
+}

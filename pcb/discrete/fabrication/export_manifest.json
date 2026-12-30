@@ -1,0 +1,38 @@
+{
+  "board_sha256": "9781d763541d1551c0a8919bee55f9f7f2fe3b07e938892cc7b72c1dcecccc7c",
+  "schematic_sha256": {
+    "hold_bank_0.kicad_sch": "4e155d35ec1f6f29804d4c0f8b64e30eba40b7fc513362a84a9f5cd2a65a65d3",
+    "voice_1.kicad_sch": "b08c38f4f76555db93a93ad250507888bba5cd47b1224b00bdffc49b5a3e79c0",
+    "usb_protection.kicad_sch": "42ace59ed6d41ad42bc40f273d69597e5893b0fab397cf0db1ae401950de9345",
+    "hold_bank_1.kicad_sch": "e77d8f702b292931551216e9d83a88cda24c675061e371815174a59a8e2921c4",
+    "discrete.kicad_sch": "9748f9d590d87a93daebc908eee2b76a176dd43360af6438422c0de90650824d",
+    "voice_6.kicad_sch": "21c7403c39615d98f90d684de81558bf260cd3a74df31503ff623a6145ba8fb1",
+    "control_logic.kicad_sch": "8ebde5f9ac467c14ed5d599b41cedbf7976b73e13ee06eacfe1d894f05b2208d",
+    "controller.kicad_sch": "b5512e65ea71af1838735a43c163409ba8356ce1064de9a478172bc5896c6f23",
+    "hold_bank_2.kicad_sch": "e9821d8a7872e95b4480ba9a1c3cc63dbb2f7f341b80c7642e0cb886790fc704",
+    "vca_and_output.kicad_sch": "19fb696470e782cc4c318e93c73e941e55814ce95376974c6c517e59f5510462",
+    "analog_power.kicad_sch": "b9a046d4bc165f5e942b4646b28dc15b4bc9aaf67d534a9d1c7eb00cc540868d",
+    "voice_3.kicad_sch": "3b210ba2c9fefd0664cf06d0b02296dfbbf05e5d03af60f9968c07441da6d77c",
+    "voice_5.kicad_sch": "ce2ad009cebb6398813bac29b4defb04f274a689b1f6476e3ecc5dc96e078df9",
+    "dac_reference.kicad_sch": "cb8beeab068b941b56c4ede2b976715232984fe71347d45630ba158cd90ab806",
+    "voice_2.kicad_sch": "24e07dc081d37f78a685600b1a7f563cab16aa168b6edf7b5c322e053d320f00",
+    "voice_4.kicad_sch": "cc02e8032e31a663ba9fd601fd0b8774652f772ff15b5a1f936c3f2701bb699a",
+    "panel_controls.kicad_sch": "d5c83c6965daba482db30c87680e371b28d4f30f6cbd933b7f30ce7a36273243"
+  },
+  "archive_sha256": "d468664e4f6f9ac606dfb6c9905468df2da40a9be1d1fad926c16c2ab8f25f44",
+  "files": {
+    "discrete-In1_Cu.g1": "405d73aebe58e1d524a860f54f0419470568cd194d805a2e7e7853a8a3a9a3f4",
+    "discrete-PTH.drl": "14acebb97676dd935715730070d51d97ea69a833efd72a88d40827095f698ff7",
+    "discrete-B_Mask.gbs": "20938ae30c81884ecccb4a928c83b164be62ace96e6d6a390f239a75841a9855",
+    "discrete-Edge_Cuts.gm1": "f5c8c29ff00b0edf79d16248fe08c121ff5931f4db0fbe2817f59e34e0f3d1a7",
+    "discrete-NPTH.drl": "91aa4b7c6c014342d61ade6056d94ef6a2a84c729eb9b0673722272ca74f9b15",
+    "discrete-B_Silkscreen.gbo": "c125387e7ce379b20ba6422913e8352affa05cfe6f0db03e91f9e702cf44369e",
+    "discrete-F_Cu.gtl": "a281d7ad4562aafc9ab105efe03a33946ae8f806859ac17e89ea727bc1de8bef",
+    "discrete-F_Silkscreen.gto": "8d6e551c2937030b98788469f5b508f4bdeef92091d02e511416c55a77876a77",
+    "discrete-job.gbrjob": "a43e38dac5fb7649fe966ab827bc05d6e1b9e7414baf999703e0a5f9b41b07f1",
+    "discrete-B_Cu.gbl": "1db9210c05805c5d576479a12369604f8ca24e6615c7840bed9db66a259251c9",
+    "discrete-F_Mask.gts": "1b9fd5894295bcc04ff25436a4e367c11f20705ddde521c9f4fef7e28724580b",
+    "discrete-In2_Cu.g2": "675eb3a327d5e8e2e67617a7dbeb705902f22cec15866794dfee14239725f9d1"
+  },
+  "scope": "Bare-board prototype files; geometric DRC, ERC and net parity passed. Analog operation and USB impedance require separate qualification."
+}

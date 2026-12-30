@@ -1,0 +1,7 @@
+Reference,Quantity,MPN or selection status,Description,Assembly notes,Source
+USB_FRONT,1,Adafruit 5993,Vertical USB-C breakout with two CC pull-downs,M2 insulating spacers on faceplate; short four-wire harness; physical fit pending,https://www.adafruit.com/product/5993
+AUDIO_L AUDIO_R,2,WQP518MA / PJ398SM,Mono Thonkiconn 3.5mm panel-retained jack,Tip/sleeve to J12/J13; unused switch open; wired rear envelope <11mm,https://www.thonk.co.uk/shop/thonkiconn/
+MIDI_IN,1,PJ366ST,Green stereo Thonkiconn 3.5mm jack,"Type A ring J14.1, tip J14.2, sleeve open; wired rear envelope <11mm",https://www.thonk.co.uk/shop/thonkiconn/
+SHIFT,1,Mechanical part selection pending,"Normally open momentary button, 6.35mm panel cutout",J15 active-low GPIO12; current firmware PANIC; wired rear envelope <11mm; exact MPN pending,
+USB_HARNESS,1,JST PH 4-way mating harness,4-circuit JST PH 2mm cable,Crimp pinout must match J3; preserve D+/D- pair; target <=100mm,
+RACK_RIBBON,1,Standard keyed Eurorack 10-pin ribbon,2x5 IDC 2.54mm,Red stripe -12V at J11 pins1/2; rack-side connector matched to supply bus,

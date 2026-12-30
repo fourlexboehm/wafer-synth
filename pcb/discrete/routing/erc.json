@@ -1,0 +1,94 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-30T09:59:38+0800",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff",
+            "violations": []
+        },
+        {
+            "path": "/controller/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/bbac14c7-2d98-584d-82cc-fe0832aec15e",
+            "violations": []
+        },
+        {
+            "path": "/control_logic/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/84c12170-a330-53b5-b118-35e730be752c",
+            "violations": []
+        },
+        {
+            "path": "/dac_reference/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/ec0b82ce-6618-5a8f-a3a9-2dc5d5bf620f",
+            "violations": []
+        },
+        {
+            "path": "/hold_bank_0/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/6808c40f-832c-5bae-b229-d8aba8c1bdc5",
+            "violations": []
+        },
+        {
+            "path": "/hold_bank_1/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/6983d58a-200c-55be-9d77-bb1bf7f99127",
+            "violations": []
+        },
+        {
+            "path": "/hold_bank_2/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/2db44970-c03b-54ba-8296-4ba8da713776",
+            "violations": []
+        },
+        {
+            "path": "/voice_1/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/56b2bfd0-21d6-5a0b-a940-a6a30df50914",
+            "violations": []
+        },
+        {
+            "path": "/voice_2/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/3e87678b-b457-5532-ba06-c8411c5a0db0",
+            "violations": []
+        },
+        {
+            "path": "/voice_3/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/2af1b7b4-0745-5b08-ab21-a59d90a818f9",
+            "violations": []
+        },
+        {
+            "path": "/voice_4/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/b7c1ff90-16a8-564a-8d7f-a86d411afc80",
+            "violations": []
+        },
+        {
+            "path": "/voice_5/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/32d00a01-e4d9-53f9-80e6-2d7ce8bfebfa",
+            "violations": []
+        },
+        {
+            "path": "/voice_6/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/b7e75f48-409a-5c18-ae1a-a85f3a1a42e8",
+            "violations": []
+        },
+        {
+            "path": "/vca_and_output/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/3d5074d9-f6c2-5803-b9b4-60a04127b3f5",
+            "violations": []
+        },
+        {
+            "path": "/analog_power/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/9c0b8cfd-1119-5a04-8869-39e687ac3a61",
+            "violations": []
+        },
+        {
+            "path": "/panel_controls/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/f7fc4ed3-3721-53fe-9880-a35585d49492",
+            "violations": []
+        },
+        {
+            "path": "/usb_protection/",
+            "uuid_path": "/2bc3a30b-e8b9-5610-b999-9ce9e3cd1eff/d5c97ca3-883b-5cff-a015-9dbf41caf722",
+            "violations": []
+        }
+    ],
+    "source": "discrete.kicad_sch"
+}

@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "DiscreteSynth") (type "KiCad") (uri "${KIPRJMOD}/DiscreteSynth.kicad_sym") (options "") (descr "Bundled discrete synth pin-labelled engineering symbols")))

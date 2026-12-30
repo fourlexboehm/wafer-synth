@@ -1,0 +1,16 @@
+{
+  "accepted_for_precision": false,
+  "functional_spi_voice_passed": true,
+  "decoder_all_code_checks_passed": true,
+  "decoder_generic_synth_cells": 794,
+  "decoder_gf180_area_measured": false,
+  "spi_voice_frequency_phases_hz": {
+    "low": 441.4543271353146,
+    "high": 527.6738553434893,
+    "return": 441.8249136232294
+  },
+  "audio_pp_v": 0.19502,
+  "muted_pp_v": 6.60105e-07,
+  "calibration_measurement_completed": false,
+  "note": "Standalone raw oscillator and integrated voice use different load/numerical conditions. Integrated run uses default tolerances; its measured frequencies prove note changes, not cent accuracy. Three corrected-A4 standalone retries aborted. Range/base-current trim, numerical convergence, calibration observations, mismatch/noise and physical macro integration remain open."
+}

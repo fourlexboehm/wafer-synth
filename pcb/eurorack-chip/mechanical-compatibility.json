@@ -1,0 +1,13 @@
+{
+  "source_board_sha256": "3fdf62e8d7127e2dc7f2bb1f5569b3bc3b512c65e1b261abbe98057d9cbabf2f",
+  "retained_pose_count": 97,
+  "pose_differences": [],
+  "potentiometers": 16,
+  "outline_mm": [
+    127,
+    112
+  ],
+  "mounting_holes": 4,
+  "components": 125,
+  "status": "Placement built; routing/DRC pending; COB mapping provisional"
+}

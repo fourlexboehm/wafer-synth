@@ -1,0 +1,9765 @@
+[
+  {
+    "ref": "U1",
+    "val": "RP2354A 2MB in-package flash",
+    "fp": "Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm",
+    "pins": {
+      "46": "+3V3",
+      "53": "+3V3",
+      "54": "+3V3",
+      "47": "GND",
+      "39": "+1V1",
+      "6": "+1V1",
+      "26": "RUN",
+      "51": "USB_DM",
+      "52": "USB_DP",
+      "60": "QSPI_SS",
+      "56": null,
+      "57": null,
+      "59": null,
+      "58": null,
+      "55": null,
+      "21": "XIN",
+      "22": "XOUT",
+      "24": "SWCLK",
+      "25": "SWDIO",
+      "44": "+3V3",
+      "1": "+3V3",
+      "11": "+3V3",
+      "20": "+3V3",
+      "30": "+3V3",
+      "38": "+3V3",
+      "45": "+3V3",
+      "61": "GND",
+      "49": "+3V3",
+      "48": null,
+      "50": "GND",
+      "23": "+1V1",
+      "2": "TUNE_1",
+      "3": "TUNE_2",
+      "4": "TUNE_3",
+      "5": "TUNE_4",
+      "7": null,
+      "8": "TUNE_6",
+      "9": "MUX_A0",
+      "10": "MUX_A1",
+      "12": "MUX_A2",
+      "13": "HOLD_EN_0",
+      "14": "HOLD_EN_1",
+      "15": "HOLD_EN_2",
+      "16": null,
+      "17": "WAVE_OE_N",
+      "18": "POT_S0",
+      "19": "POT_S1",
+      "27": "POT_S2",
+      "28": "DAC_SYNC_N",
+      "29": "SPI_SCLK",
+      "31": "SPI_MOSI",
+      "32": "WAVE_LATCH",
+      "33": "POT_S3",
+      "34": "AUDIO_RUN",
+      "35": null,
+      "36": null,
+      "37": null,
+      "40": "TUNE_5",
+      "41": "POT_ADC",
+      "42": null,
+      "43": null
+    },
+    "names": {
+      "46": "VREG_AVDD",
+      "53": "USB_OTP_VDD",
+      "54": "QSPI_IOVDD",
+      "47": "VREG_PGND",
+      "39": "DVDD",
+      "6": "DVDD",
+      "26": "RUN",
+      "51": "USB_DM",
+      "52": "USB_DP",
+      "60": "~{QSPI_SS}",
+      "56": "QSPI_SCLK",
+      "57": "QSPI_SD0",
+      "59": "QSPI_SD1",
+      "58": "QSPI_SD2",
+      "55": "QSPI_SD3",
+      "21": "XIN",
+      "22": "XOUT",
+      "24": "SWCLK",
+      "25": "SWDIO",
+      "44": "ADC_AVDD",
+      "1": "IOVDD",
+      "11": "IOVDD",
+      "20": "IOVDD",
+      "30": "IOVDD",
+      "38": "IOVDD",
+      "45": "IOVDD",
+      "61": "GND",
+      "49": "VREG_VIN",
+      "48": "VREG_LX",
+      "50": "VREG_FB",
+      "23": "DVDD",
+      "2": "GPIO0",
+      "3": "GPIO1",
+      "4": "GPIO2",
+      "5": "GPIO3",
+      "7": "GPIO4",
+      "8": "GPIO5",
+      "9": "GPIO6",
+      "10": "GPIO7",
+      "12": "GPIO8",
+      "13": "GPIO9",
+      "14": "GPIO10",
+      "15": "GPIO11",
+      "16": "GPIO12",
+      "17": "GPIO13",
+      "18": "GPIO14",
+      "19": "GPIO15",
+      "27": "GPIO16",
+      "28": "GPIO17",
+      "29": "GPIO18",
+      "31": "GPIO19",
+      "32": "GPIO20",
+      "33": "GPIO21",
+      "34": "GPIO22",
+      "35": "GPIO23",
+      "36": "GPIO24",
+      "37": "GPIO25",
+      "40": "GPIO26/ADC0",
+      "41": "GPIO27/ADC1",
+      "42": "GPIO28/ADC2",
+      "43": "GPIO29/ADC3"
+    },
+    "pos": [
+      26.0,
+      22.0
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:U1_QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm"
+  },
+  {
+    "ref": "R10",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "QSPI_SS",
+      "2": "+3V3"
+    },
+    "names": {},
+    "pos": [
+      33.6,
+      16.0
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:R10_R_0603_1608Metric"
+  },
+  {
+    "ref": "SW1",
+    "val": "BOOTSEL",
+    "fp": "Button_Switch_SMD:SW_SPST_TL3342",
+    "pins": {
+      "1": "BOOTSEL",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      10.0,
+      32.0
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:SW1_SW_SPST_TL3342"
+  },
+  {
+    "ref": "R11",
+    "val": "1k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "QSPI_SS",
+      "2": "BOOTSEL"
+    },
+    "names": {},
+    "pos": [
+      17.0,
+      26.5
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:R11_R_0603_1608Metric"
+  },
+  {
+    "ref": "SW2",
+    "val": "RESET",
+    "fp": "Button_Switch_SMD:SW_SPST_TL3342",
+    "pins": {
+      "1": "RUN",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      10.0,
+      40.0
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:SW2_SW_SPST_TL3342"
+  },
+  {
+    "ref": "R12",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "RUN",
+      "2": "+3V3"
+    },
+    "names": {},
+    "pos": [
+      17.0,
+      30.4
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:R12_R_0603_1608Metric"
+  },
+  {
+    "ref": "Y1",
+    "val": "ABM8-272-T3 12MHz CL10pF",
+    "fp": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "pins": {
+      "1": "XIN",
+      "2": "GND",
+      "3": "XTAL_OUT",
+      "4": "GND"
+    },
+    "names": {},
+    "pos": [
+      25.8,
+      31.2
+    ],
+    "angle": -90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:Y1_Crystal_SMD_3225-4Pin_3.2x2.5mm"
+  },
+  {
+    "ref": "R13",
+    "val": "1k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "XOUT",
+      "2": "XTAL_OUT"
+    },
+    "names": {},
+    "pos": [
+      29.55,
+      29.2
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:R13_R_0603_1608Metric"
+  },
+  {
+    "ref": "C10",
+    "val": "15p C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "XIN",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      22.4,
+      30.4
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C10_C_0603_1608Metric"
+  },
+  {
+    "ref": "C11",
+    "val": "15p C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "XTAL_OUT",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      29.4,
+      32.799999
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C11_C_0603_1608Metric"
+  },
+  {
+    "ref": "U4",
+    "val": "AP2112K-3.3",
+    "fp": "Package_TO_SOT_SMD:SOT-23-5",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND",
+      "3": "VBUS",
+      "4": null,
+      "5": "+3V3"
+    },
+    "names": {},
+    "pos": [
+      53.0,
+      32.0
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:U4_SOT-23-5"
+  },
+  {
+    "ref": "C12",
+    "val": "1u 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      48.0,
+      32.0
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C12_C_0603_1608Metric"
+  },
+  {
+    "ref": "C13",
+    "val": "1u 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      52.8,
+      28.8
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C13_C_0603_1608Metric"
+  },
+  {
+    "ref": "C14",
+    "val": "1u 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+1V1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      43.9125,
+      15.05
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C14_C_0603_1608Metric"
+  },
+  {
+    "ref": "C15",
+    "val": "1u 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      25.85,
+      14.775
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C15_C_0603_1608Metric"
+  },
+  {
+    "ref": "C16",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      23.325,
+      16.7
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C16_C_0603_1608Metric"
+  },
+  {
+    "ref": "C17",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      19.525,
+      23.2
+    ],
+    "angle": 180.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C17_C_0603_1608Metric"
+  },
+  {
+    "ref": "C18",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      23.275,
+      27.2
+    ],
+    "angle": 180.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C18_C_0603_1608Metric"
+  },
+  {
+    "ref": "C19",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      30.075,
+      27.2
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C19_C_0603_1608Metric"
+  },
+  {
+    "ref": "C20",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      31.974999,
+      23.5
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C20_C_0603_1608Metric"
+  },
+  {
+    "ref": "C21",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      31.974999,
+      19.6
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C21_C_0603_1608Metric"
+  },
+  {
+    "ref": "C22",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      29.825,
+      16.8
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C22_C_0603_1608Metric"
+  },
+  {
+    "ref": "C23",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+1V1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      26.775,
+      27.2
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C23_C_0603_1608Metric"
+  },
+  {
+    "ref": "C24",
+    "val": "100n 10V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+1V1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      31.974999,
+      21.6
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C24_C_0603_1608Metric"
+  },
+  {
+    "ref": "J3",
+    "val": "USB-C USB2 device",
+    "fp": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "pins": {
+      "A1": "GND",
+      "A4": "VBUS",
+      "A5": "CC1",
+      "A6": "D+",
+      "A7": "D-",
+      "A8": null,
+      "A9": "VBUS",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "VBUS",
+      "B5": "CC2",
+      "B6": "D+",
+      "B7": "D-",
+      "B8": null,
+      "B9": "VBUS",
+      "B12": "GND",
+      "S1": "GND"
+    },
+    "names": {},
+    "pos": [
+      12.0,
+      6.0
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:J3_USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+  },
+  {
+    "ref": "R14",
+    "val": "5.1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CC1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      4.8,
+      5.6
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:R14_R_0603_1608Metric"
+  },
+  {
+    "ref": "R15",
+    "val": "5.1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CC2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      19.2,
+      5.6
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:R15_R_0603_1608Metric"
+  },
+  {
+    "ref": "R16",
+    "val": "27R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "D+",
+      "2": "USB_DP"
+    },
+    "names": {},
+    "pos": [
+      28.7,
+      11.5
+    ],
+    "angle": -90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:R16_R_0603_1608Metric"
+  },
+  {
+    "ref": "R17",
+    "val": "27R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "D-",
+      "2": "USB_DM"
+    },
+    "names": {},
+    "pos": [
+      30.5,
+      11.5
+    ],
+    "angle": -90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:R17_R_0603_1608Metric"
+  },
+  {
+    "ref": "J4",
+    "val": "SWD GND SWCLK SWDIO 3V3",
+    "fp": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "SWCLK",
+      "3": "SWDIO",
+      "4": "+3V3"
+    },
+    "names": {},
+    "pos": [
+      51.0,
+      7.0
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:J4_PinHeader_1x04_P2.54mm_Vertical"
+  },
+  {
+    "ref": "U2",
+    "val": "TLV74311PDBVR 1.1V core LDO",
+    "fp": "Package_TO_SOT_SMD:SOT-23-5",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND",
+      "3": "+3V3",
+      "4": null,
+      "5": "+1V1"
+    },
+    "names": {
+      "1": "IN",
+      "2": "GND",
+      "3": "EN",
+      "4": "NC",
+      "5": "OUT"
+    },
+    "pos": [
+      41.0,
+      18.0
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:U2_SOT-23-5"
+  },
+  {
+    "ref": "C25",
+    "val": "4.7u 10V X7R 10%",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      40.637499,
+      15.05
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C25_C_0603_1608Metric"
+  },
+  {
+    "ref": "C26",
+    "val": "4.7u 10V X7R 10%",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+1V1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      44.9125,
+      17.05
+    ],
+    "angle": 0.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C26_C_0603_1608Metric"
+  },
+  {
+    "ref": "C27",
+    "val": "4.7u 10V X7R 10%",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      37.8625,
+      16.275
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C27_C_0603_1608Metric"
+  },
+  {
+    "ref": "C28",
+    "val": "100n 10V X7R 10%",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+1V1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      20.3,
+      20.425
+    ],
+    "angle": 90.0,
+    "group": "controller",
+    "localfp": "WaferSynth:C28_C_0603_1608Metric"
+  },
+  {
+    "ref": "U10",
+    "val": "SN74HC595PW",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "pins": {
+      "14": "SPI_MOSI",
+      "11": "SPI_SCLK",
+      "10": "RUN",
+      "12": "WAVE_LATCH",
+      "13": "WAVE_OE_N",
+      "16": "+3V3",
+      "8": "GND",
+      "9": "SHIFT_CHAIN",
+      "15": "WAVE_1_0",
+      "1": "WAVE_1_1",
+      "2": "WAVE_2_0",
+      "3": "WAVE_2_1",
+      "4": "WAVE_3_0",
+      "5": "WAVE_3_1",
+      "6": "WAVE_4_0",
+      "7": "WAVE_4_1"
+    },
+    "names": {
+      "14": "SER",
+      "11": "SRCLK",
+      "10": "~{SRCLR}",
+      "12": "RCLK",
+      "13": "~{OE}",
+      "16": "VCC",
+      "8": "GND",
+      "15": "QA",
+      "1": "QB",
+      "2": "QC",
+      "3": "QD",
+      "4": "QE",
+      "5": "QF",
+      "6": "QG",
+      "7": "QH",
+      "9": "QH'"
+    },
+    "pos": [
+      76.0,
+      21.0
+    ],
+    "angle": 0.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:U10_TSSOP-16_4.4x5mm_P0.65mm"
+  },
+  {
+    "ref": "C30",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      79.6375,
+      16.975
+    ],
+    "angle": 0.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:C30_C_0603_1608Metric"
+  },
+  {
+    "ref": "U11",
+    "val": "SN74HC595PW",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "pins": {
+      "14": "SHIFT_CHAIN",
+      "11": "SPI_SCLK",
+      "10": "RUN",
+      "12": "WAVE_LATCH",
+      "13": "WAVE_OE_N",
+      "16": "+3V3",
+      "8": "GND",
+      "9": null,
+      "15": "WAVE_5_0",
+      "1": "WAVE_5_1",
+      "2": "WAVE_6_0",
+      "3": "WAVE_6_1",
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": null
+    },
+    "names": {
+      "14": "SER",
+      "11": "SRCLK",
+      "10": "~{SRCLR}",
+      "12": "RCLK",
+      "13": "~{OE}",
+      "16": "VCC",
+      "8": "GND",
+      "15": "QA",
+      "1": "QB",
+      "2": "QC",
+      "3": "QD",
+      "4": "QE",
+      "5": "QF",
+      "6": "QG",
+      "7": "QH",
+      "9": "QH'"
+    },
+    "pos": [
+      92.0,
+      15.0
+    ],
+    "angle": 0.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:U11_TSSOP-16_4.4x5mm_P0.65mm"
+  },
+  {
+    "ref": "C31",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      94.8625,
+      10.45
+    ],
+    "angle": 90.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:C31_C_0603_1608Metric"
+  },
+  {
+    "ref": "R30",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_OE_N",
+      "2": "+3V3"
+    },
+    "names": {},
+    "pos": [
+      88.4,
+      20.0
+    ],
+    "angle": 0.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:R30_R_0603_1608Metric"
+  },
+  {
+    "ref": "R31",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_LATCH",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      85.2,
+      20.0
+    ],
+    "angle": 90.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:R31_R_0603_1608Metric"
+  },
+  {
+    "ref": "R32",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "DAC_SYNC_N",
+      "2": "+3V3"
+    },
+    "names": {},
+    "pos": [
+      95.6,
+      24.0
+    ],
+    "angle": 0.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:R32_R_0603_1608Metric"
+  },
+  {
+    "ref": "R33",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_EN_0",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      98.8,
+      24.8
+    ],
+    "angle": 90.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:R33_R_0603_1608Metric"
+  },
+  {
+    "ref": "R34",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_EN_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      95.6,
+      26.4
+    ],
+    "angle": 0.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:R34_R_0603_1608Metric"
+  },
+  {
+    "ref": "R35",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_EN_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      92.4,
+      24.8
+    ],
+    "angle": 90.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:R35_R_0603_1608Metric"
+  },
+  {
+    "ref": "R36",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AUDIO_RUN",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      100.4,
+      20.8
+    ],
+    "angle": 90.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:R36_R_0603_1608Metric"
+  },
+  {
+    "ref": "U12",
+    "val": "SN74LVC14APW",
+    "fp": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+    "pins": {
+      "1": "PULSE_1",
+      "2": "TUNE_1",
+      "3": "PULSE_2",
+      "4": "TUNE_2",
+      "5": "PULSE_3",
+      "6": "TUNE_3",
+      "7": "GND",
+      "8": "TUNE_4",
+      "9": "PULSE_4",
+      "10": "TUNE_5",
+      "11": "PULSE_5",
+      "12": "TUNE_6",
+      "13": "PULSE_6",
+      "14": "+3V3"
+    },
+    "names": {},
+    "pos": [
+      114.0,
+      20.0
+    ],
+    "angle": 0.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:U12_TSSOP-14_4.4x5mm_P0.65mm"
+  },
+  {
+    "ref": "C32",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      117.6375,
+      16.05
+    ],
+    "angle": 0.0,
+    "group": "control_logic",
+    "localfp": "WaferSynth:C32_C_0603_1608Metric"
+  },
+  {
+    "ref": "U13",
+    "val": "DAC80501ZDGSR 16-bit",
+    "fp": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "pins": {
+      "1": "+5V_A",
+      "2": "DAC_RAW",
+      "3": null,
+      "4": "GND",
+      "5": "GND",
+      "6": "SPI_SCLK",
+      "7": "DAC_SYNC_N",
+      "8": "SPI_MOSI",
+      "9": null,
+      "10": "VREF_RAW"
+    },
+    "names": {
+      "1": "VDD",
+      "2": "VOUT",
+      "3": "NC",
+      "4": "AGND",
+      "5": "SPI2C",
+      "6": "SCLK",
+      "7": "SYNC_N",
+      "8": "SDIN",
+      "9": "NC",
+      "10": "VREFIO"
+    },
+    "pos": [
+      142.0,
+      19.0
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:U13_TSSOP-10_3x3mm_P0.5mm"
+  },
+  {
+    "ref": "C33",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      140.625,
+      16.0
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:C33_C_0603_1608Metric"
+  },
+  {
+    "ref": "C34",
+    "val": "1u 10V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VREF_RAW",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      155.6,
+      19.2
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:C34_C_0603_1608Metric"
+  },
+  {
+    "ref": "U14",
+    "val": "OPA2192IDR DAC and reference buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "DAC_DRIVE",
+      "2": "DAC_DRIVE",
+      "3": "DAC_RAW",
+      "4": "-12V_A",
+      "5": "VREF_RAW",
+      "6": "VREF_2V5",
+      "7": "VREF_2V5",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      169.0,
+      19.0
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:U14_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C35",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      172.25,
+      15.094999
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:C35_C_0603_1608Metric"
+  },
+  {
+    "ref": "C36",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      167.3,
+      22.905
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:C36_C_0603_1608Metric"
+  },
+  {
+    "ref": "R37",
+    "val": "100R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "DAC_DRIVE",
+      "2": "DAC_BUS"
+    },
+    "names": {},
+    "pos": [
+      163.6,
+      17.6
+    ],
+    "angle": 90.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:R37_R_0603_1608Metric"
+  },
+  {
+    "ref": "R38",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "PWM_1V25"
+    },
+    "names": {},
+    "pos": [
+      158.0,
+      24.0
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:R38_R_0603_1608Metric"
+  },
+  {
+    "ref": "R39",
+    "val": "10k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PWM_1V25",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      161.2,
+      21.6
+    ],
+    "angle": 90.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:R39_R_0603_1608Metric"
+  },
+  {
+    "ref": "C37",
+    "val": "100n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "PWM_1V25",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      158.0,
+      21.6
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:C37_C_0603_1608Metric"
+  },
+  {
+    "ref": "TP10",
+    "val": "DAC_BUS",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "pins": {
+      "1": "DAC_BUS"
+    },
+    "names": {},
+    "pos": [
+      154.0,
+      22.4
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:TP10_TestPoint_Pad_D1.5mm"
+  },
+  {
+    "ref": "TP11",
+    "val": "VREF_2V5",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "pins": {
+      "1": "VREF_2V5"
+    },
+    "names": {},
+    "pos": [
+      159.6,
+      17.6
+    ],
+    "angle": 0.0,
+    "group": "dac_reference",
+    "localfp": "WaferSynth:TP11_TestPoint_Pad_D1.5mm"
+  },
+  {
+    "ref": "U15",
+    "val": "TMUX1108PWR hold demux",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "pins": {
+      "1": "MUX_A0",
+      "16": "MUX_A1",
+      "15": "MUX_A2",
+      "2": "HOLD_EN_0",
+      "3": "GND",
+      "14": "GND",
+      "13": "+5V_A",
+      "8": "DAC_BUS",
+      "4": "HOLD_PITCH_1",
+      "5": "HOLD_CUTOFF_1",
+      "6": "HOLD_RES_1",
+      "7": "HOLD_AMP_1",
+      "12": "HOLD_PITCH_2",
+      "11": "HOLD_CUTOFF_2",
+      "10": "HOLD_RES_2",
+      "9": "HOLD_AMP_2"
+    },
+    "names": {
+      "14": "GND",
+      "1": "A0",
+      "16": "A1",
+      "15": "A2",
+      "2": "EN",
+      "4": "S1",
+      "5": "S2",
+      "6": "S3",
+      "7": "S4",
+      "12": "S5",
+      "11": "S6",
+      "10": "S7",
+      "9": "S8",
+      "13": "VDD",
+      "3": "VSS",
+      "8": "D"
+    },
+    "pos": [
+      16.0,
+      50.0
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:U15_TSSOP-16_4.4x5mm_P0.65mm"
+  },
+  {
+    "ref": "C38",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      10.362499,
+      50.325
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C38_C_0603_1608Metric"
+  },
+  {
+    "ref": "R40",
+    "val": "14k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_1",
+      "2": "PITCH_FB_1"
+    },
+    "names": {},
+    "pos": [
+      10.45,
+      54.065
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:R40_R_0603_1608Metric"
+  },
+  {
+    "ref": "R41",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_FB_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      10.45,
+      56.065
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:R41_R_0603_1608Metric"
+  },
+  {
+    "ref": "C39",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_PITCH_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      10.5,
+      57.835
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C39_C_0603_1608Metric"
+  },
+  {
+    "ref": "C40",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_CUTOFF_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      27.5,
+      63.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C40_C_0603_1608Metric"
+  },
+  {
+    "ref": "C41",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_RES_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      43.5,
+      63.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C41_C_0603_1608Metric"
+  },
+  {
+    "ref": "R42",
+    "val": "3.20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_CV_1",
+      "2": "AMP_FB_1"
+    },
+    "names": {},
+    "pos": [
+      45.699999,
+      69.115
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:R42_R_0603_1608Metric"
+  },
+  {
+    "ref": "R43",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_FB_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      43.449999,
+      71.865
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:R43_R_0603_1608Metric"
+  },
+  {
+    "ref": "C42",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_AMP_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      43.5,
+      73.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C42_C_0603_1608Metric"
+  },
+  {
+    "ref": "C43",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      21.5,
+      55.295
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C43_C_0603_1608Metric"
+  },
+  {
+    "ref": "C44",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      14.3,
+      61.105
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C44_C_0603_1608Metric"
+  },
+  {
+    "ref": "R44",
+    "val": "14k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_2",
+      "2": "PITCH_FB_2"
+    },
+    "names": {},
+    "pos": [
+      22.55,
+      59.835
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:R44_R_0603_1608Metric"
+  },
+  {
+    "ref": "R45",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_FB_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      21.55,
+      57.835
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:R45_R_0603_1608Metric"
+  },
+  {
+    "ref": "C45",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_PITCH_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      19.25,
+      61.105
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C45_C_0603_1608Metric"
+  },
+  {
+    "ref": "C46",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_CUTOFF_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      36.25,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C46_C_0603_1608Metric"
+  },
+  {
+    "ref": "C47",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_RES_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      52.25,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C47_C_0603_1608Metric"
+  },
+  {
+    "ref": "R46",
+    "val": "3.20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_CV_2",
+      "2": "AMP_FB_2"
+    },
+    "names": {},
+    "pos": [
+      54.55,
+      71.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:R46_R_0603_1608Metric"
+  },
+  {
+    "ref": "R47",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_FB_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      54.55,
+      73.635
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:R47_R_0603_1608Metric"
+  },
+  {
+    "ref": "C48",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_AMP_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      52.25,
+      76.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C48_C_0603_1608Metric"
+  },
+  {
+    "ref": "C49",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      36.25,
+      59.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C49_C_0603_1608Metric"
+  },
+  {
+    "ref": "C50",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      31.299999,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C50_C_0603_1608Metric"
+  },
+  {
+    "ref": "U18",
+    "val": "TMUX1108PWR hold demux",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "pins": {
+      "1": "MUX_A0",
+      "16": "MUX_A1",
+      "15": "MUX_A2",
+      "2": "HOLD_EN_1",
+      "3": "GND",
+      "14": "GND",
+      "13": "+5V_A",
+      "8": "DAC_BUS",
+      "4": "HOLD_PITCH_3",
+      "5": "HOLD_CUTOFF_3",
+      "6": "HOLD_RES_3",
+      "7": "HOLD_AMP_3",
+      "12": "HOLD_PITCH_4",
+      "11": "HOLD_CUTOFF_4",
+      "10": "HOLD_RES_4",
+      "9": "HOLD_AMP_4"
+    },
+    "names": {
+      "14": "GND",
+      "1": "A0",
+      "16": "A1",
+      "15": "A2",
+      "2": "EN",
+      "4": "S1",
+      "5": "S2",
+      "6": "S3",
+      "7": "S4",
+      "12": "S5",
+      "11": "S6",
+      "10": "S7",
+      "9": "S8",
+      "13": "VDD",
+      "3": "VSS",
+      "8": "D"
+    },
+    "pos": [
+      95.0,
+      50.0
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:U18_TSSOP-16_4.4x5mm_P0.65mm"
+  },
+  {
+    "ref": "C51",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      89.3625,
+      50.325
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C51_C_0603_1608Metric"
+  },
+  {
+    "ref": "R48",
+    "val": "14k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_3",
+      "2": "PITCH_FB_3"
+    },
+    "names": {},
+    "pos": [
+      89.45,
+      55.315
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:R48_R_0603_1608Metric"
+  },
+  {
+    "ref": "R49",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_FB_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      89.2,
+      53.315
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:R49_R_0603_1608Metric"
+  },
+  {
+    "ref": "C52",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_PITCH_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      89.5,
+      57.085
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C52_C_0603_1608Metric"
+  },
+  {
+    "ref": "C53",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_CUTOFF_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      89.5,
+      63.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C53_C_0603_1608Metric"
+  },
+  {
+    "ref": "C54",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_RES_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      105.5,
+      63.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C54_C_0603_1608Metric"
+  },
+  {
+    "ref": "R50",
+    "val": "3.20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_CV_3",
+      "2": "AMP_FB_3"
+    },
+    "names": {},
+    "pos": [
+      105.95,
+      68.115
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:R50_R_0603_1608Metric"
+  },
+  {
+    "ref": "R51",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_FB_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      102.2,
+      71.365
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:R51_R_0603_1608Metric"
+  },
+  {
+    "ref": "C55",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_AMP_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      105.5,
+      70.135
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C55_C_0603_1608Metric"
+  },
+  {
+    "ref": "C56",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      100.5,
+      55.045
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C56_C_0603_1608Metric"
+  },
+  {
+    "ref": "C57",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      89.5,
+      58.855
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C57_C_0603_1608Metric"
+  },
+  {
+    "ref": "R52",
+    "val": "14k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_4",
+      "2": "PITCH_FB_4"
+    },
+    "names": {},
+    "pos": [
+      100.55,
+      57.085
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:R52_R_0603_1608Metric"
+  },
+  {
+    "ref": "R53",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_FB_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      103.8,
+      59.085
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:R53_R_0603_1608Metric"
+  },
+  {
+    "ref": "C58",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_PITCH_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      100.5,
+      58.855
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C58_C_0603_1608Metric"
+  },
+  {
+    "ref": "C59",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_CUTOFF_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      98.25,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C59_C_0603_1608Metric"
+  },
+  {
+    "ref": "C60",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_RES_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      116.5,
+      64.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C60_C_0603_1608Metric"
+  },
+  {
+    "ref": "R54",
+    "val": "3.20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_CV_4",
+      "2": "AMP_FB_4"
+    },
+    "names": {},
+    "pos": [
+      116.55,
+      70.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:R54_R_0603_1608Metric"
+  },
+  {
+    "ref": "R55",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_FB_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      116.975,
+      68.06
+    ],
+    "angle": 90.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:R55_R_0603_1608Metric"
+  },
+  {
+    "ref": "C61",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_AMP_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      116.5,
+      72.405
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C61_C_0603_1608Metric"
+  },
+  {
+    "ref": "C62",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      100.5,
+      61.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C62_C_0603_1608Metric"
+  },
+  {
+    "ref": "C63",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      93.3,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C63_C_0603_1608Metric"
+  },
+  {
+    "ref": "U21",
+    "val": "TMUX1108PWR hold demux",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "pins": {
+      "1": "MUX_A0",
+      "16": "MUX_A1",
+      "15": "MUX_A2",
+      "2": "HOLD_EN_2",
+      "3": "GND",
+      "14": "GND",
+      "13": "+5V_A",
+      "8": "DAC_BUS",
+      "4": "HOLD_PITCH_5",
+      "5": "HOLD_CUTOFF_5",
+      "6": "HOLD_RES_5",
+      "7": "HOLD_AMP_5",
+      "12": "HOLD_PITCH_6",
+      "11": "HOLD_CUTOFF_6",
+      "10": "HOLD_RES_6",
+      "9": "HOLD_AMP_6"
+    },
+    "names": {
+      "14": "GND",
+      "1": "A0",
+      "16": "A1",
+      "15": "A2",
+      "2": "EN",
+      "4": "S1",
+      "5": "S2",
+      "6": "S3",
+      "7": "S4",
+      "12": "S5",
+      "11": "S6",
+      "10": "S7",
+      "9": "S8",
+      "13": "VDD",
+      "3": "VSS",
+      "8": "D"
+    },
+    "pos": [
+      164.0,
+      44.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:U21_TSSOP-16_4.4x5mm_P0.65mm"
+  },
+  {
+    "ref": "C64",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      169.6375,
+      43.675
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C64_C_0603_1608Metric"
+  },
+  {
+    "ref": "R56",
+    "val": "14k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_5",
+      "2": "PITCH_FB_5"
+    },
+    "names": {},
+    "pos": [
+      162.775,
+      57.74
+    ],
+    "angle": 90.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:R56_R_0603_1608Metric"
+  },
+  {
+    "ref": "R57",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_FB_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      160.2,
+      57.165
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:R57_R_0603_1608Metric"
+  },
+  {
+    "ref": "C65",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_PITCH_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      159.0,
+      55.185
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C65_C_0603_1608Metric"
+  },
+  {
+    "ref": "C66",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_CUTOFF_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      151.5,
+      63.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C66_C_0603_1608Metric"
+  },
+  {
+    "ref": "C67",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_RES_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      167.5,
+      63.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C67_C_0603_1608Metric"
+  },
+  {
+    "ref": "R58",
+    "val": "3.20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_CV_5",
+      "2": "AMP_FB_5"
+    },
+    "names": {},
+    "pos": [
+      169.7,
+      69.115
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:R58_R_0603_1608Metric"
+  },
+  {
+    "ref": "R59",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_FB_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      167.45,
+      71.865
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:R59_R_0603_1608Metric"
+  },
+  {
+    "ref": "C68",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_AMP_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      167.5,
+      73.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C68_C_0603_1608Metric"
+  },
+  {
+    "ref": "C69",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      169.5,
+      49.395
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C69_C_0603_1608Metric"
+  },
+  {
+    "ref": "C70",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      162.3,
+      55.205
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C70_C_0603_1608Metric"
+  },
+  {
+    "ref": "R60",
+    "val": "14k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_6",
+      "2": "PITCH_FB_6"
+    },
+    "names": {},
+    "pos": [
+      170.549999,
+      53.935
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:R60_R_0603_1608Metric"
+  },
+  {
+    "ref": "R61",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_FB_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      169.549999,
+      51.935
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:R61_R_0603_1608Metric"
+  },
+  {
+    "ref": "C71",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_PITCH_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      167.25,
+      55.205
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C71_C_0603_1608Metric"
+  },
+  {
+    "ref": "C72",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_CUTOFF_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      160.25,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C72_C_0603_1608Metric"
+  },
+  {
+    "ref": "C73",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_RES_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      176.25,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C73_C_0603_1608Metric"
+  },
+  {
+    "ref": "R62",
+    "val": "3.20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_CV_6",
+      "2": "AMP_FB_6"
+    },
+    "names": {},
+    "pos": [
+      178.549999,
+      73.635
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:R62_R_0603_1608Metric"
+  },
+  {
+    "ref": "R63",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "AMP_FB_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      178.549999,
+      71.635
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:R63_R_0603_1608Metric"
+  },
+  {
+    "ref": "C74",
+    "val": "10n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "HOLD_AMP_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      176.25,
+      76.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C74_C_0603_1608Metric"
+  },
+  {
+    "ref": "C75",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      160.25,
+      59.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C75_C_0603_1608Metric"
+  },
+  {
+    "ref": "C76",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      155.3,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C76_C_0603_1608Metric"
+  },
+  {
+    "ref": "U24",
+    "val": "SSI2131SS-TU",
+    "fp": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "pins": {
+      "1": "SAW_1",
+      "2": "PULSE_1",
+      "3": "PWM_1V25",
+      "4": "TRI_1",
+      "5": "HF_TRACK_1",
+      "6": "EXPO_1",
+      "7": "-12V_A",
+      "8": "TCAP_1",
+      "9": "GND",
+      "10": "GND",
+      "11": null,
+      "12": "LIN_FREQ_1",
+      "13": "EXPO_SCALE_1",
+      "14": "VREF_2V5",
+      "15": "BW_COMP_1",
+      "16": "+5V_A"
+    },
+    "names": {
+      "1": "SAW_OUT",
+      "2": "PULSE_OUT",
+      "3": "PWM_CTRL",
+      "4": "TRI_OUT",
+      "5": "HF_TRACK",
+      "6": "EXPO_FREQ",
+      "7": "V-",
+      "8": "TCAP",
+      "9": "GND",
+      "10": "HARD_SYNC",
+      "11": "SOFT_SYNC",
+      "12": "LIN_FREQ",
+      "13": "EXPO_SCALE",
+      "14": "VREF",
+      "15": "BW_COMP",
+      "16": "V+"
+    },
+    "pos": [
+      12.0,
+      91.0
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:U24_SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  {
+    "ref": "C77",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      15.25,
+      84.555
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C77_C_0603_1608Metric"
+  },
+  {
+    "ref": "C78",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      10.3,
+      97.425
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C78_C_0603_1608Metric"
+  },
+  {
+    "ref": "C79",
+    "val": "3.9n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "TCAP_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      10.3,
+      99.195
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C79_C_0603_1608Metric"
+  },
+  {
+    "ref": "R64",
+    "val": "49.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_1",
+      "2": "EXPO_1"
+    },
+    "names": {},
+    "pos": [
+      6.4,
+      90.4
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R64_R_0603_1608Metric"
+  },
+  {
+    "ref": "R65",
+    "val": "26.7k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "EXPO_SCALE_1"
+    },
+    "names": {},
+    "pos": [
+      17.6,
+      92.8
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R65_R_0603_1608Metric"
+  },
+  {
+    "ref": "R66",
+    "val": "499k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "LIN_FREQ_1"
+    },
+    "names": {},
+    "pos": [
+      20.0,
+      97.0
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R66_R_0603_1608Metric"
+  },
+  {
+    "ref": "R67",
+    "val": "267k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_1",
+      "2": "EXPO_1"
+    },
+    "names": {},
+    "pos": [
+      5.6,
+      87.2
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R67_R_0603_1608Metric"
+  },
+  {
+    "ref": "R68",
+    "val": "4.30k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      5.6,
+      84.8
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R68_R_0603_1608Metric"
+  },
+  {
+    "ref": "R69",
+    "val": "270R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "BW_COMP_1",
+      "2": "BW_RC_1"
+    },
+    "names": {},
+    "pos": [
+      17.6,
+      88.8
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R69_R_0603_1608Metric"
+  },
+  {
+    "ref": "C80",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "BW_RC_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      32.0,
+      104.0
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C80_C_0603_1608Metric"
+  },
+  {
+    "ref": "U25",
+    "val": "TMUX1204DGSR waveform selector",
+    "fp": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "pins": {
+      "1": "WAVE_1_0",
+      "10": "WAVE_1_1",
+      "2": "TRI_1",
+      "9": "SAW_1",
+      "4": "PULSE_1",
+      "7": "GND",
+      "3": "GND",
+      "5": "+3V3",
+      "6": "+5V_A",
+      "8": "WAVE_OUT_1"
+    },
+    "names": {
+      "1": "A0",
+      "10": "A1",
+      "2": "S1",
+      "9": "S2",
+      "4": "S3",
+      "7": "S4",
+      "3": "GND",
+      "5": "EN",
+      "6": "VDD",
+      "8": "D"
+    },
+    "pos": [
+      25.0,
+      97.0
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:U25_TSSOP-10_3x3mm_P0.5mm"
+  },
+  {
+    "ref": "C81",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      26.375,
+      100.0
+    ],
+    "angle": 180.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C81_C_0603_1608Metric"
+  },
+  {
+    "ref": "C82",
+    "val": "1u 16V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "WAVE_OUT_1",
+      "2": "WAVE_AC_1"
+    },
+    "names": {},
+    "pos": [
+      18.0,
+      81.2
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C82_C_1206_3216Metric"
+  },
+  {
+    "ref": "R70",
+    "val": "100k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      30.4,
+      73.8
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R70_R_0603_1608Metric"
+  },
+  {
+    "ref": "R71",
+    "val": "12k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_1",
+      "2": "FILTER_IN_1"
+    },
+    "names": {},
+    "pos": [
+      41.4,
+      80.6
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R71_R_0603_1608Metric"
+  },
+  {
+    "ref": "R72",
+    "val": "200R 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      41.6,
+      83.2
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R72_R_0603_1608Metric"
+  },
+  {
+    "ref": "U26",
+    "val": "SSI2144SS-TU four-pole LPF",
+    "fp": "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm",
+    "pins": {
+      "1": "FILTER_IN_1",
+      "2": "GND",
+      "3": "FILTER_OUT_I_1",
+      "4": "FC4A_1",
+      "5": "FC4B_1",
+      "6": "FC3A_1",
+      "7": "FC3B_1",
+      "8": "-12V_A",
+      "9": "GND",
+      "10": "FC2B_1",
+      "11": "FC2A_1",
+      "12": "FC1B_1",
+      "13": "FC1A_1",
+      "14": "Q_IN_1",
+      "15": "FREQ_IN_1",
+      "16": "+12V_A"
+    },
+    "names": {
+      "1": "SIG_IN+",
+      "2": "SIG_IN-",
+      "13": "C1A",
+      "12": "C1B",
+      "11": "C2A",
+      "10": "C2B",
+      "6": "C3A",
+      "7": "C3B",
+      "4": "C4A",
+      "5": "C4B",
+      "15": "FREQ_CTRL",
+      "14": "Q_CTRL",
+      "16": "V+",
+      "8": "V-",
+      "9": "GND",
+      "3": "OUT"
+    },
+    "pos": [
+      40.0,
+      100.0
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:U26_SSOP-16_3.9x4.9mm_P0.635mm"
+  },
+  {
+    "ref": "C83",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      45.375,
+      97.7775
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C83_C_0603_1608Metric"
+  },
+  {
+    "ref": "C84",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      38.175,
+      103.9725
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C84_C_0603_1608Metric"
+  },
+  {
+    "ref": "C85",
+    "val": "560p C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC4A_1",
+      "2": "FC4B_1"
+    },
+    "names": {},
+    "pos": [
+      29.2,
+      101.2
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C85_C_0603_1608Metric"
+  },
+  {
+    "ref": "C86",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC3A_1",
+      "2": "FC3B_1"
+    },
+    "names": {},
+    "pos": [
+      34.4,
+      96.2
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C86_C_0603_1608Metric"
+  },
+  {
+    "ref": "C87",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC2A_1",
+      "2": "FC2B_1"
+    },
+    "names": {},
+    "pos": [
+      44.8,
+      92.8
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C87_C_0603_1608Metric"
+  },
+  {
+    "ref": "C88",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC1A_1",
+      "2": "FC1B_1"
+    },
+    "names": {},
+    "pos": [
+      41.6,
+      95.2
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C88_C_0603_1608Metric"
+  },
+  {
+    "ref": "C89",
+    "val": "3.3n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      41.4,
+      88.4
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C89_C_0603_1608Metric"
+  },
+  {
+    "ref": "U27",
+    "val": "NE5532DR cutoff and voice output",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "CUTOFF_INV_1",
+      "2": "CUTOFF_SUM_1",
+      "3": "CUTOFF_BIAS_1",
+      "4": "-12V_A",
+      "5": "GND",
+      "6": "VCA_OUT_I_1",
+      "7": "VOICE_AUDIO_1",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      54.0,
+      91.0
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:U27_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C90",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      57.25,
+      87.095
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C90_C_0603_1608Metric"
+  },
+  {
+    "ref": "C91",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      52.3,
+      94.905
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C91_C_0603_1608Metric"
+  },
+  {
+    "ref": "R73",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_CV_1",
+      "2": "CUTOFF_SUM_1"
+    },
+    "names": {},
+    "pos": [
+      48.8,
+      90.4
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R73_R_0603_1608Metric"
+  },
+  {
+    "ref": "R74",
+    "val": "6.65k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_BIAS_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      48.0,
+      94.4
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R74_R_0603_1608Metric"
+  },
+  {
+    "ref": "R75",
+    "val": "20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_1",
+      "2": "CUTOFF_SUM_1"
+    },
+    "names": {},
+    "pos": [
+      51.2,
+      86.4
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R75_R_0603_1608Metric"
+  },
+  {
+    "ref": "R76",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_1",
+      "2": "FREQ_IN_1"
+    },
+    "names": {},
+    "pos": [
+      48.0,
+      86.4
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R76_R_0603_1608Metric"
+  },
+  {
+    "ref": "R77",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "FREQ_IN_1"
+    },
+    "names": {},
+    "pos": [
+      48.8,
+      83.2
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R77_R_0603_1608Metric"
+  },
+  {
+    "ref": "R78",
+    "val": "1k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FREQ_IN_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      47.2,
+      80.8
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R78_R_0603_1608Metric"
+  },
+  {
+    "ref": "R79",
+    "val": "6.19k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "RES_CV_1",
+      "2": "Q_IN_1"
+    },
+    "names": {},
+    "pos": [
+      42.4,
+      85.6
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R79_R_0603_1608Metric"
+  },
+  {
+    "ref": "R80",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "Q_IN_1",
+      "2": "Q_RC_1"
+    },
+    "names": {},
+    "pos": [
+      45.6,
+      84.8
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R80_R_0603_1608Metric"
+  },
+  {
+    "ref": "C92",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "Q_RC_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      29.6,
+      97.0
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C92_C_0603_1608Metric"
+  },
+  {
+    "ref": "R81",
+    "val": "4.99k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      34.2,
+      74.4
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R81_R_0603_1608Metric"
+  },
+  {
+    "ref": "C93",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_1",
+      "2": "FILTER_AC_1"
+    },
+    "names": {},
+    "pos": [
+      33.6,
+      100.0
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C93_C_1206_3216Metric"
+  },
+  {
+    "ref": "R82",
+    "val": "1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_AC_1",
+      "2": "VCA_IN_I_1"
+    },
+    "names": {},
+    "pos": [
+      38.2,
+      74.2
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R82_R_0603_1608Metric"
+  },
+  {
+    "ref": "R83",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VCA_IN_I_1",
+      "2": "VCA_RC_1"
+    },
+    "names": {},
+    "pos": [
+      44.4,
+      81.2
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R83_R_0603_1608Metric"
+  },
+  {
+    "ref": "C94",
+    "val": "560p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VCA_RC_1",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      40.799999,
+      91.2
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C94_C_0603_1608Metric"
+  },
+  {
+    "ref": "R84",
+    "val": "10k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_1",
+      "2": "VCA_OUT_I_1"
+    },
+    "names": {},
+    "pos": [
+      57.6,
+      95.2
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R84_R_0603_1608Metric"
+  },
+  {
+    "ref": "C95",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_1",
+      "2": "VCA_OUT_I_1"
+    },
+    "names": {},
+    "pos": [
+      59.2,
+      91.2
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:C95_C_0603_1608Metric"
+  },
+  {
+    "ref": "R85",
+    "val": "47.5k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_1",
+      "2": "MIX_L_SUM"
+    },
+    "names": {},
+    "pos": [
+      60.8,
+      96.2
+    ],
+    "angle": 90.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R85_R_0603_1608Metric"
+  },
+  {
+    "ref": "R86",
+    "val": "100k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_1",
+      "2": "MIX_R_SUM"
+    },
+    "names": {},
+    "pos": [
+      57.6,
+      97.6
+    ],
+    "angle": 0.0,
+    "group": "voice_1",
+    "localfp": "WaferSynth:R86_R_0603_1608Metric"
+  },
+  {
+    "ref": "U28",
+    "val": "SSI2131SS-TU",
+    "fp": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "pins": {
+      "1": "SAW_2",
+      "2": "PULSE_2",
+      "3": "PWM_1V25",
+      "4": "TRI_2",
+      "5": "HF_TRACK_2",
+      "6": "EXPO_2",
+      "7": "-12V_A",
+      "8": "TCAP_2",
+      "9": "GND",
+      "10": "GND",
+      "11": null,
+      "12": "LIN_FREQ_2",
+      "13": "EXPO_SCALE_2",
+      "14": "VREF_2V5",
+      "15": "BW_COMP_2",
+      "16": "+5V_A"
+    },
+    "names": {
+      "1": "SAW_OUT",
+      "2": "PULSE_OUT",
+      "3": "PWM_CTRL",
+      "4": "TRI_OUT",
+      "5": "HF_TRACK",
+      "6": "EXPO_FREQ",
+      "7": "V-",
+      "8": "TCAP",
+      "9": "GND",
+      "10": "HARD_SYNC",
+      "11": "SOFT_SYNC",
+      "12": "LIN_FREQ",
+      "13": "EXPO_SCALE",
+      "14": "VREF",
+      "15": "BW_COMP",
+      "16": "V+"
+    },
+    "pos": [
+      78.0,
+      101.0
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:U28_SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  {
+    "ref": "C96",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      81.0,
+      94.555
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C96_C_0603_1608Metric"
+  },
+  {
+    "ref": "C97",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      72.5,
+      104.175
+    ],
+    "angle": 180.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C97_C_0603_1608Metric"
+  },
+  {
+    "ref": "C98",
+    "val": "3.9n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "TCAP_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      76.3,
+      107.445
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C98_C_0603_1608Metric"
+  },
+  {
+    "ref": "R87",
+    "val": "49.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_2",
+      "2": "EXPO_2"
+    },
+    "names": {},
+    "pos": [
+      65.4,
+      96.4
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R87_R_0603_1608Metric"
+  },
+  {
+    "ref": "R88",
+    "val": "26.7k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "EXPO_SCALE_2"
+    },
+    "names": {},
+    "pos": [
+      83.6,
+      95.8
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R88_R_0603_1608Metric"
+  },
+  {
+    "ref": "R89",
+    "val": "499k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "LIN_FREQ_2"
+    },
+    "names": {},
+    "pos": [
+      82.0,
+      92.0
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R89_R_0603_1608Metric"
+  },
+  {
+    "ref": "R90",
+    "val": "267k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_2",
+      "2": "EXPO_2"
+    },
+    "names": {},
+    "pos": [
+      58.599999,
+      84.2
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R90_R_0603_1608Metric"
+  },
+  {
+    "ref": "R91",
+    "val": "4.30k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      58.599999,
+      81.8
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R91_R_0603_1608Metric"
+  },
+  {
+    "ref": "R92",
+    "val": "270R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "BW_COMP_2",
+      "2": "BW_RC_2"
+    },
+    "names": {},
+    "pos": [
+      80.6,
+      87.8
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R92_R_0603_1608Metric"
+  },
+  {
+    "ref": "C99",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "BW_RC_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      94.0,
+      96.0
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C99_C_0603_1608Metric"
+  },
+  {
+    "ref": "U29",
+    "val": "TMUX1204DGSR waveform selector",
+    "fp": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "pins": {
+      "1": "WAVE_2_0",
+      "10": "WAVE_2_1",
+      "2": "TRI_2",
+      "9": "SAW_2",
+      "4": "PULSE_2",
+      "7": "GND",
+      "3": "GND",
+      "5": "+3V3",
+      "6": "+5V_A",
+      "8": "WAVE_OUT_2"
+    },
+    "names": {
+      "1": "A0",
+      "10": "A1",
+      "2": "S1",
+      "9": "S2",
+      "4": "S3",
+      "7": "S4",
+      "3": "GND",
+      "5": "EN",
+      "6": "VDD",
+      "8": "D"
+    },
+    "pos": [
+      88.0,
+      91.0
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:U29_TSSOP-10_3x3mm_P0.5mm"
+  },
+  {
+    "ref": "C100",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      92.15,
+      91.225
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C100_C_0603_1608Metric"
+  },
+  {
+    "ref": "C101",
+    "val": "1u 16V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "WAVE_OUT_2",
+      "2": "WAVE_AC_2"
+    },
+    "names": {},
+    "pos": [
+      88.0,
+      87.2
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C101_C_1206_3216Metric"
+  },
+  {
+    "ref": "R93",
+    "val": "100k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      92.4,
+      84.8
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R93_R_0603_1608Metric"
+  },
+  {
+    "ref": "R94",
+    "val": "12k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_2",
+      "2": "FILTER_IN_2"
+    },
+    "names": {},
+    "pos": [
+      96.4,
+      85.6
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R94_R_0603_1608Metric"
+  },
+  {
+    "ref": "R95",
+    "val": "200R 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      98.6,
+      78.2
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R95_R_0603_1608Metric"
+  },
+  {
+    "ref": "U30",
+    "val": "SSI2144SS-TU four-pole LPF",
+    "fp": "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm",
+    "pins": {
+      "1": "FILTER_IN_2",
+      "2": "GND",
+      "3": "FILTER_OUT_I_2",
+      "4": "FC4A_2",
+      "5": "FC4B_2",
+      "6": "FC3A_2",
+      "7": "FC3B_2",
+      "8": "-12V_A",
+      "9": "GND",
+      "10": "FC2B_2",
+      "11": "FC2A_2",
+      "12": "FC1B_2",
+      "13": "FC1A_2",
+      "14": "Q_IN_2",
+      "15": "FREQ_IN_2",
+      "16": "+12V_A"
+    },
+    "names": {
+      "1": "SIG_IN+",
+      "2": "SIG_IN-",
+      "13": "C1A",
+      "12": "C1B",
+      "11": "C2A",
+      "10": "C2B",
+      "6": "C3A",
+      "7": "C3B",
+      "4": "C4A",
+      "5": "C4B",
+      "15": "FREQ_CTRL",
+      "14": "Q_CTRL",
+      "16": "V+",
+      "8": "V-",
+      "9": "GND",
+      "3": "OUT"
+    },
+    "pos": [
+      102.0,
+      100.0
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:U30_SSOP-16_3.9x4.9mm_P0.635mm"
+  },
+  {
+    "ref": "C102",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      107.375,
+      97.7775
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C102_C_0603_1608Metric"
+  },
+  {
+    "ref": "C103",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      100.175,
+      103.9725
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C103_C_0603_1608Metric"
+  },
+  {
+    "ref": "C104",
+    "val": "560p C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC4A_2",
+      "2": "FC4B_2"
+    },
+    "names": {},
+    "pos": [
+      97.2,
+      91.2
+    ],
+    "angle": -90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C104_C_0603_1608Metric"
+  },
+  {
+    "ref": "C105",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC3A_2",
+      "2": "FC3B_2"
+    },
+    "names": {},
+    "pos": [
+      96.4,
+      95.2
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C105_C_0603_1608Metric"
+  },
+  {
+    "ref": "C106",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC2A_2",
+      "2": "FC2B_2"
+    },
+    "names": {},
+    "pos": [
+      106.8,
+      104.8
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C106_C_0603_1608Metric"
+  },
+  {
+    "ref": "C107",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC1A_2",
+      "2": "FC1B_2"
+    },
+    "names": {},
+    "pos": [
+      95.6,
+      99.2
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C107_C_0603_1608Metric"
+  },
+  {
+    "ref": "C108",
+    "val": "3.3n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      98.4,
+      80.4
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C108_C_0603_1608Metric"
+  },
+  {
+    "ref": "U31",
+    "val": "NE5532DR cutoff and voice output",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "CUTOFF_INV_2",
+      "2": "CUTOFF_SUM_2",
+      "3": "CUTOFF_BIAS_2",
+      "4": "-12V_A",
+      "5": "GND",
+      "6": "VCA_OUT_I_2",
+      "7": "VOICE_AUDIO_2",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      113.0,
+      100.0
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:U31_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C109",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      116.25,
+      96.095
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C109_C_0603_1608Metric"
+  },
+  {
+    "ref": "C110",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      112.55,
+      103.905
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C110_C_0603_1608Metric"
+  },
+  {
+    "ref": "R96",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_CV_2",
+      "2": "CUTOFF_SUM_2"
+    },
+    "names": {},
+    "pos": [
+      107.8,
+      100.4
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R96_R_0603_1608Metric"
+  },
+  {
+    "ref": "R97",
+    "val": "6.65k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_BIAS_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      110.0,
+      105.4
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R97_R_0603_1608Metric"
+  },
+  {
+    "ref": "R98",
+    "val": "20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_2",
+      "2": "CUTOFF_SUM_2"
+    },
+    "names": {},
+    "pos": [
+      121.2,
+      83.4
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R98_R_0603_1608Metric"
+  },
+  {
+    "ref": "R99",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_2",
+      "2": "FREQ_IN_2"
+    },
+    "names": {},
+    "pos": [
+      121.0,
+      80.4
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R99_R_0603_1608Metric"
+  },
+  {
+    "ref": "R100",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "FREQ_IN_2"
+    },
+    "names": {},
+    "pos": [
+      116.8,
+      74.2
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R100_R_0603_1608Metric"
+  },
+  {
+    "ref": "R101",
+    "val": "1k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FREQ_IN_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      105.2,
+      73.8
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R101_R_0603_1608Metric"
+  },
+  {
+    "ref": "R102",
+    "val": "6.19k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "RES_CV_2",
+      "2": "Q_IN_2"
+    },
+    "names": {},
+    "pos": [
+      103.4,
+      95.6
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R102_R_0603_1608Metric"
+  },
+  {
+    "ref": "R103",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "Q_IN_2",
+      "2": "Q_RC_2"
+    },
+    "names": {},
+    "pos": [
+      99.6,
+      86.8
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R103_R_0603_1608Metric"
+  },
+  {
+    "ref": "C111",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "Q_RC_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      91.6,
+      96.0
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C111_C_0603_1608Metric"
+  },
+  {
+    "ref": "R104",
+    "val": "4.99k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      93.2,
+      82.4
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R104_R_0603_1608Metric"
+  },
+  {
+    "ref": "C112",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_2",
+      "2": "FILTER_AC_2"
+    },
+    "names": {},
+    "pos": [
+      87.6,
+      84.0
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C112_C_1206_3216Metric"
+  },
+  {
+    "ref": "R105",
+    "val": "1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_AC_2",
+      "2": "VCA_IN_I_2"
+    },
+    "names": {},
+    "pos": [
+      97.2,
+      83.2
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R105_R_0603_1608Metric"
+  },
+  {
+    "ref": "R106",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VCA_IN_I_2",
+      "2": "VCA_RC_2"
+    },
+    "names": {},
+    "pos": [
+      95.4,
+      79.2
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R106_R_0603_1608Metric"
+  },
+  {
+    "ref": "C113",
+    "val": "560p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VCA_RC_2",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      94.8,
+      91.2
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C113_C_0603_1608Metric"
+  },
+  {
+    "ref": "R107",
+    "val": "10k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_2",
+      "2": "VCA_OUT_I_2"
+    },
+    "names": {},
+    "pos": [
+      123.6,
+      98.2
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R107_R_0603_1608Metric"
+  },
+  {
+    "ref": "C114",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_2",
+      "2": "VCA_OUT_I_2"
+    },
+    "names": {},
+    "pos": [
+      121.2,
+      91.2
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:C114_C_0603_1608Metric"
+  },
+  {
+    "ref": "R108",
+    "val": "56.2k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_2",
+      "2": "MIX_L_SUM"
+    },
+    "names": {},
+    "pos": [
+      122.8,
+      95.2
+    ],
+    "angle": 90.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R108_R_0603_1608Metric"
+  },
+  {
+    "ref": "R109",
+    "val": "82.5k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_2",
+      "2": "MIX_R_SUM"
+    },
+    "names": {},
+    "pos": [
+      119.6,
+      97.6
+    ],
+    "angle": 0.0,
+    "group": "voice_2",
+    "localfp": "WaferSynth:R109_R_0603_1608Metric"
+  },
+  {
+    "ref": "U32",
+    "val": "SSI2131SS-TU",
+    "fp": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "pins": {
+      "1": "SAW_3",
+      "2": "PULSE_3",
+      "3": "PWM_1V25",
+      "4": "TRI_3",
+      "5": "HF_TRACK_3",
+      "6": "EXPO_3",
+      "7": "-12V_A",
+      "8": "TCAP_3",
+      "9": "GND",
+      "10": "GND",
+      "11": null,
+      "12": "LIN_FREQ_3",
+      "13": "EXPO_SCALE_3",
+      "14": "VREF_2V5",
+      "15": "BW_COMP_3",
+      "16": "+5V_A"
+    },
+    "names": {
+      "1": "SAW_OUT",
+      "2": "PULSE_OUT",
+      "3": "PWM_CTRL",
+      "4": "TRI_OUT",
+      "5": "HF_TRACK",
+      "6": "EXPO_FREQ",
+      "7": "V-",
+      "8": "TCAP",
+      "9": "GND",
+      "10": "HARD_SYNC",
+      "11": "SOFT_SYNC",
+      "12": "LIN_FREQ",
+      "13": "EXPO_SCALE",
+      "14": "VREF",
+      "15": "BW_COMP",
+      "16": "V+"
+    },
+    "pos": [
+      136.0,
+      91.0
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:U32_SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  {
+    "ref": "C115",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      138.475,
+      83.78
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C115_C_0603_1608Metric"
+  },
+  {
+    "ref": "C116",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      130.5,
+      94.175
+    ],
+    "angle": 180.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C116_C_0603_1608Metric"
+  },
+  {
+    "ref": "C117",
+    "val": "3.9n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "TCAP_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      134.3,
+      97.445
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C117_C_0603_1608Metric"
+  },
+  {
+    "ref": "R110",
+    "val": "49.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_3",
+      "2": "EXPO_3"
+    },
+    "names": {},
+    "pos": [
+      130.4,
+      90.4
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R110_R_0603_1608Metric"
+  },
+  {
+    "ref": "R111",
+    "val": "26.7k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "EXPO_SCALE_3"
+    },
+    "names": {},
+    "pos": [
+      144.6,
+      96.8
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R111_R_0603_1608Metric"
+  },
+  {
+    "ref": "R112",
+    "val": "499k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "LIN_FREQ_3"
+    },
+    "names": {},
+    "pos": [
+      139.0,
+      99.0
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R112_R_0603_1608Metric"
+  },
+  {
+    "ref": "R113",
+    "val": "267k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_3",
+      "2": "EXPO_3"
+    },
+    "names": {},
+    "pos": [
+      129.6,
+      87.2
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R113_R_0603_1608Metric"
+  },
+  {
+    "ref": "R114",
+    "val": "4.30k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      129.6,
+      84.8
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R114_R_0603_1608Metric"
+  },
+  {
+    "ref": "R115",
+    "val": "270R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "BW_COMP_3",
+      "2": "BW_RC_3"
+    },
+    "names": {},
+    "pos": [
+      141.6,
+      96.8
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R115_R_0603_1608Metric"
+  },
+  {
+    "ref": "C118",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "BW_RC_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      156.0,
+      103.0
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C118_C_0603_1608Metric"
+  },
+  {
+    "ref": "U33",
+    "val": "TMUX1204DGSR waveform selector",
+    "fp": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "pins": {
+      "1": "WAVE_3_0",
+      "10": "WAVE_3_1",
+      "2": "TRI_3",
+      "9": "SAW_3",
+      "4": "PULSE_3",
+      "7": "GND",
+      "3": "GND",
+      "5": "+3V3",
+      "6": "+5V_A",
+      "8": "WAVE_OUT_3"
+    },
+    "names": {
+      "1": "A0",
+      "10": "A1",
+      "2": "S1",
+      "9": "S2",
+      "4": "S3",
+      "7": "S4",
+      "3": "GND",
+      "5": "EN",
+      "6": "VDD",
+      "8": "D"
+    },
+    "pos": [
+      149.0,
+      97.0
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:U33_TSSOP-10_3x3mm_P0.5mm"
+  },
+  {
+    "ref": "C119",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      150.375,
+      100.0
+    ],
+    "angle": 180.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C119_C_0603_1608Metric"
+  },
+  {
+    "ref": "C120",
+    "val": "1u 16V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "WAVE_OUT_3",
+      "2": "WAVE_AC_3"
+    },
+    "names": {},
+    "pos": [
+      155.0,
+      99.2
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C120_C_1206_3216Metric"
+  },
+  {
+    "ref": "R116",
+    "val": "100k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      151.4,
+      73.8
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R116_R_0603_1608Metric"
+  },
+  {
+    "ref": "R117",
+    "val": "12k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_3",
+      "2": "FILTER_IN_3"
+    },
+    "names": {},
+    "pos": [
+      167.4,
+      80.6
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R117_R_0603_1608Metric"
+  },
+  {
+    "ref": "R118",
+    "val": "200R 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      165.6,
+      83.2
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R118_R_0603_1608Metric"
+  },
+  {
+    "ref": "U34",
+    "val": "SSI2144SS-TU four-pole LPF",
+    "fp": "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm",
+    "pins": {
+      "1": "FILTER_IN_3",
+      "2": "GND",
+      "3": "FILTER_OUT_I_3",
+      "4": "FC4A_3",
+      "5": "FC4B_3",
+      "6": "FC3A_3",
+      "7": "FC3B_3",
+      "8": "-12V_A",
+      "9": "GND",
+      "10": "FC2B_3",
+      "11": "FC2A_3",
+      "12": "FC1B_3",
+      "13": "FC1A_3",
+      "14": "Q_IN_3",
+      "15": "FREQ_IN_3",
+      "16": "+12V_A"
+    },
+    "names": {
+      "1": "SIG_IN+",
+      "2": "SIG_IN-",
+      "13": "C1A",
+      "12": "C1B",
+      "11": "C2A",
+      "10": "C2B",
+      "6": "C3A",
+      "7": "C3B",
+      "4": "C4A",
+      "5": "C4B",
+      "15": "FREQ_CTRL",
+      "14": "Q_CTRL",
+      "16": "V+",
+      "8": "V-",
+      "9": "GND",
+      "3": "OUT"
+    },
+    "pos": [
+      164.0,
+      91.0
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:U34_SSOP-16_3.9x4.9mm_P0.635mm"
+  },
+  {
+    "ref": "C121",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      169.375,
+      88.7775
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C121_C_0603_1608Metric"
+  },
+  {
+    "ref": "C122",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      162.175,
+      94.9725
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C122_C_0603_1608Metric"
+  },
+  {
+    "ref": "C123",
+    "val": "560p C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC4A_3",
+      "2": "FC4B_3"
+    },
+    "names": {},
+    "pos": [
+      161.2,
+      98.2
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C123_C_0603_1608Metric"
+  },
+  {
+    "ref": "C124",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC3A_3",
+      "2": "FC3B_3"
+    },
+    "names": {},
+    "pos": [
+      163.4,
+      98.2
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C124_C_0603_1608Metric"
+  },
+  {
+    "ref": "C125",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC2A_3",
+      "2": "FC2B_3"
+    },
+    "names": {},
+    "pos": [
+      168.8,
+      92.8
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C125_C_0603_1608Metric"
+  },
+  {
+    "ref": "C126",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC1A_3",
+      "2": "FC1B_3"
+    },
+    "names": {},
+    "pos": [
+      165.6,
+      95.2
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C126_C_0603_1608Metric"
+  },
+  {
+    "ref": "C127",
+    "val": "3.3n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      162.4,
+      86.4
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C127_C_0603_1608Metric"
+  },
+  {
+    "ref": "U35",
+    "val": "NE5532DR cutoff and voice output",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "CUTOFF_INV_3",
+      "2": "CUTOFF_SUM_3",
+      "3": "CUTOFF_BIAS_3",
+      "4": "-12V_A",
+      "5": "GND",
+      "6": "VCA_OUT_I_3",
+      "7": "VOICE_AUDIO_3",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      178.0,
+      91.0
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:U35_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C128",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      181.25,
+      87.095
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C128_C_0603_1608Metric"
+  },
+  {
+    "ref": "C129",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      176.3,
+      94.905
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C129_C_0603_1608Metric"
+  },
+  {
+    "ref": "R119",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_CV_3",
+      "2": "CUTOFF_SUM_3"
+    },
+    "names": {},
+    "pos": [
+      172.8,
+      90.4
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R119_R_0603_1608Metric"
+  },
+  {
+    "ref": "R120",
+    "val": "6.65k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_BIAS_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      172.0,
+      94.4
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R120_R_0603_1608Metric"
+  },
+  {
+    "ref": "R121",
+    "val": "20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_3",
+      "2": "CUTOFF_SUM_3"
+    },
+    "names": {},
+    "pos": [
+      175.2,
+      86.4
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R121_R_0603_1608Metric"
+  },
+  {
+    "ref": "R122",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_3",
+      "2": "FREQ_IN_3"
+    },
+    "names": {},
+    "pos": [
+      172.0,
+      86.4
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R122_R_0603_1608Metric"
+  },
+  {
+    "ref": "R123",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "FREQ_IN_3"
+    },
+    "names": {},
+    "pos": [
+      172.8,
+      83.2
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R123_R_0603_1608Metric"
+  },
+  {
+    "ref": "R124",
+    "val": "1k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FREQ_IN_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      171.2,
+      80.8
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R124_R_0603_1608Metric"
+  },
+  {
+    "ref": "R125",
+    "val": "6.19k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "RES_CV_3",
+      "2": "Q_IN_3"
+    },
+    "names": {},
+    "pos": [
+      166.4,
+      85.6
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R125_R_0603_1608Metric"
+  },
+  {
+    "ref": "R126",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "Q_IN_3",
+      "2": "Q_RC_3"
+    },
+    "names": {},
+    "pos": [
+      169.6,
+      84.8
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R126_R_0603_1608Metric"
+  },
+  {
+    "ref": "C130",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "Q_RC_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      153.6,
+      103.0
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C130_C_0603_1608Metric"
+  },
+  {
+    "ref": "R127",
+    "val": "4.99k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      155.2,
+      74.4
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R127_R_0603_1608Metric"
+  },
+  {
+    "ref": "C131",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_3",
+      "2": "FILTER_AC_3"
+    },
+    "names": {},
+    "pos": [
+      162.6,
+      80.0
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C131_C_1206_3216Metric"
+  },
+  {
+    "ref": "R128",
+    "val": "1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_AC_3",
+      "2": "VCA_IN_I_3"
+    },
+    "names": {},
+    "pos": [
+      161.2,
+      77.2
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R128_R_0603_1608Metric"
+  },
+  {
+    "ref": "R129",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VCA_IN_I_3",
+      "2": "VCA_RC_3"
+    },
+    "names": {},
+    "pos": [
+      162.4,
+      83.2
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R129_R_0603_1608Metric"
+  },
+  {
+    "ref": "C132",
+    "val": "560p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VCA_RC_3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      158.8,
+      99.2
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C132_C_0603_1608Metric"
+  },
+  {
+    "ref": "R130",
+    "val": "10k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_3",
+      "2": "VCA_OUT_I_3"
+    },
+    "names": {},
+    "pos": [
+      181.6,
+      95.2
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R130_R_0603_1608Metric"
+  },
+  {
+    "ref": "C133",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_3",
+      "2": "VCA_OUT_I_3"
+    },
+    "names": {},
+    "pos": [
+      183.2,
+      91.2
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:C133_C_0603_1608Metric"
+  },
+  {
+    "ref": "R131",
+    "val": "68.1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_3",
+      "2": "MIX_L_SUM"
+    },
+    "names": {},
+    "pos": [
+      184.8,
+      95.2
+    ],
+    "angle": 90.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R131_R_0603_1608Metric"
+  },
+  {
+    "ref": "R132",
+    "val": "68.1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_3",
+      "2": "MIX_R_SUM"
+    },
+    "names": {},
+    "pos": [
+      181.6,
+      97.6
+    ],
+    "angle": 0.0,
+    "group": "voice_3",
+    "localfp": "WaferSynth:R132_R_0603_1608Metric"
+  },
+  {
+    "ref": "U36",
+    "val": "SSI2131SS-TU",
+    "fp": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "pins": {
+      "1": "SAW_4",
+      "2": "PULSE_4",
+      "3": "PWM_1V25",
+      "4": "TRI_4",
+      "5": "HF_TRACK_4",
+      "6": "EXPO_4",
+      "7": "-12V_A",
+      "8": "TCAP_4",
+      "9": "GND",
+      "10": "GND",
+      "11": null,
+      "12": "LIN_FREQ_4",
+      "13": "EXPO_SCALE_4",
+      "14": "VREF_2V5",
+      "15": "BW_COMP_4",
+      "16": "+5V_A"
+    },
+    "names": {
+      "1": "SAW_OUT",
+      "2": "PULSE_OUT",
+      "3": "PWM_CTRL",
+      "4": "TRI_OUT",
+      "5": "HF_TRACK",
+      "6": "EXPO_FREQ",
+      "7": "V-",
+      "8": "TCAP",
+      "9": "GND",
+      "10": "HARD_SYNC",
+      "11": "SOFT_SYNC",
+      "12": "LIN_FREQ",
+      "13": "EXPO_SCALE",
+      "14": "VREF",
+      "15": "BW_COMP",
+      "16": "V+"
+    },
+    "pos": [
+      12.0,
+      133.0
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:U36_SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  {
+    "ref": "C134",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      15.25,
+      126.555
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C134_C_0603_1608Metric"
+  },
+  {
+    "ref": "C135",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      6.5,
+      136.175
+    ],
+    "angle": 180.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C135_C_0603_1608Metric"
+  },
+  {
+    "ref": "C136",
+    "val": "3.9n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "TCAP_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      10.3,
+      139.445
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C136_C_0603_1608Metric"
+  },
+  {
+    "ref": "R133",
+    "val": "49.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_4",
+      "2": "EXPO_4"
+    },
+    "names": {},
+    "pos": [
+      6.4,
+      132.4
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R133_R_0603_1608Metric"
+  },
+  {
+    "ref": "R134",
+    "val": "26.7k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "EXPO_SCALE_4"
+    },
+    "names": {},
+    "pos": [
+      17.6,
+      134.8
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R134_R_0603_1608Metric"
+  },
+  {
+    "ref": "R135",
+    "val": "499k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "LIN_FREQ_4"
+    },
+    "names": {},
+    "pos": [
+      20.0,
+      137.0
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R135_R_0603_1608Metric"
+  },
+  {
+    "ref": "R136",
+    "val": "267k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_4",
+      "2": "EXPO_4"
+    },
+    "names": {},
+    "pos": [
+      5.6,
+      129.199999
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R136_R_0603_1608Metric"
+  },
+  {
+    "ref": "R137",
+    "val": "4.30k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      5.6,
+      126.8
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R137_R_0603_1608Metric"
+  },
+  {
+    "ref": "R138",
+    "val": "270R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "BW_COMP_4",
+      "2": "BW_RC_4"
+    },
+    "names": {},
+    "pos": [
+      17.6,
+      130.8
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R138_R_0603_1608Metric"
+  },
+  {
+    "ref": "C137",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "BW_RC_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      32.0,
+      138.0
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C137_C_0603_1608Metric"
+  },
+  {
+    "ref": "U37",
+    "val": "TMUX1204DGSR waveform selector",
+    "fp": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "pins": {
+      "1": "WAVE_4_0",
+      "10": "WAVE_4_1",
+      "2": "TRI_4",
+      "9": "SAW_4",
+      "4": "PULSE_4",
+      "7": "GND",
+      "3": "GND",
+      "5": "+3V3",
+      "6": "+5V_A",
+      "8": "WAVE_OUT_4"
+    },
+    "names": {
+      "1": "A0",
+      "10": "A1",
+      "2": "S1",
+      "9": "S2",
+      "4": "S3",
+      "7": "S4",
+      "3": "GND",
+      "5": "EN",
+      "6": "VDD",
+      "8": "D"
+    },
+    "pos": [
+      25.0,
+      137.0
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:U37_TSSOP-10_3x3mm_P0.5mm"
+  },
+  {
+    "ref": "C138",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      26.375,
+      140.0
+    ],
+    "angle": 180.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C138_C_0603_1608Metric"
+  },
+  {
+    "ref": "C139",
+    "val": "1u 16V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "WAVE_OUT_4",
+      "2": "WAVE_AC_4"
+    },
+    "names": {},
+    "pos": [
+      18.0,
+      123.199998
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C139_C_1206_3216Metric"
+  },
+  {
+    "ref": "R139",
+    "val": "100k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      41.4,
+      122.8
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R139_R_0603_1608Metric"
+  },
+  {
+    "ref": "R140",
+    "val": "12k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_4",
+      "2": "FILTER_IN_4"
+    },
+    "names": {},
+    "pos": [
+      41.4,
+      117.6
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R140_R_0603_1608Metric"
+  },
+  {
+    "ref": "R141",
+    "val": "200R 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      41.6,
+      125.2
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R141_R_0603_1608Metric"
+  },
+  {
+    "ref": "U38",
+    "val": "SSI2144SS-TU four-pole LPF",
+    "fp": "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm",
+    "pins": {
+      "1": "FILTER_IN_4",
+      "2": "GND",
+      "3": "FILTER_OUT_I_4",
+      "4": "FC4A_4",
+      "5": "FC4B_4",
+      "6": "FC3A_4",
+      "7": "FC3B_4",
+      "8": "-12V_A",
+      "9": "GND",
+      "10": "FC2B_4",
+      "11": "FC2A_4",
+      "12": "FC1B_4",
+      "13": "FC1A_4",
+      "14": "Q_IN_4",
+      "15": "FREQ_IN_4",
+      "16": "+12V_A"
+    },
+    "names": {
+      "1": "SIG_IN+",
+      "2": "SIG_IN-",
+      "13": "C1A",
+      "12": "C1B",
+      "11": "C2A",
+      "10": "C2B",
+      "6": "C3A",
+      "7": "C3B",
+      "4": "C4A",
+      "5": "C4B",
+      "15": "FREQ_CTRL",
+      "14": "Q_CTRL",
+      "16": "V+",
+      "8": "V-",
+      "9": "GND",
+      "3": "OUT"
+    },
+    "pos": [
+      40.0,
+      142.0
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:U38_SSOP-16_3.9x4.9mm_P0.635mm"
+  },
+  {
+    "ref": "C140",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      45.375,
+      141.7775
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C140_C_0603_1608Metric"
+  },
+  {
+    "ref": "C141",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      38.175,
+      145.9725
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C141_C_0603_1608Metric"
+  },
+  {
+    "ref": "C142",
+    "val": "560p C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC4A_4",
+      "2": "FC4B_4"
+    },
+    "names": {},
+    "pos": [
+      45.2,
+      139.199999
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C142_C_0603_1608Metric"
+  },
+  {
+    "ref": "C143",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC3A_4",
+      "2": "FC3B_4"
+    },
+    "names": {},
+    "pos": [
+      34.4,
+      137.2
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C143_C_0603_1608Metric"
+  },
+  {
+    "ref": "C144",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC2A_4",
+      "2": "FC2B_4"
+    },
+    "names": {},
+    "pos": [
+      44.8,
+      134.8
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C144_C_0603_1608Metric"
+  },
+  {
+    "ref": "C145",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC1A_4",
+      "2": "FC1B_4"
+    },
+    "names": {},
+    "pos": [
+      41.6,
+      137.2
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C145_C_0603_1608Metric"
+  },
+  {
+    "ref": "C146",
+    "val": "3.3n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      41.4,
+      130.4
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C146_C_0603_1608Metric"
+  },
+  {
+    "ref": "U39",
+    "val": "NE5532DR cutoff and voice output",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "CUTOFF_INV_4",
+      "2": "CUTOFF_SUM_4",
+      "3": "CUTOFF_BIAS_4",
+      "4": "-12V_A",
+      "5": "GND",
+      "6": "VCA_OUT_I_4",
+      "7": "VOICE_AUDIO_4",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      54.0,
+      133.0
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:U39_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C147",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      57.25,
+      129.095
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C147_C_0603_1608Metric"
+  },
+  {
+    "ref": "C148",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      52.3,
+      136.905
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C148_C_0603_1608Metric"
+  },
+  {
+    "ref": "R142",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_CV_4",
+      "2": "CUTOFF_SUM_4"
+    },
+    "names": {},
+    "pos": [
+      48.8,
+      132.4
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R142_R_0603_1608Metric"
+  },
+  {
+    "ref": "R143",
+    "val": "6.65k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_BIAS_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      48.0,
+      136.4
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R143_R_0603_1608Metric"
+  },
+  {
+    "ref": "R144",
+    "val": "20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_4",
+      "2": "CUTOFF_SUM_4"
+    },
+    "names": {},
+    "pos": [
+      51.2,
+      128.4
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R144_R_0603_1608Metric"
+  },
+  {
+    "ref": "R145",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_4",
+      "2": "FREQ_IN_4"
+    },
+    "names": {},
+    "pos": [
+      48.0,
+      128.4
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R145_R_0603_1608Metric"
+  },
+  {
+    "ref": "R146",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "FREQ_IN_4"
+    },
+    "names": {},
+    "pos": [
+      48.8,
+      125.2
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R146_R_0603_1608Metric"
+  },
+  {
+    "ref": "R147",
+    "val": "1k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FREQ_IN_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      47.2,
+      122.8
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R147_R_0603_1608Metric"
+  },
+  {
+    "ref": "R148",
+    "val": "6.19k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "RES_CV_4",
+      "2": "Q_IN_4"
+    },
+    "names": {},
+    "pos": [
+      42.4,
+      127.6
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R148_R_0603_1608Metric"
+  },
+  {
+    "ref": "R149",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "Q_IN_4",
+      "2": "Q_RC_4"
+    },
+    "names": {},
+    "pos": [
+      45.6,
+      126.8
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R149_R_0603_1608Metric"
+  },
+  {
+    "ref": "C149",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "Q_RC_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      29.6,
+      138.0
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C149_C_0603_1608Metric"
+  },
+  {
+    "ref": "R150",
+    "val": "4.99k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      31.2,
+      114.4
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R150_R_0603_1608Metric"
+  },
+  {
+    "ref": "C150",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_4",
+      "2": "FILTER_AC_4"
+    },
+    "names": {},
+    "pos": [
+      33.6,
+      142.0
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C150_C_1206_3216Metric"
+  },
+  {
+    "ref": "R151",
+    "val": "1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_AC_4",
+      "2": "VCA_IN_I_4"
+    },
+    "names": {},
+    "pos": [
+      41.2,
+      120.2
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R151_R_0603_1608Metric"
+  },
+  {
+    "ref": "R152",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VCA_IN_I_4",
+      "2": "VCA_RC_4"
+    },
+    "names": {},
+    "pos": [
+      44.4,
+      123.2
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R152_R_0603_1608Metric"
+  },
+  {
+    "ref": "C151",
+    "val": "560p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VCA_RC_4",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      40.799999,
+      133.199998
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C151_C_0603_1608Metric"
+  },
+  {
+    "ref": "R153",
+    "val": "10k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_4",
+      "2": "VCA_OUT_I_4"
+    },
+    "names": {},
+    "pos": [
+      57.6,
+      137.2
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R153_R_0603_1608Metric"
+  },
+  {
+    "ref": "C152",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_4",
+      "2": "VCA_OUT_I_4"
+    },
+    "names": {},
+    "pos": [
+      59.2,
+      133.199999
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:C152_C_0603_1608Metric"
+  },
+  {
+    "ref": "R154",
+    "val": "68.1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_4",
+      "2": "MIX_L_SUM"
+    },
+    "names": {},
+    "pos": [
+      60.8,
+      137.2
+    ],
+    "angle": 90.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R154_R_0603_1608Metric"
+  },
+  {
+    "ref": "R155",
+    "val": "68.1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_4",
+      "2": "MIX_R_SUM"
+    },
+    "names": {},
+    "pos": [
+      57.6,
+      139.6
+    ],
+    "angle": 0.0,
+    "group": "voice_4",
+    "localfp": "WaferSynth:R155_R_0603_1608Metric"
+  },
+  {
+    "ref": "U40",
+    "val": "SSI2131SS-TU",
+    "fp": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "pins": {
+      "1": "SAW_5",
+      "2": "PULSE_5",
+      "3": "PWM_1V25",
+      "4": "TRI_5",
+      "5": "HF_TRACK_5",
+      "6": "EXPO_5",
+      "7": "-12V_A",
+      "8": "TCAP_5",
+      "9": "GND",
+      "10": "GND",
+      "11": null,
+      "12": "LIN_FREQ_5",
+      "13": "EXPO_SCALE_5",
+      "14": "VREF_2V5",
+      "15": "BW_COMP_5",
+      "16": "+5V_A"
+    },
+    "names": {
+      "1": "SAW_OUT",
+      "2": "PULSE_OUT",
+      "3": "PWM_CTRL",
+      "4": "TRI_OUT",
+      "5": "HF_TRACK",
+      "6": "EXPO_FREQ",
+      "7": "V-",
+      "8": "TCAP",
+      "9": "GND",
+      "10": "HARD_SYNC",
+      "11": "SOFT_SYNC",
+      "12": "LIN_FREQ",
+      "13": "EXPO_SCALE",
+      "14": "VREF",
+      "15": "BW_COMP",
+      "16": "V+"
+    },
+    "pos": [
+      78.0,
+      143.0
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:U40_SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  {
+    "ref": "C153",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      79.699999,
+      136.555
+    ],
+    "angle": 180.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C153_C_0603_1608Metric"
+  },
+  {
+    "ref": "C154",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      72.5,
+      146.175
+    ],
+    "angle": 180.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C154_C_0603_1608Metric"
+  },
+  {
+    "ref": "C155",
+    "val": "3.9n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "TCAP_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      76.3,
+      149.445
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C155_C_0603_1608Metric"
+  },
+  {
+    "ref": "R156",
+    "val": "49.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_5",
+      "2": "EXPO_5"
+    },
+    "names": {},
+    "pos": [
+      65.4,
+      136.4
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R156_R_0603_1608Metric"
+  },
+  {
+    "ref": "R157",
+    "val": "26.7k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "EXPO_SCALE_5"
+    },
+    "names": {},
+    "pos": [
+      83.6,
+      137.8
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R157_R_0603_1608Metric"
+  },
+  {
+    "ref": "R158",
+    "val": "499k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "LIN_FREQ_5"
+    },
+    "names": {},
+    "pos": [
+      82.0,
+      134.0
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R158_R_0603_1608Metric"
+  },
+  {
+    "ref": "R159",
+    "val": "267k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_5",
+      "2": "EXPO_5"
+    },
+    "names": {},
+    "pos": [
+      71.6,
+      136.199999
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R159_R_0603_1608Metric"
+  },
+  {
+    "ref": "R160",
+    "val": "4.30k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      58.599999,
+      125.8
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R160_R_0603_1608Metric"
+  },
+  {
+    "ref": "R161",
+    "val": "270R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "BW_COMP_5",
+      "2": "BW_RC_5"
+    },
+    "names": {},
+    "pos": [
+      80.6,
+      129.8
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R161_R_0603_1608Metric"
+  },
+  {
+    "ref": "C156",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "BW_RC_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      94.0,
+      138.0
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C156_C_0603_1608Metric"
+  },
+  {
+    "ref": "U41",
+    "val": "TMUX1204DGSR waveform selector",
+    "fp": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "pins": {
+      "1": "WAVE_5_0",
+      "10": "WAVE_5_1",
+      "2": "TRI_5",
+      "9": "SAW_5",
+      "4": "PULSE_5",
+      "7": "GND",
+      "3": "GND",
+      "5": "+3V3",
+      "6": "+5V_A",
+      "8": "WAVE_OUT_5"
+    },
+    "names": {
+      "1": "A0",
+      "10": "A1",
+      "2": "S1",
+      "9": "S2",
+      "4": "S3",
+      "7": "S4",
+      "3": "GND",
+      "5": "EN",
+      "6": "VDD",
+      "8": "D"
+    },
+    "pos": [
+      88.0,
+      133.0
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:U41_TSSOP-10_3x3mm_P0.5mm"
+  },
+  {
+    "ref": "C157",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      92.15,
+      133.225
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C157_C_0603_1608Metric"
+  },
+  {
+    "ref": "C158",
+    "val": "1u 16V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "WAVE_OUT_5",
+      "2": "WAVE_AC_5"
+    },
+    "names": {},
+    "pos": [
+      88.0,
+      129.199998
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C158_C_1206_3216Metric"
+  },
+  {
+    "ref": "R162",
+    "val": "100k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      92.4,
+      126.8
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R162_R_0603_1608Metric"
+  },
+  {
+    "ref": "R163",
+    "val": "12k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_5",
+      "2": "FILTER_IN_5"
+    },
+    "names": {},
+    "pos": [
+      96.4,
+      127.6
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R163_R_0603_1608Metric"
+  },
+  {
+    "ref": "R164",
+    "val": "200R 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      98.6,
+      119.2
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R164_R_0603_1608Metric"
+  },
+  {
+    "ref": "U42",
+    "val": "SSI2144SS-TU four-pole LPF",
+    "fp": "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm",
+    "pins": {
+      "1": "FILTER_IN_5",
+      "2": "GND",
+      "3": "FILTER_OUT_I_5",
+      "4": "FC4A_5",
+      "5": "FC4B_5",
+      "6": "FC3A_5",
+      "7": "FC3B_5",
+      "8": "-12V_A",
+      "9": "GND",
+      "10": "FC2B_5",
+      "11": "FC2A_5",
+      "12": "FC1B_5",
+      "13": "FC1A_5",
+      "14": "Q_IN_5",
+      "15": "FREQ_IN_5",
+      "16": "+12V_A"
+    },
+    "names": {
+      "1": "SIG_IN+",
+      "2": "SIG_IN-",
+      "13": "C1A",
+      "12": "C1B",
+      "11": "C2A",
+      "10": "C2B",
+      "6": "C3A",
+      "7": "C3B",
+      "4": "C4A",
+      "5": "C4B",
+      "15": "FREQ_CTRL",
+      "14": "Q_CTRL",
+      "16": "V+",
+      "8": "V-",
+      "9": "GND",
+      "3": "OUT"
+    },
+    "pos": [
+      102.0,
+      142.0
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:U42_SSOP-16_3.9x4.9mm_P0.635mm"
+  },
+  {
+    "ref": "C159",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      107.375,
+      139.7775
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C159_C_0603_1608Metric"
+  },
+  {
+    "ref": "C160",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      100.175,
+      145.9725
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C160_C_0603_1608Metric"
+  },
+  {
+    "ref": "C161",
+    "val": "560p C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC4A_5",
+      "2": "FC4B_5"
+    },
+    "names": {},
+    "pos": [
+      97.2,
+      133.199999
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C161_C_0603_1608Metric"
+  },
+  {
+    "ref": "C162",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC3A_5",
+      "2": "FC3B_5"
+    },
+    "names": {},
+    "pos": [
+      96.4,
+      137.2
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C162_C_0603_1608Metric"
+  },
+  {
+    "ref": "C163",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC2A_5",
+      "2": "FC2B_5"
+    },
+    "names": {},
+    "pos": [
+      106.8,
+      136.8
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C163_C_0603_1608Metric"
+  },
+  {
+    "ref": "C164",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC1A_5",
+      "2": "FC1B_5"
+    },
+    "names": {},
+    "pos": [
+      103.6,
+      137.2
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C164_C_0603_1608Metric"
+  },
+  {
+    "ref": "C165",
+    "val": "3.3n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      96.4,
+      121.4
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C165_C_0603_1608Metric"
+  },
+  {
+    "ref": "U43",
+    "val": "NE5532DR cutoff and voice output",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "CUTOFF_INV_5",
+      "2": "CUTOFF_SUM_5",
+      "3": "CUTOFF_BIAS_5",
+      "4": "-12V_A",
+      "5": "GND",
+      "6": "VCA_OUT_I_5",
+      "7": "VOICE_AUDIO_5",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      113.0,
+      142.0
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:U43_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C166",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      114.975,
+      137.32
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C166_C_0603_1608Metric"
+  },
+  {
+    "ref": "C167",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      111.3,
+      145.905
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C167_C_0603_1608Metric"
+  },
+  {
+    "ref": "R165",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_CV_5",
+      "2": "CUTOFF_SUM_5"
+    },
+    "names": {},
+    "pos": [
+      116.8,
+      136.4
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R165_R_0603_1608Metric"
+  },
+  {
+    "ref": "R166",
+    "val": "6.65k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_BIAS_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      110.0,
+      136.4
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R166_R_0603_1608Metric"
+  },
+  {
+    "ref": "R167",
+    "val": "20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_5",
+      "2": "CUTOFF_SUM_5"
+    },
+    "names": {},
+    "pos": [
+      121.2,
+      125.4
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R167_R_0603_1608Metric"
+  },
+  {
+    "ref": "R168",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_5",
+      "2": "FREQ_IN_5"
+    },
+    "names": {},
+    "pos": [
+      121.0,
+      122.4
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R168_R_0603_1608Metric"
+  },
+  {
+    "ref": "R169",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "FREQ_IN_5"
+    },
+    "names": {},
+    "pos": [
+      110.8,
+      114.2
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R169_R_0603_1608Metric"
+  },
+  {
+    "ref": "R170",
+    "val": "1k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FREQ_IN_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      107.2,
+      113.8
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R170_R_0603_1608Metric"
+  },
+  {
+    "ref": "R171",
+    "val": "6.19k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "RES_CV_5",
+      "2": "Q_IN_5"
+    },
+    "names": {},
+    "pos": [
+      98.4,
+      116.6
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R171_R_0603_1608Metric"
+  },
+  {
+    "ref": "R172",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "Q_IN_5",
+      "2": "Q_RC_5"
+    },
+    "names": {},
+    "pos": [
+      99.6,
+      131.8
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R172_R_0603_1608Metric"
+  },
+  {
+    "ref": "C168",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "Q_RC_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      91.6,
+      138.0
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C168_C_0603_1608Metric"
+  },
+  {
+    "ref": "R173",
+    "val": "4.99k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      93.2,
+      124.4
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R173_R_0603_1608Metric"
+  },
+  {
+    "ref": "C169",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_5",
+      "2": "FILTER_AC_5"
+    },
+    "names": {},
+    "pos": [
+      87.6,
+      126.0
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C169_C_1206_3216Metric"
+  },
+  {
+    "ref": "R174",
+    "val": "1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_AC_5",
+      "2": "VCA_IN_I_5"
+    },
+    "names": {},
+    "pos": [
+      97.2,
+      125.2
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R174_R_0603_1608Metric"
+  },
+  {
+    "ref": "R175",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VCA_IN_I_5",
+      "2": "VCA_RC_5"
+    },
+    "names": {},
+    "pos": [
+      99.4,
+      122.2
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R175_R_0603_1608Metric"
+  },
+  {
+    "ref": "C170",
+    "val": "560p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VCA_RC_5",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      94.8,
+      133.199999
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C170_C_0603_1608Metric"
+  },
+  {
+    "ref": "R176",
+    "val": "10k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_5",
+      "2": "VCA_OUT_I_5"
+    },
+    "names": {},
+    "pos": [
+      119.6,
+      137.2
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R176_R_0603_1608Metric"
+  },
+  {
+    "ref": "C171",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_5",
+      "2": "VCA_OUT_I_5"
+    },
+    "names": {},
+    "pos": [
+      121.2,
+      133.199999
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:C171_C_0603_1608Metric"
+  },
+  {
+    "ref": "R177",
+    "val": "82.5k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_5",
+      "2": "MIX_L_SUM"
+    },
+    "names": {},
+    "pos": [
+      122.8,
+      137.2
+    ],
+    "angle": 90.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R177_R_0603_1608Metric"
+  },
+  {
+    "ref": "R178",
+    "val": "56.2k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_5",
+      "2": "MIX_R_SUM"
+    },
+    "names": {},
+    "pos": [
+      119.6,
+      139.6
+    ],
+    "angle": 0.0,
+    "group": "voice_5",
+    "localfp": "WaferSynth:R178_R_0603_1608Metric"
+  },
+  {
+    "ref": "U44",
+    "val": "SSI2131SS-TU",
+    "fp": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "pins": {
+      "1": "SAW_6",
+      "2": "PULSE_6",
+      "3": "PWM_1V25",
+      "4": "TRI_6",
+      "5": "HF_TRACK_6",
+      "6": "EXPO_6",
+      "7": "-12V_A",
+      "8": "TCAP_6",
+      "9": "GND",
+      "10": "GND",
+      "11": null,
+      "12": "LIN_FREQ_6",
+      "13": "EXPO_SCALE_6",
+      "14": "VREF_2V5",
+      "15": "BW_COMP_6",
+      "16": "+5V_A"
+    },
+    "names": {
+      "1": "SAW_OUT",
+      "2": "PULSE_OUT",
+      "3": "PWM_CTRL",
+      "4": "TRI_OUT",
+      "5": "HF_TRACK",
+      "6": "EXPO_FREQ",
+      "7": "V-",
+      "8": "TCAP",
+      "9": "GND",
+      "10": "HARD_SYNC",
+      "11": "SOFT_SYNC",
+      "12": "LIN_FREQ",
+      "13": "EXPO_SCALE",
+      "14": "VREF",
+      "15": "BW_COMP",
+      "16": "V+"
+    },
+    "pos": [
+      136.0,
+      133.0
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:U44_SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  {
+    "ref": "C172",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      138.475,
+      125.78
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C172_C_0603_1608Metric"
+  },
+  {
+    "ref": "C173",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      130.5,
+      136.175
+    ],
+    "angle": 180.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C173_C_0603_1608Metric"
+  },
+  {
+    "ref": "C174",
+    "val": "3.9n C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "TCAP_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      134.3,
+      139.445
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C174_C_0603_1608Metric"
+  },
+  {
+    "ref": "R179",
+    "val": "49.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "PITCH_CV_6",
+      "2": "EXPO_6"
+    },
+    "names": {},
+    "pos": [
+      130.4,
+      132.4
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R179_R_0603_1608Metric"
+  },
+  {
+    "ref": "R180",
+    "val": "26.7k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "EXPO_SCALE_6"
+    },
+    "names": {},
+    "pos": [
+      141.6,
+      136.8
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R180_R_0603_1608Metric"
+  },
+  {
+    "ref": "R181",
+    "val": "499k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "LIN_FREQ_6"
+    },
+    "names": {},
+    "pos": [
+      142.0,
+      141.0
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R181_R_0603_1608Metric"
+  },
+  {
+    "ref": "R182",
+    "val": "267k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_6",
+      "2": "EXPO_6"
+    },
+    "names": {},
+    "pos": [
+      129.6,
+      129.199999
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R182_R_0603_1608Metric"
+  },
+  {
+    "ref": "R183",
+    "val": "4.30k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "HF_TRACK_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      129.6,
+      126.8
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R183_R_0603_1608Metric"
+  },
+  {
+    "ref": "R184",
+    "val": "270R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "BW_COMP_6",
+      "2": "BW_RC_6"
+    },
+    "names": {},
+    "pos": [
+      144.6,
+      137.8
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R184_R_0603_1608Metric"
+  },
+  {
+    "ref": "C175",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "BW_RC_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      156.0,
+      138.0
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C175_C_0603_1608Metric"
+  },
+  {
+    "ref": "U45",
+    "val": "TMUX1204DGSR waveform selector",
+    "fp": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "pins": {
+      "1": "WAVE_6_0",
+      "10": "WAVE_6_1",
+      "2": "TRI_6",
+      "9": "SAW_6",
+      "4": "PULSE_6",
+      "7": "GND",
+      "3": "GND",
+      "5": "+3V3",
+      "6": "+5V_A",
+      "8": "WAVE_OUT_6"
+    },
+    "names": {
+      "1": "A0",
+      "10": "A1",
+      "2": "S1",
+      "9": "S2",
+      "4": "S3",
+      "7": "S4",
+      "3": "GND",
+      "5": "EN",
+      "6": "VDD",
+      "8": "D"
+    },
+    "pos": [
+      149.0,
+      137.0
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:U45_TSSOP-10_3x3mm_P0.5mm"
+  },
+  {
+    "ref": "C176",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      147.875,
+      140.0
+    ],
+    "angle": 180.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C176_C_0603_1608Metric"
+  },
+  {
+    "ref": "C177",
+    "val": "1u 16V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "WAVE_OUT_6",
+      "2": "WAVE_AC_6"
+    },
+    "names": {},
+    "pos": [
+      152.0,
+      141.199999
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C177_C_1206_3216Metric"
+  },
+  {
+    "ref": "R185",
+    "val": "100k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      161.4,
+      116.8
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R185_R_0603_1608Metric"
+  },
+  {
+    "ref": "R186",
+    "val": "12k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "WAVE_AC_6",
+      "2": "FILTER_IN_6"
+    },
+    "names": {},
+    "pos": [
+      167.4,
+      122.6
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R186_R_0603_1608Metric"
+  },
+  {
+    "ref": "R187",
+    "val": "200R 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      165.6,
+      125.2
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R187_R_0603_1608Metric"
+  },
+  {
+    "ref": "U46",
+    "val": "SSI2144SS-TU four-pole LPF",
+    "fp": "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm",
+    "pins": {
+      "1": "FILTER_IN_6",
+      "2": "GND",
+      "3": "FILTER_OUT_I_6",
+      "4": "FC4A_6",
+      "5": "FC4B_6",
+      "6": "FC3A_6",
+      "7": "FC3B_6",
+      "8": "-12V_A",
+      "9": "GND",
+      "10": "FC2B_6",
+      "11": "FC2A_6",
+      "12": "FC1B_6",
+      "13": "FC1A_6",
+      "14": "Q_IN_6",
+      "15": "FREQ_IN_6",
+      "16": "+12V_A"
+    },
+    "names": {
+      "1": "SIG_IN+",
+      "2": "SIG_IN-",
+      "13": "C1A",
+      "12": "C1B",
+      "11": "C2A",
+      "10": "C2B",
+      "6": "C3A",
+      "7": "C3B",
+      "4": "C4A",
+      "5": "C4B",
+      "15": "FREQ_CTRL",
+      "14": "Q_CTRL",
+      "16": "V+",
+      "8": "V-",
+      "9": "GND",
+      "3": "OUT"
+    },
+    "pos": [
+      164.0,
+      133.0
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:U46_SSOP-16_3.9x4.9mm_P0.635mm"
+  },
+  {
+    "ref": "C178",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      169.375,
+      130.7775
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C178_C_0603_1608Metric"
+  },
+  {
+    "ref": "C179",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      162.175,
+      136.9725
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C179_C_0603_1608Metric"
+  },
+  {
+    "ref": "C180",
+    "val": "560p C0G 2% 25V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC4A_6",
+      "2": "FC4B_6"
+    },
+    "names": {},
+    "pos": [
+      161.2,
+      140.199999
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C180_C_0603_1608Metric"
+  },
+  {
+    "ref": "C181",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC3A_6",
+      "2": "FC3B_6"
+    },
+    "names": {},
+    "pos": [
+      158.4,
+      137.2
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C181_C_0603_1608Metric"
+  },
+  {
+    "ref": "C182",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC2A_6",
+      "2": "FC2B_6"
+    },
+    "names": {},
+    "pos": [
+      168.8,
+      134.8
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C182_C_0603_1608Metric"
+  },
+  {
+    "ref": "C183",
+    "val": "6.8n C0G 5% 50V",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FC1A_6",
+      "2": "FC1B_6"
+    },
+    "names": {},
+    "pos": [
+      165.6,
+      137.2
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C183_C_0603_1608Metric"
+  },
+  {
+    "ref": "C184",
+    "val": "3.3n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_IN_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      162.4,
+      128.4
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C184_C_0603_1608Metric"
+  },
+  {
+    "ref": "U47",
+    "val": "NE5532DR cutoff and voice output",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "CUTOFF_INV_6",
+      "2": "CUTOFF_SUM_6",
+      "3": "CUTOFF_BIAS_6",
+      "4": "-12V_A",
+      "5": "GND",
+      "6": "VCA_OUT_I_6",
+      "7": "VOICE_AUDIO_6",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      178.0,
+      133.0
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:U47_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C185",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      181.25,
+      129.095
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C185_C_0603_1608Metric"
+  },
+  {
+    "ref": "C186",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      176.3,
+      136.905
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C186_C_0603_1608Metric"
+  },
+  {
+    "ref": "R188",
+    "val": "10k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_CV_6",
+      "2": "CUTOFF_SUM_6"
+    },
+    "names": {},
+    "pos": [
+      172.8,
+      132.4
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R188_R_0603_1608Metric"
+  },
+  {
+    "ref": "R189",
+    "val": "6.65k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_BIAS_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      172.0,
+      136.4
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R189_R_0603_1608Metric"
+  },
+  {
+    "ref": "R190",
+    "val": "20k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_6",
+      "2": "CUTOFF_SUM_6"
+    },
+    "names": {},
+    "pos": [
+      175.2,
+      128.4
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R190_R_0603_1608Metric"
+  },
+  {
+    "ref": "R191",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "CUTOFF_INV_6",
+      "2": "FREQ_IN_6"
+    },
+    "names": {},
+    "pos": [
+      172.0,
+      128.4
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R191_R_0603_1608Metric"
+  },
+  {
+    "ref": "R192",
+    "val": "24.9k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VREF_2V5",
+      "2": "FREQ_IN_6"
+    },
+    "names": {},
+    "pos": [
+      172.8,
+      125.2
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R192_R_0603_1608Metric"
+  },
+  {
+    "ref": "R193",
+    "val": "1k 0.1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FREQ_IN_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      171.2,
+      122.8
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R193_R_0603_1608Metric"
+  },
+  {
+    "ref": "R194",
+    "val": "6.19k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "RES_CV_6",
+      "2": "Q_IN_6"
+    },
+    "names": {},
+    "pos": [
+      166.4,
+      127.6
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R194_R_0603_1608Metric"
+  },
+  {
+    "ref": "R195",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "Q_IN_6",
+      "2": "Q_RC_6"
+    },
+    "names": {},
+    "pos": [
+      169.6,
+      126.8
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R195_R_0603_1608Metric"
+  },
+  {
+    "ref": "C187",
+    "val": "10n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "Q_RC_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      153.6,
+      138.0
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C187_C_0603_1608Metric"
+  },
+  {
+    "ref": "R196",
+    "val": "4.99k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      155.2,
+      114.4
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R196_R_0603_1608Metric"
+  },
+  {
+    "ref": "C188",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "FILTER_OUT_I_6",
+      "2": "FILTER_AC_6"
+    },
+    "names": {},
+    "pos": [
+      162.6,
+      122.0
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C188_C_1206_3216Metric"
+  },
+  {
+    "ref": "R197",
+    "val": "1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "FILTER_AC_6",
+      "2": "VCA_IN_I_6"
+    },
+    "names": {},
+    "pos": [
+      161.2,
+      119.2
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R197_R_0603_1608Metric"
+  },
+  {
+    "ref": "R198",
+    "val": "499R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VCA_IN_I_6",
+      "2": "VCA_RC_6"
+    },
+    "names": {},
+    "pos": [
+      162.4,
+      125.2
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R198_R_0603_1608Metric"
+  },
+  {
+    "ref": "C189",
+    "val": "560p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VCA_RC_6",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      158.8,
+      141.199999
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C189_C_0603_1608Metric"
+  },
+  {
+    "ref": "R199",
+    "val": "10k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_6",
+      "2": "VCA_OUT_I_6"
+    },
+    "names": {},
+    "pos": [
+      181.6,
+      137.2
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R199_R_0603_1608Metric"
+  },
+  {
+    "ref": "C190",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_6",
+      "2": "VCA_OUT_I_6"
+    },
+    "names": {},
+    "pos": [
+      183.2,
+      133.199999
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:C190_C_0603_1608Metric"
+  },
+  {
+    "ref": "R200",
+    "val": "100k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_6",
+      "2": "MIX_L_SUM"
+    },
+    "names": {},
+    "pos": [
+      184.8,
+      137.2
+    ],
+    "angle": 90.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R200_R_0603_1608Metric"
+  },
+  {
+    "ref": "R201",
+    "val": "47.5k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "VOICE_AUDIO_6",
+      "2": "MIX_R_SUM"
+    },
+    "names": {},
+    "pos": [
+      181.6,
+      139.6
+    ],
+    "angle": 0.0,
+    "group": "voice_6",
+    "localfp": "WaferSynth:R201_R_0603_1608Metric"
+  },
+  {
+    "ref": "U48",
+    "val": "SSI2164S-TU / class AB",
+    "fp": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "pins": {
+      "1": null,
+      "16": "+12V_A",
+      "9": "-12V_A",
+      "8": "GND",
+      "2": "VCA_IN_I_1",
+      "3": "AMP_CV_1",
+      "4": "VCA_OUT_I_1",
+      "7": "VCA_IN_I_2",
+      "6": "AMP_CV_2",
+      "5": "VCA_OUT_I_2",
+      "10": "VCA_IN_I_3",
+      "11": "AMP_CV_3",
+      "12": "VCA_OUT_I_3",
+      "15": "VCA_IN_I_4",
+      "14": "AMP_CV_4",
+      "13": "VCA_OUT_I_4"
+    },
+    "names": {
+      "2": "I_IN1",
+      "3": "VC1",
+      "7": "I_IN2",
+      "6": "VC2",
+      "10": "I_IN3",
+      "11": "VC3",
+      "15": "I_IN4",
+      "14": "VC4",
+      "1": "MODE",
+      "16": "V+",
+      "9": "V-",
+      "8": "GND",
+      "4": "I_OUT1",
+      "5": "I_OUT2",
+      "12": "I_OUT3",
+      "13": "I_OUT4"
+    },
+    "pos": [
+      84.0,
+      173.0
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:U48_SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  {
+    "ref": "C191",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      87.25,
+      166.555
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C191_C_0603_1608Metric"
+  },
+  {
+    "ref": "C192",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      87.25,
+      179.445
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C192_C_0603_1608Metric"
+  },
+  {
+    "ref": "U49",
+    "val": "SSI2164S-TU / class AB",
+    "fp": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "pins": {
+      "1": null,
+      "16": "+12V_A",
+      "9": "-12V_A",
+      "8": "GND",
+      "2": "VCA_IN_I_5",
+      "3": "AMP_CV_5",
+      "4": "VCA_OUT_I_5",
+      "7": "VCA_IN_I_6",
+      "6": "AMP_CV_6",
+      "5": "VCA_OUT_I_6",
+      "10": "MASTER_L_IN_I",
+      "11": "MASTER_MUTE_CV",
+      "12": "MASTER_L_OUT_I",
+      "15": "MASTER_R_IN_I",
+      "14": "MASTER_MUTE_CV",
+      "13": "MASTER_R_OUT_I"
+    },
+    "names": {
+      "2": "I_IN1",
+      "3": "VC1",
+      "7": "I_IN2",
+      "6": "VC2",
+      "10": "I_IN3",
+      "11": "VC3",
+      "15": "I_IN4",
+      "14": "VC4",
+      "1": "MODE",
+      "16": "V+",
+      "9": "V-",
+      "8": "GND",
+      "4": "I_OUT1",
+      "5": "I_OUT2",
+      "12": "I_OUT3",
+      "13": "I_OUT4"
+    },
+    "pos": [
+      96.0,
+      173.0
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:U49_SOIC-16_3.9x9.9mm_P1.27mm"
+  },
+  {
+    "ref": "C193",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      98.475,
+      165.78
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C193_C_0603_1608Metric"
+  },
+  {
+    "ref": "C194",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      99.25,
+      179.445
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C194_C_0603_1608Metric"
+  },
+  {
+    "ref": "U50",
+    "val": "NE5532DR stereo summer",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "MIX_L",
+      "2": "MIX_L_SUM",
+      "3": "GND",
+      "4": "-12V_A",
+      "5": "GND",
+      "6": "MIX_R_SUM",
+      "7": "MIX_R",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      128.0,
+      173.0
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:U50_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C195",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      131.25,
+      169.095
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C195_C_0603_1608Metric"
+  },
+  {
+    "ref": "C196",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      126.3,
+      176.905
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C196_C_0603_1608Metric"
+  },
+  {
+    "ref": "U51",
+    "val": "NE5532DR line output",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "1": "LINE_L_DC",
+      "2": "MASTER_L_OUT_I",
+      "3": "GND",
+      "4": "-12V_A",
+      "5": "GND",
+      "6": "MASTER_R_OUT_I",
+      "7": "LINE_R_DC",
+      "8": "+12V_A"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      154.0,
+      182.0
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:U51_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C197",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      159.5,
+      180.095
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C197_C_0603_1608Metric"
+  },
+  {
+    "ref": "C198",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      152.3,
+      185.905
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C198_C_0603_1608Metric"
+  },
+  {
+    "ref": "R202",
+    "val": "10k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "MIX_L",
+      "2": "MIX_L_SUM"
+    },
+    "names": {},
+    "pos": [
+      124.8,
+      168.4
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R202_R_0603_1608Metric"
+  },
+  {
+    "ref": "C199",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "MIX_L",
+      "2": "MIX_L_SUM"
+    },
+    "names": {},
+    "pos": [
+      122.4,
+      171.6
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C199_C_0603_1608Metric"
+  },
+  {
+    "ref": "R203",
+    "val": "20k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "MIX_L",
+      "2": "MASTER_L_IN_I"
+    },
+    "names": {},
+    "pos": [
+      121.0,
+      167.2
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R203_R_0603_1608Metric"
+  },
+  {
+    "ref": "R204",
+    "val": "220R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "MASTER_L_IN_I",
+      "2": "MASTER_L_RC"
+    },
+    "names": {},
+    "pos": [
+      107.2,
+      176.6
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R204_R_0603_1608Metric"
+  },
+  {
+    "ref": "C200",
+    "val": "1.2n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "MASTER_L_RC",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      122.4,
+      175.6
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C200_C_0603_1608Metric"
+  },
+  {
+    "ref": "R205",
+    "val": "20k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "LINE_L_DC",
+      "2": "MASTER_L_OUT_I"
+    },
+    "names": {},
+    "pos": [
+      139.4,
+      171.6
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R205_R_0603_1608Metric"
+  },
+  {
+    "ref": "C201",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "LINE_L_DC",
+      "2": "MASTER_L_OUT_I"
+    },
+    "names": {},
+    "pos": [
+      147.8,
+      176.6
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C201_C_0603_1608Metric"
+  },
+  {
+    "ref": "R206",
+    "val": "100R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "LINE_L_DC",
+      "2": "LINE_L_SERIES"
+    },
+    "names": {},
+    "pos": [
+      144.2,
+      175.4
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R206_R_0603_1608Metric"
+  },
+  {
+    "ref": "C202",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "LINE_L_SERIES",
+      "2": "LINE_L"
+    },
+    "names": {},
+    "pos": [
+      179.2,
+      170.0
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C202_C_1206_3216Metric"
+  },
+  {
+    "ref": "R207",
+    "val": "100k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "LINE_L",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      182.4,
+      166.8
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R207_R_0603_1608Metric"
+  },
+  {
+    "ref": "R208",
+    "val": "10k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "MIX_R",
+      "2": "MIX_R_SUM"
+    },
+    "names": {},
+    "pos": [
+      131.199999,
+      177.2
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R208_R_0603_1608Metric"
+  },
+  {
+    "ref": "C203",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "MIX_R",
+      "2": "MIX_R_SUM"
+    },
+    "names": {},
+    "pos": [
+      133.6,
+      173.2
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C203_C_0603_1608Metric"
+  },
+  {
+    "ref": "R209",
+    "val": "20k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "MIX_R",
+      "2": "MASTER_R_IN_I"
+    },
+    "names": {},
+    "pos": [
+      128.8,
+      179.6
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R209_R_0603_1608Metric"
+  },
+  {
+    "ref": "R210",
+    "val": "220R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "MASTER_R_IN_I",
+      "2": "MASTER_R_RC"
+    },
+    "names": {},
+    "pos": [
+      104.2,
+      176.8
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R210_R_0603_1608Metric"
+  },
+  {
+    "ref": "C204",
+    "val": "1.2n C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "MASTER_R_RC",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      120.0,
+      176.2
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C204_C_0603_1608Metric"
+  },
+  {
+    "ref": "R211",
+    "val": "20k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "LINE_R_DC",
+      "2": "MASTER_R_OUT_I"
+    },
+    "names": {},
+    "pos": [
+      161.2,
+      174.0
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R211_R_0603_1608Metric"
+  },
+  {
+    "ref": "C205",
+    "val": "100p C0G",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "LINE_R_DC",
+      "2": "MASTER_R_OUT_I"
+    },
+    "names": {},
+    "pos": [
+      155.2,
+      177.2
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C205_C_0603_1608Metric"
+  },
+  {
+    "ref": "R212",
+    "val": "100R",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "LINE_R_DC",
+      "2": "LINE_R_SERIES"
+    },
+    "names": {},
+    "pos": [
+      159.2,
+      177.2
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R212_R_0603_1608Metric"
+  },
+  {
+    "ref": "C206",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "LINE_R_SERIES",
+      "2": "LINE_R"
+    },
+    "names": {},
+    "pos": [
+      179.2,
+      178.8
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:C206_C_1206_3216Metric"
+  },
+  {
+    "ref": "R213",
+    "val": "100k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "LINE_R",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      184.0,
+      181.2
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R213_R_0603_1608Metric"
+  },
+  {
+    "ref": "R214",
+    "val": "560R 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "MASTER_MUTE_CV"
+    },
+    "names": {},
+    "pos": [
+      109.6,
+      179.2
+    ],
+    "angle": 90.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R214_R_0603_1608Metric"
+  },
+  {
+    "ref": "R215",
+    "val": "20k",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "MASTER_MUTE_CV",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      110.4,
+      176.4
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:R215_R_0603_1608Metric"
+  },
+  {
+    "ref": "Q1",
+    "val": "AO3400A hardware mute",
+    "fp": "Package_TO_SOT_SMD:SOT-23",
+    "pins": {
+      "1": "AUDIO_RUN",
+      "2": "GND",
+      "3": "MASTER_MUTE_CV"
+    },
+    "names": {
+      "1": "G",
+      "2": "S",
+      "3": "D"
+    },
+    "pos": [
+      114.4,
+      177.2
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:Q1_SOT-23"
+  },
+  {
+    "ref": "J10",
+    "val": "Stereo line output L GND R",
+    "fp": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "pins": {
+      "1": "LINE_L",
+      "2": "GND",
+      "3": "LINE_R"
+    },
+    "names": {},
+    "pos": [
+      183.0,
+      170.0
+    ],
+    "angle": 0.0,
+    "group": "vca_and_output",
+    "localfp": "WaferSynth:J10_PinHeader_1x03_P2.54mm_Vertical"
+  },
+  {
+    "ref": "J11",
+    "val": "KEYED custom +12 GND -12 +5 analog",
+    "fp": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND",
+      "3": "-12V_A",
+      "4": "+5V_A"
+    },
+    "names": {},
+    "pos": [
+      10.0,
+      172.0
+    ],
+    "angle": 90.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:J11_JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+  },
+  {
+    "ref": "C207",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      31.2,
+      181.2
+    ],
+    "angle": 0.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:C207_C_1206_3216Metric"
+  },
+  {
+    "ref": "C208",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      31.2,
+      175.6
+    ],
+    "angle": 0.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:C208_C_0603_1608Metric"
+  },
+  {
+    "ref": "TP12",
+    "val": "+12V_A",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "pins": {
+      "1": "+12V_A"
+    },
+    "names": {},
+    "pos": [
+      27.2,
+      177.2
+    ],
+    "angle": 0.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:TP12_TestPoint_Pad_D1.5mm"
+  },
+  {
+    "ref": "C209",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      22.2,
+      176.0
+    ],
+    "angle": 0.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:C209_C_1206_3216Metric"
+  },
+  {
+    "ref": "C210",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      24.2,
+      179.2
+    ],
+    "angle": 90.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:C210_C_0603_1608Metric"
+  },
+  {
+    "ref": "TP13",
+    "val": "-12V_A",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "pins": {
+      "1": "-12V_A"
+    },
+    "names": {},
+    "pos": [
+      35.2,
+      178.0
+    ],
+    "angle": 0.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:TP13_TestPoint_Pad_D1.5mm"
+  },
+  {
+    "ref": "C211",
+    "val": "10u 25V X7R",
+    "fp": "Capacitor_SMD:C_1206_3216Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      38.2,
+      177.2
+    ],
+    "angle": 90.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:C211_C_1206_3216Metric"
+  },
+  {
+    "ref": "C212",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+5V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      31.2,
+      178.0
+    ],
+    "angle": 0.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:C212_C_0603_1608Metric"
+  },
+  {
+    "ref": "TP14",
+    "val": "+5V_A",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "pins": {
+      "1": "+5V_A"
+    },
+    "names": {},
+    "pos": [
+      18.4,
+      169.2
+    ],
+    "angle": 0.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:TP14_TestPoint_Pad_D1.5mm"
+  },
+  {
+    "ref": "TP15",
+    "val": "GND",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "pins": {
+      "1": "GND"
+    },
+    "names": {},
+    "pos": [
+      41.2,
+      166.8
+    ],
+    "angle": 0.0,
+    "group": "analog_power",
+    "localfp": "WaferSynth:TP15_TestPoint_Pad_D1.5mm"
+  },
+  {
+    "ref": "U16",
+    "val": "OPA2192IDR pitch hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "PITCH_CV_1",
+      "3": "HOLD_PITCH_1",
+      "2": "PITCH_FB_1",
+      "7": "PITCH_CV_2",
+      "5": "HOLD_PITCH_2",
+      "6": "PITCH_FB_2"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      16.0,
+      57.2
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:U16_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "U17",
+    "val": "TL072CDT cutoff hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "CUTOFF_CV_1",
+      "3": "HOLD_CUTOFF_1",
+      "2": "CUTOFF_CV_1",
+      "7": "CUTOFF_CV_2",
+      "5": "HOLD_CUTOFF_2",
+      "6": "CUTOFF_CV_2"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      33.0,
+      63.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:U17_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "U52",
+    "val": "TL072CDT res hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "RES_CV_1",
+      "3": "HOLD_RES_1",
+      "2": "RES_CV_1",
+      "7": "RES_CV_2",
+      "5": "HOLD_RES_2",
+      "6": "RES_CV_2"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      49.0,
+      63.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:U52_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C213",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      52.25,
+      59.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C213_C_0603_1608Metric"
+  },
+  {
+    "ref": "C214",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      47.3,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C214_C_0603_1608Metric"
+  },
+  {
+    "ref": "U53",
+    "val": "TL072CDT amp hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "AMP_CV_1",
+      "3": "HOLD_AMP_1",
+      "2": "AMP_FB_1",
+      "7": "AMP_CV_2",
+      "5": "HOLD_AMP_2",
+      "6": "AMP_FB_2"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      49.0,
+      73.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:U53_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C215",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      52.25,
+      69.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C215_C_0603_1608Metric"
+  },
+  {
+    "ref": "C216",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      47.3,
+      76.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_0",
+    "localfp": "WaferSynth:C216_C_0603_1608Metric"
+  },
+  {
+    "ref": "U19",
+    "val": "OPA2192IDR pitch hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "PITCH_CV_3",
+      "3": "HOLD_PITCH_3",
+      "2": "PITCH_FB_3",
+      "7": "PITCH_CV_4",
+      "5": "HOLD_PITCH_4",
+      "6": "PITCH_FB_4"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      95.0,
+      56.95
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:U19_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "U20",
+    "val": "TL072CDT cutoff hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "CUTOFF_CV_3",
+      "3": "HOLD_CUTOFF_3",
+      "2": "CUTOFF_CV_3",
+      "7": "CUTOFF_CV_4",
+      "5": "HOLD_CUTOFF_4",
+      "6": "CUTOFF_CV_4"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      95.0,
+      63.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:U20_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "U54",
+    "val": "TL072CDT res hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "RES_CV_3",
+      "3": "HOLD_RES_3",
+      "2": "RES_CV_3",
+      "7": "RES_CV_4",
+      "5": "HOLD_RES_4",
+      "6": "RES_CV_4"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      111.0,
+      63.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:U54_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C217",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      114.25,
+      59.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C217_C_0603_1608Metric"
+  },
+  {
+    "ref": "C218",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      109.3,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C218_C_0603_1608Metric"
+  },
+  {
+    "ref": "U55",
+    "val": "TL072CDT amp hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "AMP_CV_3",
+      "3": "HOLD_AMP_3",
+      "2": "AMP_FB_3",
+      "7": "AMP_CV_4",
+      "5": "HOLD_AMP_4",
+      "6": "AMP_FB_4"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      111.0,
+      72.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:U55_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C219",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      114.25,
+      68.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C219_C_0603_1608Metric"
+  },
+  {
+    "ref": "C220",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      105.5,
+      71.905
+    ],
+    "angle": 180.0,
+    "group": "hold_bank_1",
+    "localfp": "WaferSynth:C220_C_0603_1608Metric"
+  },
+  {
+    "ref": "U22",
+    "val": "OPA2192IDR pitch hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "PITCH_CV_5",
+      "3": "HOLD_PITCH_5",
+      "2": "PITCH_FB_5",
+      "7": "PITCH_CV_6",
+      "5": "HOLD_PITCH_6",
+      "6": "PITCH_FB_6"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      164.0,
+      51.3
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:U22_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "U23",
+    "val": "TL072CDT cutoff hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "CUTOFF_CV_5",
+      "3": "HOLD_CUTOFF_5",
+      "2": "CUTOFF_CV_5",
+      "7": "CUTOFF_CV_6",
+      "5": "HOLD_CUTOFF_6",
+      "6": "CUTOFF_CV_6"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      157.0,
+      63.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:U23_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "U56",
+    "val": "TL072CDT res hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "RES_CV_5",
+      "3": "HOLD_RES_5",
+      "2": "RES_CV_5",
+      "7": "RES_CV_6",
+      "5": "HOLD_RES_6",
+      "6": "RES_CV_6"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      173.0,
+      63.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:U56_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C221",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      176.25,
+      59.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C221_C_0603_1608Metric"
+  },
+  {
+    "ref": "C222",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      171.3,
+      66.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C222_C_0603_1608Metric"
+  },
+  {
+    "ref": "U57",
+    "val": "TL072CDT amp hold buffers",
+    "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "pins": {
+      "4": "-12V_A",
+      "8": "+12V_A",
+      "1": "AMP_CV_5",
+      "3": "HOLD_AMP_5",
+      "2": "AMP_FB_5",
+      "7": "AMP_CV_6",
+      "5": "HOLD_AMP_6",
+      "6": "AMP_FB_6"
+    },
+    "names": {
+      "1": "OUT_A",
+      "2": "IN_A-",
+      "3": "IN_A+",
+      "4": "V-",
+      "5": "IN_B+",
+      "6": "IN_B-",
+      "7": "OUT_B",
+      "8": "V+"
+    },
+    "pos": [
+      173.0,
+      73.0
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:U57_SOIC-8_3.9x4.9mm_P1.27mm"
+  },
+  {
+    "ref": "C223",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      176.25,
+      69.095
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C223_C_0603_1608Metric"
+  },
+  {
+    "ref": "C224",
+    "val": "100n 25V X7R",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "-12V_A",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      171.3,
+      76.905
+    ],
+    "angle": 0.0,
+    "group": "hold_bank_2",
+    "localfp": "WaferSynth:C224_C_0603_1608Metric"
+  },
+  {
+    "ref": "RV1",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_0",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      23.0,
+      47.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV1_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV2",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_1",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      63.0,
+      47.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV2_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV3",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_2",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      103.0,
+      47.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV3_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV4",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_3",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      143.0,
+      47.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV4_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV5",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_4",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      23.0,
+      87.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV5_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV6",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_5",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      63.0,
+      87.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV6_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV7",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_6",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      103.0,
+      87.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV7_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV8",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_7",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      143.0,
+      87.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV8_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV9",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_8",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      23.0,
+      127.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV9_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV10",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_9",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      63.0,
+      127.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV10_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV11",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_10",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      103.0,
+      127.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV11_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV12",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_11",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      143.0,
+      127.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV12_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV13",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_12",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      23.0,
+      167.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV13_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV14",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_13",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      63.0,
+      167.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV14_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV15",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_14",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      103.0,
+      167.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV15_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "RV16",
+    "val": "PTV09A-4020F-B103 10k linear",
+    "fp": "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical",
+    "pins": {
+      "1": "GND",
+      "2": "POT_WIPER_15",
+      "3": "+3V3",
+      "MP": null
+    },
+    "names": {
+      "1": "CCW",
+      "2": "WIPER",
+      "3": "CW",
+      "MP": "MOUNT"
+    },
+    "pos": [
+      143.0,
+      167.5
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:RV16_Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+  },
+  {
+    "ref": "U58",
+    "val": "CD74HC4067M96 pot scanner",
+    "fp": "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm",
+    "pins": {
+      "1": "POT_COMMON",
+      "10": "POT_S0",
+      "11": "POT_S1",
+      "12": "GND",
+      "13": "POT_S3",
+      "14": "POT_S2",
+      "15": "GND",
+      "24": "+3V3",
+      "9": "POT_WIPER_0",
+      "8": "POT_WIPER_1",
+      "7": "POT_WIPER_2",
+      "6": "POT_WIPER_3",
+      "5": "POT_WIPER_4",
+      "4": "POT_WIPER_5",
+      "3": "POT_WIPER_6",
+      "2": "POT_WIPER_7",
+      "23": "POT_WIPER_8",
+      "22": "POT_WIPER_9",
+      "21": "POT_WIPER_10",
+      "20": "POT_WIPER_11",
+      "19": "POT_WIPER_12",
+      "18": "POT_WIPER_13",
+      "17": "POT_WIPER_14",
+      "16": "POT_WIPER_15"
+    },
+    "names": {},
+    "pos": [
+      48.0,
+      45.0
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:U58_SOIC-24W_7.5x15.4mm_P1.27mm"
+  },
+  {
+    "ref": "R216",
+    "val": "1k 1%",
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "pins": {
+      "1": "POT_COMMON",
+      "2": "POT_ADC"
+    },
+    "names": {},
+    "pos": [
+      44.0,
+      33.0
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:R216_R_0603_1608Metric"
+  },
+  {
+    "ref": "C225",
+    "val": "100n 10V X7R 10%",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      53.425,
+      35.765
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:C225_C_0603_1608Metric"
+  },
+  {
+    "ref": "C226",
+    "val": "1n 50V X7R 10%",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "POT_ADC",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      48.0,
+      35.0
+    ],
+    "angle": 0.0,
+    "group": "panel_controls",
+    "localfp": "WaferSynth:C226_C_0603_1608Metric"
+  },
+  {
+    "ref": "U59",
+    "val": "USBLC6-2SC6 USB ESD",
+    "fp": "Package_TO_SOT_SMD:SOT-23-6",
+    "pins": {
+      "1": "D+",
+      "2": "GND",
+      "3": "D-",
+      "4": "D-",
+      "5": "VBUS",
+      "6": "D+"
+    },
+    "names": {
+      "1": "IO1",
+      "2": "GND",
+      "3": "IO2",
+      "4": "IO2",
+      "5": "VBUS",
+      "6": "IO1"
+    },
+    "pos": [
+      7.5,
+      12.5
+    ],
+    "angle": 0.0,
+    "group": "usb_protection",
+    "localfp": "WaferSynth:U59_SOT-23-6"
+  },
+  {
+    "ref": "C227",
+    "val": "100n 10V X7R 10%",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    },
+    "names": {},
+    "pos": [
+      11.4125,
+      12.5
+    ],
+    "angle": 0.0,
+    "group": "usb_protection",
+    "localfp": "WaferSynth:C227_C_0603_1608Metric"
+  }
+]

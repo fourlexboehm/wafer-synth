@@ -1,0 +1,4426 @@
+{
+  "board_mm": [
+    127,
+    112
+  ],
+  "panel_offset_mm": [
+    2.39,
+    8.25
+  ],
+  "pot_centers_board_mm": [
+    [
+      13.61,
+      16.75
+    ],
+    [
+      38.61,
+      16.75
+    ],
+    [
+      63.61,
+      16.75
+    ],
+    [
+      88.61,
+      16.75
+    ],
+    [
+      113.61,
+      16.75
+    ],
+    [
+      13.61,
+      46.75
+    ],
+    [
+      38.61,
+      46.75
+    ],
+    [
+      63.61,
+      46.75
+    ],
+    [
+      88.61,
+      46.75
+    ],
+    [
+      113.61,
+      46.75
+    ],
+    [
+      13.61,
+      76.75
+    ],
+    [
+      38.61,
+      76.75
+    ],
+    [
+      63.61,
+      76.75
+    ],
+    [
+      88.61,
+      76.75
+    ],
+    [
+      113.61,
+      76.75
+    ],
+    [
+      13.61,
+      102.75
+    ]
+  ],
+  "pot_centers_panel_mm": [
+    [
+      16.0,
+      25.0
+    ],
+    [
+      41.0,
+      25.0
+    ],
+    [
+      66.0,
+      25.0
+    ],
+    [
+      91.0,
+      25.0
+    ],
+    [
+      116.0,
+      25.0
+    ],
+    [
+      16.0,
+      55.0
+    ],
+    [
+      41.0,
+      55.0
+    ],
+    [
+      66.0,
+      55.0
+    ],
+    [
+      91.0,
+      55.0
+    ],
+    [
+      116.0,
+      55.0
+    ],
+    [
+      16.0,
+      85.0
+    ],
+    [
+      41.0,
+      85.0
+    ],
+    [
+      66.0,
+      85.0
+    ],
+    [
+      91.0,
+      85.0
+    ],
+    [
+      116.0,
+      85.0
+    ],
+    [
+      16.0,
+      111.0
+    ]
+  ],
+  "smd_side": "B.Cu",
+  "smd_component_count": 468,
+  "tht_solder_pad_edge_to_smd_body_mm": 1.25,
+  "smd_body_gap_mm": 0.5,
+  "reserves": [
+    {
+      "name": "Front audio/MIDI/USB interface and receiver reserve",
+      "box_mm": [
+        29,
+        94,
+        124,
+        111
+      ]
+    },
+    {
+      "name": "Rack conversion and protection reserve",
+      "box_mm": [
+        2,
+        2,
+        29,
+        15
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "ref": "U58",
+      "position_mm": [
+        103.5,
+        63.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U24",
+      "position_mm": [
+        23.0,
+        39.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U36",
+      "position_mm": [
+        23.0,
+        71.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U44",
+      "position_mm": [
+        100.0,
+        77.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U49",
+      "position_mm": [
+        71.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U28",
+      "position_mm": [
+        63.0,
+        33.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U32",
+      "position_mm": [
+        100.0,
+        39.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U48",
+      "position_mm": [
+        79.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U40",
+      "position_mm": [
+        63.0,
+        63.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U1",
+      "position_mm": [
+        54.5,
+        26.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "SW1",
+      "position_mm": [
+        72.0,
+        22.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "SW2",
+      "position_mm": [
+        54.5,
+        34.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U21",
+      "position_mm": [
+        104.0,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U18",
+      "position_mm": [
+        63.0,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U15",
+      "position_mm": [
+        24.0,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U10",
+      "position_mm": [
+        97.0,
+        17.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U11",
+      "position_mm": [
+        97.0,
+        24.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U12",
+      "position_mm": [
+        94.5,
+        5.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U39",
+      "position_mm": [
+        31.0,
+        68.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U47",
+      "position_mm": [
+        93.0,
+        65.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U50",
+      "position_mm": [
+        71.5,
+        79.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U43",
+      "position_mm": [
+        55.0,
+        68.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U51",
+      "position_mm": [
+        71.5,
+        72.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U52",
+      "position_mm": [
+        24.0,
+        81.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U27",
+      "position_mm": [
+        31.0,
+        38.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U17",
+      "position_mm": [
+        24.0,
+        94.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U53",
+      "position_mm": [
+        15.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U16",
+      "position_mm": [
+        32.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U14",
+      "position_mm": [
+        25.0,
+        23.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U23",
+      "position_mm": [
+        95.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U55",
+      "position_mm": [
+        50.0,
+        79.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U57",
+      "position_mm": [
+        112.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U19",
+      "position_mm": [
+        45.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U35",
+      "position_mm": [
+        108.0,
+        35.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U20",
+      "position_mm": [
+        47.0,
+        73.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U31",
+      "position_mm": [
+        71.5,
+        39.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U56",
+      "position_mm": [
+        87.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U54",
+      "position_mm": [
+        71.5,
+        66.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U22",
+      "position_mm": [
+        120.5,
+        88.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U26",
+      "position_mm": [
+        15.0,
+        35.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U30",
+      "position_mm": [
+        71.0,
+        32.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U34",
+      "position_mm": [
+        100.5,
+        48.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U38",
+      "position_mm": [
+        23.0,
+        62.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U46",
+      "position_mm": [
+        113.5,
+        65.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U42",
+      "position_mm": [
+        55.0,
+        62.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U25",
+      "position_mm": [
+        23.0,
+        31.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U29",
+      "position_mm": [
+        55.5,
+        39.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U33",
+      "position_mm": [
+        100.5,
+        31.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U13",
+      "position_mm": [
+        26.0,
+        17.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U37",
+      "position_mm": [
+        15.5,
+        67.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U41",
+      "position_mm": [
+        70.5,
+        60.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U45",
+      "position_mm": [
+        94.0,
+        60.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "Y1",
+      "position_mm": [
+        52.0,
+        19.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U2",
+      "position_mm": [
+        69.5,
+        16.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "U4",
+      "position_mm": [
+        52.0,
+        15.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C209",
+      "position_mm": [
+        77.0,
+        70.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C150",
+      "position_mm": [
+        23.0,
+        57.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C139",
+      "position_mm": [
+        15.5,
+        63.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C211",
+      "position_mm": [
+        18.5,
+        19.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C101",
+      "position_mm": [
+        50.5,
+        40.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C206",
+      "position_mm": [
+        56.0,
+        90.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C188",
+      "position_mm": [
+        113.5,
+        61.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C158",
+      "position_mm": [
+        70.5,
+        57.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C131",
+      "position_mm": [
+        100.5,
+        53.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C93",
+      "position_mm": [
+        15.0,
+        31.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C82",
+      "position_mm": [
+        28.0,
+        30.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C207",
+      "position_mm": [
+        77.0,
+        76.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C112",
+      "position_mm": [
+        71.0,
+        28.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C169",
+      "position_mm": [
+        55.0,
+        57.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C202",
+      "position_mm": [
+        56.0,
+        84.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C177",
+      "position_mm": [
+        94.0,
+        56.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C120",
+      "position_mm": [
+        104.0,
+        27.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C205",
+      "position_mm": [
+        76.5,
+        80.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C186",
+      "position_mm": [
+        88.0,
+        63.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C178",
+      "position_mm": [
+        118.5,
+        67.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C198",
+      "position_mm": [
+        76.5,
+        66.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C182",
+      "position_mm": [
+        118.5,
+        63.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C123",
+      "position_mm": [
+        95.5,
+        48.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C132",
+      "position_mm": [
+        106.0,
+        40.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C65",
+      "position_mm": [
+        112.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C133",
+      "position_mm": [
+        108.0,
+        31.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C121",
+      "position_mm": [
+        105.0,
+        52.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C164",
+      "position_mm": [
+        50.0,
+        62.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C125",
+      "position_mm": [
+        95.0,
+        51.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C167",
+      "position_mm": [
+        50.0,
+        66.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C160",
+      "position_mm": [
+        50.5,
+        57.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C196",
+      "position_mm": [
+        79.5,
+        70.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C33",
+      "position_mm": [
+        21.5,
+        18.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C141",
+      "position_mm": [
+        18.0,
+        60.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C145",
+      "position_mm": [
+        28.0,
+        62.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C69",
+      "position_mm": [
+        104.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C75",
+      "position_mm": [
+        106.0,
+        83.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C148",
+      "position_mm": [
+        31.0,
+        64.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C128",
+      "position_mm": [
+        113.0,
+        37.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C185",
+      "position_mm": [
+        95.5,
+        70.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C68",
+      "position_mm": [
+        108.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C129",
+      "position_mm": [
+        108.5,
+        29.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C162",
+      "position_mm": [
+        55.0,
+        55.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C163",
+      "position_mm": [
+        59.5,
+        56.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C159",
+      "position_mm": [
+        63.5,
+        56.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C180",
+      "position_mm": [
+        118.0,
+        60.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C179",
+      "position_mm": [
+        111.5,
+        58.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C190",
+      "position_mm": [
+        87.0,
+        66.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C189",
+      "position_mm": [
+        95.0,
+        73.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C201",
+      "position_mm": [
+        65.5,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C183",
+      "position_mm": [
+        119.0,
+        70.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C36",
+      "position_mm": [
+        20.0,
+        23.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C102",
+      "position_mm": [
+        76.0,
+        34.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C94",
+      "position_mm": [
+        28.0,
+        43.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C109",
+      "position_mm": [
+        76.5,
+        41.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C143",
+      "position_mm": [
+        28.5,
+        59.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C97",
+      "position_mm": [
+        61.0,
+        26.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C108",
+      "position_mm": [
+        76.0,
+        30.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C144",
+      "position_mm": [
+        18.5,
+        57.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C107",
+      "position_mm": [
+        75.5,
+        27.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C113",
+      "position_mm": [
+        68.5,
+        44.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C226",
+      "position_mm": [
+        116.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C104",
+      "position_mm": [
+        66.5,
+        26.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C55",
+      "position_mm": [
+        47.5,
+        84.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C110",
+      "position_mm": [
+        71.5,
+        43.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C140",
+      "position_mm": [
+        31.0,
+        62.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C106",
+      "position_mm": [
+        78.5,
+        32.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C166",
+      "position_mm": [
+        53.0,
+        73.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C98",
+      "position_mm": [
+        48.5,
+        33.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C105",
+      "position_mm": [
+        77.5,
+        37.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C225",
+      "position_mm": [
+        118.5,
+        73.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C114",
+      "position_mm": [
+        75.5,
+        44.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C52",
+      "position_mm": [
+        59.5,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C210",
+      "position_mm": [
+        75.5,
+        62.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C165",
+      "position_mm": [
+        47.5,
+        62.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C103",
+      "position_mm": [
+        78.5,
+        28.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C32",
+      "position_mm": [
+        96.5,
+        10.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C12",
+      "position_mm": [
+        56.5,
+        9.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C79",
+      "position_mm": [
+        23.0,
+        46.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C57",
+      "position_mm": [
+        47.5,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C51",
+      "position_mm": [
+        85.5,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C91",
+      "position_mm": [
+        29.0,
+        34.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C89",
+      "position_mm": [
+        10.0,
+        35.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C56",
+      "position_mm": [
+        44.5,
+        83.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C63",
+      "position_mm": [
+        43.5,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C84",
+      "position_mm": [
+        10.5,
+        31.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C88",
+      "position_mm": [
+        15.0,
+        28.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C62",
+      "position_mm": [
+        45.0,
+        79.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C54",
+      "position_mm": [
+        79.0,
+        66.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C42",
+      "position_mm": [
+        18.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C90",
+      "position_mm": [
+        36.0,
+        37.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C147",
+      "position_mm": [
+        36.0,
+        67.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C78",
+      "position_mm": [
+        20.5,
+        27.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C22",
+      "position_mm": [
+        52.5,
+        12.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C30",
+      "position_mm": [
+        102.5,
+        20.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C24",
+      "position_mm": [
+        69.0,
+        13.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C27",
+      "position_mm": [
+        73.0,
+        16.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C170",
+      "position_mm": [
+        47.5,
+        68.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C199",
+      "position_mm": [
+        82.5,
+        71.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C151",
+      "position_mm": [
+        28.0,
+        73.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C184",
+      "position_mm": [
+        121.0,
+        65.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C83",
+      "position_mm": [
+        19.0,
+        46.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C154",
+      "position_mm": [
+        59.0,
+        53.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C59",
+      "position_mm": [
+        44.5,
+        69.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C85",
+      "position_mm": [
+        9.0,
+        39.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C161",
+      "position_mm": [
+        51.0,
+        55.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C122",
+      "position_mm": [
+        95.0,
+        44.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C203",
+      "position_mm": [
+        82.5,
+        68.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C11",
+      "position_mm": [
+        48.5,
+        19.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C95",
+      "position_mm": [
+        33.0,
+        34.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C39",
+      "position_mm": [
+        30.0,
+        84.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C168",
+      "position_mm": [
+        75.0,
+        59.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C126",
+      "position_mm": [
+        96.0,
+        53.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C204",
+      "position_mm": [
+        89.5,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C111",
+      "position_mm": [
+        69.0,
+        47.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C157",
+      "position_mm": [
+        75.0,
+        56.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C48",
+      "position_mm": [
+        19.0,
+        83.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C86",
+      "position_mm": [
+        7.5,
+        35.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C197",
+      "position_mm": [
+        82.0,
+        66.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C200",
+      "position_mm": [
+        93.5,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C127",
+      "position_mm": [
+        108.0,
+        53.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C117",
+      "position_mm": [
+        95.0,
+        39.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C47",
+      "position_mm": [
+        19.0,
+        79.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C18",
+      "position_mm": [
+        48.5,
+        15.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C181",
+      "position_mm": [
+        115.5,
+        58.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C45",
+      "position_mm": [
+        30.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C44",
+      "position_mm": [
+        19.0,
+        95.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C53",
+      "position_mm": [
+        40.5,
+        86.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C87",
+      "position_mm": [
+        11.0,
+        28.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C41",
+      "position_mm": [
+        15.0,
+        93.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C171",
+      "position_mm": [
+        47.0,
+        65.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C100",
+      "position_mm": [
+        53.0,
+        43.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C19",
+      "position_mm": [
+        48.5,
+        12.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C15",
+      "position_mm": [
+        52.5,
+        9.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C40",
+      "position_mm": [
+        24.0,
+        99.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C21",
+      "position_mm": [
+        46.0,
+        16.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C43",
+      "position_mm": [
+        34.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C20",
+      "position_mm": [
+        49.5,
+        9.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C28",
+      "position_mm": [
+        73.0,
+        13.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C46",
+      "position_mm": [
+        20.0,
+        99.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C49",
+      "position_mm": [
+        27.0,
+        99.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C81",
+      "position_mm": [
+        24.5,
+        27.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C149",
+      "position_mm": [
+        11.0,
+        67.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C13",
+      "position_mm": [
+        46.0,
+        20.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C10",
+      "position_mm": [
+        48.5,
+        23.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C138",
+      "position_mm": [
+        15.0,
+        61.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C92",
+      "position_mm": [
+        27.0,
+        46.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C26",
+      "position_mm": [
+        75.5,
+        16.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C17",
+      "position_mm": [
+        45.5,
+        12.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C37",
+      "position_mm": [
+        30.0,
+        23.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C23",
+      "position_mm": [
+        69.0,
+        11.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C50",
+      "position_mm": [
+        12.5,
+        93.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C38",
+      "position_mm": [
+        37.5,
+        88.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C137",
+      "position_mm": [
+        34.0,
+        63.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C14",
+      "position_mm": [
+        48.5,
+        27.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C16",
+      "position_mm": [
+        53.0,
+        7.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C25",
+      "position_mm": [
+        72.0,
+        10.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C80",
+      "position_mm": [
+        23.0,
+        48.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C135",
+      "position_mm": [
+        11.5,
+        63.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C31",
+      "position_mm": [
+        103.0,
+        25.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C152",
+      "position_mm": [
+        37.0,
+        64.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C213",
+      "position_mm": [
+        38.5,
+        91.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C72",
+      "position_mm": [
+        99.5,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C215",
+      "position_mm": [
+        10.5,
+        89.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C153",
+      "position_mm": [
+        69.0,
+        54.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C142",
+      "position_mm": [
+        23.0,
+        55.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C193",
+      "position_mm": [
+        93.5,
+        83.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C116",
+      "position_mm": [
+        95.0,
+        35.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C74",
+      "position_mm": [
+        118.5,
+        83.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C191",
+      "position_mm": [
+        94.0,
+        80.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C58",
+      "position_mm": [
+        43.0,
+        66.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C60",
+      "position_mm": [
+        79.5,
+        63.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C192",
+      "position_mm": [
+        93.5,
+        77.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C216",
+      "position_mm": [
+        9.0,
+        83.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C96",
+      "position_mm": [
+        72.0,
+        46.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C73",
+      "position_mm": [
+        118.5,
+        79.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C194",
+      "position_mm": [
+        83.5,
+        63.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C124",
+      "position_mm": [
+        92.0,
+        38.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C34",
+      "position_mm": [
+        32.5,
+        23.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C61",
+      "position_mm": [
+        40.0,
+        67.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C155",
+      "position_mm": [
+        69.0,
+        52.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C71",
+      "position_mm": [
+        120.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C66",
+      "position_mm": [
+        121.0,
+        83.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C214",
+      "position_mm": [
+        6.5,
+        83.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C136",
+      "position_mm": [
+        8.5,
+        70.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C134",
+      "position_mm": [
+        32.5,
+        59.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C35",
+      "position_mm": [
+        31.0,
+        26.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C77",
+      "position_mm": [
+        27.0,
+        49.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C208",
+      "position_mm": [
+        79.5,
+        60.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C64",
+      "position_mm": [
+        121.5,
+        80.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C70",
+      "position_mm": [
+        123.5,
+        83.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C76",
+      "position_mm": [
+        121.0,
+        77.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C146",
+      "position_mm": [
+        27.5,
+        56.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C67",
+      "position_mm": [
+        89.0,
+        60.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C212",
+      "position_mm": [
+        14.0,
+        25.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C221",
+      "position_mm": [
+        85.0,
+        61.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C222",
+      "position_mm": [
+        85.0,
+        58.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C118",
+      "position_mm": [
+        95.5,
+        32.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C115",
+      "position_mm": [
+        92.5,
+        35.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C119",
+      "position_mm": [
+        107.0,
+        25.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C156",
+      "position_mm": [
+        72.0,
+        53.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C173",
+      "position_mm": [
+        89.0,
+        58.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C187",
+      "position_mm": [
+        111.5,
+        56.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C175",
+      "position_mm": [
+        121.5,
+        73.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C217",
+      "position_mm": [
+        79.0,
+        58.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C99",
+      "position_mm": [
+        69.0,
+        49.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C176",
+      "position_mm": [
+        89.5,
+        55.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C220",
+      "position_mm": [
+        43.0,
+        64.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C223",
+      "position_mm": [
+        124.0,
+        92.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C172",
+      "position_mm": [
+        123.5,
+        77.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C219",
+      "position_mm": [
+        44.5,
+        61.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C130",
+      "position_mm": [
+        113.0,
+        33.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C224",
+      "position_mm": [
+        124.5,
+        73.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C218",
+      "position_mm": [
+        75.0,
+        53.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C174",
+      "position_mm": [
+        122.0,
+        70.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "C195",
+      "position_mm": [
+        82.0,
+        57.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "Q1",
+      "position_mm": [
+        79.0,
+        53.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "TP13",
+      "position_mm": [
+        8.5,
+        23.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "TP11",
+      "position_mm": [
+        31.0,
+        29.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "TP10",
+      "position_mm": [
+        34.5,
+        27.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "TP15",
+      "position_mm": [
+        5.0,
+        23.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "TP12",
+      "position_mm": [
+        7.5,
+        26.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "TP14",
+      "position_mm": [
+        2.5,
+        19.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R200",
+      "position_mm": [
+        85.0,
+        56.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R212",
+      "position_mm": [
+        46.5,
+        59.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R131",
+      "position_mm": [
+        112.5,
+        30.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R119",
+      "position_mm": [
+        115.5,
+        35.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R176",
+      "position_mm": [
+        41.5,
+        61.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R39",
+      "position_mm": [
+        34.0,
+        30.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R57",
+      "position_mm": [
+        124.5,
+        69.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R63",
+      "position_mm": [
+        124.0,
+        66.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R60",
+      "position_mm": [
+        124.0,
+        63.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R153",
+      "position_mm": [
+        37.0,
+        61.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R157",
+      "position_mm": [
+        56.0,
+        52.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R193",
+      "position_mm": [
+        121.0,
+        61.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R177",
+      "position_mm": [
+        46.5,
+        56.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R192",
+      "position_mm": [
+        119.5,
+        58.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R172",
+      "position_mm": [
+        73.0,
+        50.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R197",
+      "position_mm": [
+        115.5,
+        55.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R123",
+      "position_mm": [
+        89.0,
+        37.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R128",
+      "position_mm": [
+        83.0,
+        53.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R124",
+      "position_mm": [
+        86.0,
+        38.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R161",
+      "position_mm": [
+        76.0,
+        49.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R210",
+      "position_mm": [
+        77.5,
+        46.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R196",
+      "position_mm": [
+        118.5,
+        55.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R121",
+      "position_mm": [
+        116.0,
+        32.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R214",
+      "position_mm": [
+        53.0,
+        52.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R127",
+      "position_mm": [
+        118.5,
+        50.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R190",
+      "position_mm": [
+        83.0,
+        41.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R213",
+      "position_mm": [
+        27.5,
+        103.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R211",
+      "position_mm": [
+        50.0,
+        52.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R199",
+      "position_mm": [
+        80.0,
+        40.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R188",
+      "position_mm": [
+        83.0,
+        38.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R207",
+      "position_mm": [
+        42.5,
+        58.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R208",
+      "position_mm": [
+        52.5,
+        49.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R138",
+      "position_mm": [
+        32.5,
+        57.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R134",
+      "position_mm": [
+        15.5,
+        58.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R88",
+      "position_mm": [
+        48.0,
+        36.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R92",
+      "position_mm": [
+        52.5,
+        46.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R169",
+      "position_mm": [
+        47.0,
+        53.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R93",
+      "position_mm": [
+        48.0,
+        40.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R145",
+      "position_mm": [
+        35.5,
+        58.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R105",
+      "position_mm": [
+        78.0,
+        24.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R95",
+      "position_mm": [
+        81.0,
+        31.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R109",
+      "position_mm": [
+        81.5,
+        35.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R96",
+      "position_mm": [
+        83.5,
+        32.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R103",
+      "position_mm": [
+        85.5,
+        35.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R102",
+      "position_mm": [
+        81.5,
+        28.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R51",
+      "position_mm": [
+        38.5,
+        59.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R104",
+      "position_mm": [
+        81.0,
+        25.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R108",
+      "position_mm": [
+        86.0,
+        32.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R74",
+      "position_mm": [
+        37.0,
+        34.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R87",
+      "position_mm": [
+        46.0,
+        33.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R216",
+      "position_mm": [
+        124.0,
+        61.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R175",
+      "position_mm": [
+        42.5,
+        55.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R162",
+      "position_mm": [
+        49.5,
+        49.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R94",
+      "position_mm": [
+        50.0,
+        44.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R173",
+      "position_mm": [
+        44.5,
+        52.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R154",
+      "position_mm": [
+        38.5,
+        56.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R167",
+      "position_mm": [
+        47.0,
+        49.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R101",
+      "position_mm": [
+        81.0,
+        23.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R100",
+      "position_mm": [
+        78.0,
+        20.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R106",
+      "position_mm": [
+        84.5,
+        28.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R53",
+      "position_mm": [
+        24.5,
+        102.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R174",
+      "position_mm": [
+        44.0,
+        49.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R171",
+      "position_mm": [
+        48.5,
+        46.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R170",
+      "position_mm": [
+        44.0,
+        47.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R98",
+      "position_mm": [
+        88.5,
+        33.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R164",
+      "position_mm": [
+        46.0,
+        44.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R76",
+      "position_mm": [
+        19.0,
+        48.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R107",
+      "position_mm": [
+        87.5,
+        29.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R43",
+      "position_mm": [
+        10.0,
+        93.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R70",
+      "position_mm": [
+        36.5,
+        30.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R137",
+      "position_mm": [
+        8.5,
+        66.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R68",
+      "position_mm": [
+        23.0,
+        51.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R67",
+      "position_mm": [
+        20.0,
+        51.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R69",
+      "position_mm": [
+        27.0,
+        51.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R65",
+      "position_mm": [
+        27.0,
+        54.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R45",
+      "position_mm": [
+        21.5,
+        101.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R144",
+      "position_mm": [
+        33.0,
+        54.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R36",
+      "position_mm": [
+        95.0,
+        13.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R78",
+      "position_mm": [
+        6.5,
+        40.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R79",
+      "position_mm": [
+        7.5,
+        31.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R75",
+      "position_mm": [
+        30.0,
+        53.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R151",
+      "position_mm": [
+        19.0,
+        54.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R52",
+      "position_mm": [
+        27.0,
+        106.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R86",
+      "position_mm": [
+        38.5,
+        37.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R146",
+      "position_mm": [
+        13.0,
+        58.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R139",
+      "position_mm": [
+        10.0,
+        60.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R147",
+      "position_mm": [
+        10.5,
+        57.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R31",
+      "position_mm": [
+        95.5,
+        28.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R34",
+      "position_mm": [
+        90.5,
+        25.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R71",
+      "position_mm": [
+        37.5,
+        26.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R150",
+      "position_mm": [
+        8.5,
+        62.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R140",
+      "position_mm": [
+        8.0,
+        57.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R72",
+      "position_mm": [
+        5.0,
+        32.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R55",
+      "position_mm": [
+        24.0,
+        106.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R90",
+      "position_mm": [
+        46.0,
+        29.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R35",
+      "position_mm": [
+        88.5,
+        8.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R33",
+      "position_mm": [
+        104.5,
+        10.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R81",
+      "position_mm": [
+        4.5,
+        35.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R49",
+      "position_mm": [
+        27.0,
+        109.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R77",
+      "position_mm": [
+        4.0,
+        40.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R141",
+      "position_mm": [
+        8.0,
+        54.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R160",
+      "position_mm": [
+        45.0,
+        41.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R82",
+      "position_mm": [
+        4.5,
+        29.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R84",
+      "position_mm": [
+        41.0,
+        36.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R91",
+      "position_mm": [
+        45.5,
+        26.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R64",
+      "position_mm": [
+        5.0,
+        53.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R12",
+      "position_mm": [
+        43.5,
+        30.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R130",
+      "position_mm": [
+        112.5,
+        27.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R118",
+      "position_mm": [
+        118.5,
+        46.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R50",
+      "position_mm": [
+        44.0,
+        39.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R132",
+      "position_mm": [
+        115.5,
+        29.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R152",
+      "position_mm": [
+        6.0,
+        65.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R83",
+      "position_mm": [
+        2.5,
+        32.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R156",
+      "position_mm": [
+        44.0,
+        36.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R184",
+      "position_mm": [
+        123.5,
+        58.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R206",
+      "position_mm": [
+        21.5,
+        104.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R186",
+      "position_mm": [
+        121.0,
+        55.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R117",
+      "position_mm": [
+        118.5,
+        42.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R80",
+      "position_mm": [
+        3.0,
+        44.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R48",
+      "position_mm": [
+        23.0,
+        109.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R165",
+      "position_mm": [
+        43.0,
+        33.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R61",
+      "position_mm": [
+        124.0,
+        56.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R59",
+      "position_mm": [
+        124.0,
+        53.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R185",
+      "position_mm": [
+        121.0,
+        51.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R73",
+      "position_mm": [
+        40.0,
+        32.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R113",
+      "position_mm": [
+        92.5,
+        31.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R183",
+      "position_mm": [
+        124.0,
+        51.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R32",
+      "position_mm": [
+        105.5,
+        22.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R85",
+      "position_mm": [
+        39.5,
+        29.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R125",
+      "position_mm": [
+        118.5,
+        38.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R30",
+      "position_mm": [
+        84.0,
+        23.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R143",
+      "position_mm": [
+        6.0,
+        69.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R116",
+      "position_mm": [
+        118.5,
+        35.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R203",
+      "position_mm": [
+        121.5,
+        48.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R180",
+      "position_mm": [
+        124.5,
+        48.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R187",
+      "position_mm": [
+        121.5,
+        45.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R46",
+      "position_mm": [
+        8.0,
+        96.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R204",
+      "position_mm": [
+        121.5,
+        43.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R149",
+      "position_mm": [
+        5.5,
+        61.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R114",
+      "position_mm": [
+        116.5,
+        26.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R13",
+      "position_mm": [
+        45.5,
+        23.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R14",
+      "position_mm": [
+        54.0,
+        3.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R41",
+      "position_mm": [
+        18.5,
+        102.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R17",
+      "position_mm": [
+        51.0,
+        4.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R42",
+      "position_mm": [
+        4.0,
+        95.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R16",
+      "position_mm": [
+        46.5,
+        9.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R15",
+      "position_mm": [
+        68.0,
+        3.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R10",
+      "position_mm": [
+        43.5,
+        20.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R40",
+      "position_mm": [
+        19.0,
+        106.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R11",
+      "position_mm": [
+        43.5,
+        16.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R47",
+      "position_mm": [
+        3.0,
+        98.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R44",
+      "position_mm": [
+        19.0,
+        109.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R133",
+      "position_mm": [
+        3.5,
+        70.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R142",
+      "position_mm": [
+        5.5,
+        57.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R168",
+      "position_mm": [
+        41.5,
+        27.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R202",
+      "position_mm": [
+        121.0,
+        40.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R110",
+      "position_mm": [
+        118.0,
+        29.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R195",
+      "position_mm": [
+        124.5,
+        44.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R159",
+      "position_mm": [
+        43.5,
+        8.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R115",
+      "position_mm": [
+        120.0,
+        32.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R111",
+      "position_mm": [
+        121.5,
+        36.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R209",
+      "position_mm": [
+        78.0,
+        16.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R135",
+      "position_mm": [
+        3.5,
+        66.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R54",
+      "position_mm": [
+        8.0,
+        108.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R198",
+      "position_mm": [
+        124.0,
+        40.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R62",
+      "position_mm": [
+        124.0,
+        37.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R56",
+      "position_mm": [
+        124.0,
+        33.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R126",
+      "position_mm": [
+        121.0,
+        30.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R191",
+      "position_mm": [
+        124.0,
+        29.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R178",
+      "position_mm": [
+        3.0,
+        62.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R129",
+      "position_mm": [
+        120.5,
+        27.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R163",
+      "position_mm": [
+        77.0,
+        13.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R58",
+      "position_mm": [
+        123.5,
+        26.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R215",
+      "position_mm": [
+        75.0,
+        10.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R97",
+      "position_mm": [
+        79.0,
+        10.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R38",
+      "position_mm": [
+        31.0,
+        11.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R99",
+      "position_mm": [
+        83.0,
+        11.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R66",
+      "position_mm": [
+        3.0,
+        48.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R122",
+      "position_mm": [
+        119.0,
+        24.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R120",
+      "position_mm": [
+        119.0,
+        21.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R37",
+      "position_mm": [
+        31.0,
+        8.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R136",
+      "position_mm": [
+        3.0,
+        74.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R155",
+      "position_mm": [
+        3.0,
+        58.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R148",
+      "position_mm": [
+        2.5,
+        54.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R89",
+      "position_mm": [
+        69.0,
+        8.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R201",
+      "position_mm": [
+        83.0,
+        8.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R112",
+      "position_mm": [
+        122.0,
+        23.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R158",
+      "position_mm": [
+        75.0,
+        8.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R194",
+      "position_mm": [
+        124.5,
+        23.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R179",
+      "position_mm": [
+        119.0,
+        19.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R189",
+      "position_mm": [
+        123.0,
+        20.0
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R166",
+      "position_mm": [
+        3.0,
+        78.0
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R205",
+      "position_mm": [
+        4.0,
+        83.5
+      ],
+      "angle_deg": 90,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R181",
+      "position_mm": [
+        119.0,
+        16.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    },
+    {
+      "ref": "R182",
+      "position_mm": [
+        123.0,
+        17.5
+      ],
+      "angle_deg": 0,
+      "layer": "B.Cu"
+    }
+  ],
+  "status": "placement feasibility; original desktop circuit retained, rack power and front I/O not implemented, unrouted"
+}

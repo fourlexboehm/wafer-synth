@@ -1,0 +1,62 @@
+{
+  "manifest_sha256": "ab901d11737c6bc83efbd9eb230cb516eee45e114e5b99d6e99ced17a5a3bb15",
+  "nominal_muted_cv_v": 4.38596,
+  "corner_count": 48,
+  "worst_mute_corner": {
+    "rail_v": 4.787,
+    "temperature_c": 85,
+    "control_impedance_each_ohm": 7500,
+    "pullup_ohm": 568.96,
+    "pulldown_ohm": 18760.0,
+    "muted_cv_v": 4.047333913105317,
+    "cv_needed_for_100db_typical_law_v": 3.9534,
+    "cv_margin_v": 0.09393391310531696,
+    "run_loss_db_typical_law": 0.021277505747215587,
+    "pullup_run_power_w": 0.04026173404675645,
+    "pullup_run_current_a": 0.008412118277361835
+  },
+  "maximum_run_current_a": 0.00931342314076161,
+  "checks": [
+    {
+      "test": "all 48 corner combinations exceed 100dB typical-law control target",
+      "minimum_margin_v": 0.09393391310531696,
+      "pass": true
+    },
+    {
+      "test": "run-state modeled attenuation below 0.05dB",
+      "maximum_db": 0.03309331951785344,
+      "pass": true
+    },
+    {
+      "test": "pullup dissipation below 60mW engineering budget for 100mW resistor",
+      "maximum_w": 0.04779712727400344,
+      "pass": true
+    },
+    {
+      "test": "ngspice nominal loaded divider matches equation",
+      "voltage_v": 4.38596,
+      "pass": true
+    },
+    {
+      "test": "reset returns modeled mute within 100us of GPIO release",
+      "running_cv": 0.000892675,
+      "reset_cv": 4.38596,
+      "gate_reset_v": 0.000149072,
+      "pass": true
+    },
+    {
+      "test": "old divider rejected",
+      "legacy_cv_v": 1.4285714285714286,
+      "pass": true
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "assumptions": "Static 4.787..5.133V feedback tolerance range excludes ripple/startup. -20..85C; VC impedance 7.5..12.5k is deliberate sensitivity beyond datasheet 9..11k at specified conditions. 33mV/dB and +0.33%/C magnitude are typical, not guaranteed attenuation. Pullup 1%/100ppm, pulldown expanded 5%/200ppm; FET off leakage 5uA and hot Ron .1 ohm are proxies, not 85C guarantees. AO3400A specifies max .048 ohm at VGS=2.5V/25C; GPIO high must exceed 2.5V. Reset simulation uses assumed capacitances and ideal switches; fast rail-ramp gate coupling, power sequencing, SSI mute floor/feedthrough and audible pops require bench tests. No >100dB physical attenuation claimed.",
+  "sources": [
+    "https://www.soundsemiconductor.com/downloads/ssi2164datasheet.pdf",
+    "https://www.aosmd.com/res/data_sheets/AO3400A.pdf",
+    "https://jlcpcb.com/partdetail/0603WAF5600T5E/C23204",
+    "https://jlcpcb.com/partdetail/Alpha_OmegaSemicon-AO3400A/C20917"
+  ]
+}

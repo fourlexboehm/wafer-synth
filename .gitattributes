@@ -1,0 +1,8 @@
+# Keep generated fabrication files byte-exact (export manifests hash them)
+*.csv -text
+*.gbrjob -text
+*.drl -text
+*.g[0-9] -text
+*.g[tb][losp] -text
+*.gm1 -text
+*.zip binary

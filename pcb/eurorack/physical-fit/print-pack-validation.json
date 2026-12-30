@@ -1,0 +1,32 @@
+{
+  "output": "output/pdf/ssi-synth-physical-fit-check.pdf",
+  "pages": 4,
+  "page_size": "A4",
+  "template_scaling": 1.0,
+  "plot_dimensions": [
+    {
+      "page": 1,
+      "source": "faceplate",
+      "native_plot_width_mm": 135.82600399444442,
+      "native_plot_height_mm": 132.54939270555556,
+      "pdf_scaling": 1.0
+    },
+    {
+      "page": 2,
+      "source": "main-front",
+      "native_plot_width_mm": 131.0254057583333,
+      "native_plot_height_mm": 118.80799870277775,
+      "pdf_scaling": 1.0
+    },
+    {
+      "page": 3,
+      "source": "main-rear",
+      "native_plot_width_mm": 131.0254057583333,
+      "native_plot_height_mm": 118.80799870277775,
+      "pdf_scaling": 1.0
+    }
+  ],
+  "main_pcb_sha256": "3fdf62e8d7127e2dc7f2bb1f5569b3bc3b512c65e1b261abbe98057d9cbabf2f",
+  "faceplate_sha256": "956463381d59bba2366368794d59ff2dc3693d61df2c7a62dbc1f2545f249c2c",
+  "physical_fit_verified": false
+}

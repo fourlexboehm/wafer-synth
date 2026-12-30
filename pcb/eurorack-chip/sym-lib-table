@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "WaferSynth") (type "KiCad") (uri "${KIPRJMOD}/WaferSynth.kicad_sym") (options "") (descr "Bundled Wafersynth carrier pin-labelled engineering symbols")))

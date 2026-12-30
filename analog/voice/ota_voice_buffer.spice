@@ -1,0 +1,10 @@
+* Unity-gain follower: NMOS pair, single PMOS mirror (no stacked mirror, for
+* output headroom). Isolates the filter states and VCO from resistive loads.
+.subckt ota_voice_buffer inp inn out ibias vdd vss
+Xref ibias ibias vss vss nfet_06v0 w=32u l=4u m=1
+Xtail tail ibias vss vss nfet_06v0 w=32u l=4u m=1
+Xplus mirror inp tail vss nfet_06v0 w=64u l=4u m=1
+Xminus out inn tail vss nfet_06v0 w=64u l=4u m=1
+Xp_ref mirror mirror vdd vdd pfet_06v0 w=32u l=8u m=8
+Xp_out out mirror vdd vdd pfet_06v0 w=32u l=8u m=8
+.ends ota_voice_buffer

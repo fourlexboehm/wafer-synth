@@ -1,0 +1,16 @@
+* Experimental self-biased stacked cascode current-output stages.
+* ref accepts an external reference current; no DAC/reference generator here.
+* n: inject current into ref; p: withdraw current from ref.
+* GF180 bulk connections and 2um/4um geometry match the compliance bench.
+.subckt dac_ncascode ref out vss
+Xcr ref ref rb vss nfet_06v0 w=2u l=4u
+Xbr rb rb vss vss nfet_06v0 w=2u l=4u
+Xco out ref mid vss nfet_06v0 w=2u l=4u
+Xbo mid rb vss vss nfet_06v0 w=2u l=4u
+.ends dac_ncascode
+.subckt dac_pcascode ref out vdd
+Xbr rb rb vdd vdd pfet_06v0 w=2u l=4u
+Xcr ref ref rb vdd pfet_06v0 w=2u l=4u
+Xbo mid rb vdd vdd pfet_06v0 w=2u l=4u
+Xco out ref mid vdd pfet_06v0 w=2u l=4u
+.ends dac_pcascode

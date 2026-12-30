@@ -1,0 +1,131 @@
+* One complete physical voice: the render_six signal path as a single macro.
+* Four R-2R DACs -> pitch/envelope/cutoff/damping current converters -> VCO ->
+* waveform selector -> differential four-pole filter -> VCA. Digital bits arrive as single
+* 5 V wires from voice_analog_drive.sv; the macro makes the complements. The render's ideal bias
+* sources become mirrors of two shared lines: nbias (10 uA NMOS unit gate)
+* and pbias (10 uA PMOS unit gate), generated once in synth_common.spice.
+.include ../dac/fine_dac12.spice
+.include ../dac/control_current.spice
+.include ../dac/control_current_quad.spice
+.include ../dac/pitch_current_clamped.spice
+.include voice_vco_observed.spice
+.include voice_filter.spice
+.include voice_vca.spice
+.include ota_voice_amp.spice
+.include ota_voice_buffer.spice
+.include wave_selector.spice
+.subckt voice_ctl_inv a y vdd vss
+Xn y a vss vss nfet_06v0 w=2u l=0.7u
+Xp y a vdd vdd pfet_06v0 w=4u l=0.7u
+.ends voice_ctl_inv
+
+.subckt synth_voice out q rst vref low high nbias pbias vdd
++ vss pf0 pf1 pf2 pf3 pf4 pf5 pf6 pf7 pf8 pf9 pf10 pf11 ev0 ev1 ev2
++ ev3 ev4 ev5 ev6 ev7 ev8 ev9 ev10 ev11 ct0 ct1 ct2 ct3 ct4 ct5 ct6
++ ct7 ct8 ct9 ct10 ct11 dp0 dp1 dp2 dp3 dp4 dp5 dp6 dp7 dp8 dp9 dp10
++ dp11 o0 o1 o2 o3 o4 o5 o6 o7 w0 w1 w2 w3 enven filteren
++ fm0 fm1 fm2
+* Complements are generated here, one inverter per control bit at the
+* switches, so the chip routes one wire per bit instead of a pair.
+Xinv_pfn0 pf0 pfn0 vdd vss voice_ctl_inv
+Xinv_pfn1 pf1 pfn1 vdd vss voice_ctl_inv
+Xinv_pfn2 pf2 pfn2 vdd vss voice_ctl_inv
+Xinv_pfn3 pf3 pfn3 vdd vss voice_ctl_inv
+Xinv_pfn4 pf4 pfn4 vdd vss voice_ctl_inv
+Xinv_pfn5 pf5 pfn5 vdd vss voice_ctl_inv
+Xinv_pfn6 pf6 pfn6 vdd vss voice_ctl_inv
+Xinv_pfn7 pf7 pfn7 vdd vss voice_ctl_inv
+Xinv_pfn8 pf8 pfn8 vdd vss voice_ctl_inv
+Xinv_pfn9 pf9 pfn9 vdd vss voice_ctl_inv
+Xinv_pfn10 pf10 pfn10 vdd vss voice_ctl_inv
+Xinv_pfn11 pf11 pfn11 vdd vss voice_ctl_inv
+Xinv_evn0 ev0 evn0 vdd vss voice_ctl_inv
+Xinv_evn1 ev1 evn1 vdd vss voice_ctl_inv
+Xinv_evn2 ev2 evn2 vdd vss voice_ctl_inv
+Xinv_evn3 ev3 evn3 vdd vss voice_ctl_inv
+Xinv_evn4 ev4 evn4 vdd vss voice_ctl_inv
+Xinv_evn5 ev5 evn5 vdd vss voice_ctl_inv
+Xinv_evn6 ev6 evn6 vdd vss voice_ctl_inv
+Xinv_evn7 ev7 evn7 vdd vss voice_ctl_inv
+Xinv_evn8 ev8 evn8 vdd vss voice_ctl_inv
+Xinv_evn9 ev9 evn9 vdd vss voice_ctl_inv
+Xinv_evn10 ev10 evn10 vdd vss voice_ctl_inv
+Xinv_evn11 ev11 evn11 vdd vss voice_ctl_inv
+Xinv_ctn0 ct0 ctn0 vdd vss voice_ctl_inv
+Xinv_ctn1 ct1 ctn1 vdd vss voice_ctl_inv
+Xinv_ctn2 ct2 ctn2 vdd vss voice_ctl_inv
+Xinv_ctn3 ct3 ctn3 vdd vss voice_ctl_inv
+Xinv_ctn4 ct4 ctn4 vdd vss voice_ctl_inv
+Xinv_ctn5 ct5 ctn5 vdd vss voice_ctl_inv
+Xinv_ctn6 ct6 ctn6 vdd vss voice_ctl_inv
+Xinv_ctn7 ct7 ctn7 vdd vss voice_ctl_inv
+Xinv_ctn8 ct8 ctn8 vdd vss voice_ctl_inv
+Xinv_ctn9 ct9 ctn9 vdd vss voice_ctl_inv
+Xinv_ctn10 ct10 ctn10 vdd vss voice_ctl_inv
+Xinv_ctn11 ct11 ctn11 vdd vss voice_ctl_inv
+Xinv_dpn0 dp0 dpn0 vdd vss voice_ctl_inv
+Xinv_dpn1 dp1 dpn1 vdd vss voice_ctl_inv
+Xinv_dpn2 dp2 dpn2 vdd vss voice_ctl_inv
+Xinv_dpn3 dp3 dpn3 vdd vss voice_ctl_inv
+Xinv_dpn4 dp4 dpn4 vdd vss voice_ctl_inv
+Xinv_dpn5 dp5 dpn5 vdd vss voice_ctl_inv
+Xinv_dpn6 dp6 dpn6 vdd vss voice_ctl_inv
+Xinv_dpn7 dp7 dpn7 vdd vss voice_ctl_inv
+Xinv_dpn8 dp8 dpn8 vdd vss voice_ctl_inv
+Xinv_dpn9 dp9 dpn9 vdd vss voice_ctl_inv
+Xinv_dpn10 dp10 dpn10 vdd vss voice_ctl_inv
+Xinv_dpn11 dp11 dpn11 vdd vss voice_ctl_inv
+Xinv_on0 o0 on0 vdd vss voice_ctl_inv
+Xinv_on1 o1 on1 vdd vss voice_ctl_inv
+Xinv_on2 o2 on2 vdd vss voice_ctl_inv
+Xinv_on3 o3 on3 vdd vss voice_ctl_inv
+Xinv_on4 o4 on4 vdd vss voice_ctl_inv
+Xinv_on5 o5 on5 vdd vss voice_ctl_inv
+Xinv_on6 o6 on6 vdd vss voice_ctl_inv
+Xinv_on7 o7 on7 vdd vss voice_ctl_inv
+Xinv_wn0 w0 wn0 vdd vss voice_ctl_inv
+Xinv_wn1 w1 wn1 vdd vss voice_ctl_inv
+Xinv_wn2 w2 wn2 vdd vss voice_ctl_inv
+Xinv_wn3 w3 wn3 vdd vss voice_ctl_inv
+Xinv_envenn enven envenn vdd vss voice_ctl_inv
+Xinv_filterenn filteren filterenn vdd vss voice_ctl_inv
+Xinv_fmn0 fm0 fmn0 vdd vss voice_ctl_inv
+Xinv_fmn1 fm1 fmn1 vdd vss voice_ctl_inv
+Xinv_fmn2 fm2 fmn2 vdd vss voice_ctl_inv
+Xpitchdac pitchvoltage vref vdd vss pf0 pfn0 pf1 pfn1 pf2 pfn2 pf3 pfn3 pf4 pfn4 pf5 pfn5 pf6 pfn6 pf7 pfn7 pf8 pfn8 pf9 pfn9 pf10 pfn10 pf11 pfn11 fine_dac12
+Xenvdac envvoltage vref vdd vss ev0 evn0 ev1 evn1 ev2 evn2 ev3 evn3 ev4 evn4 ev5 evn5 ev6 evn6 ev7 evn7 ev8 evn8 ev9 evn9 ev10 evn10 ev11 evn11 fine_dac12
+Xcutdac cutvoltage vref vdd vss ct0 ctn0 ct1 ctn1 ct2 ctn2 ct3 ctn3 ct4 ctn4 ct5 ctn5 ct6 ctn6 ct7 ctn7 ct8 ctn8 ct9 ctn9 ct10 ctn10 ct11 ctn11 fine_dac12
+Xdampdac dampvoltage vref vdd vss dp0 dpn0 dp1 dpn1 dp2 dpn2 dp3 dpn3 dp4 dpn4 dp5 dpn5 dp6 dpn6 dp7 dpn7 dp8 dpn8 dp9 dpn9 dp10 dpn10 dp11 dpn11 fine_dac12
+Xpitch pitchvoltage charge discharge pitchbias vref vdd vss o0 on0 o1 on1 o2 on2 o3 on3 o4 on4 o5 on5 o6 on6 o7 on7 pitch_current
+Xenvcurrent envvoltage amp envbias enven envenn vdd vss control_current
+* One cutoff current per ladder stage (~29 uA full scale). The damping
+* current is the resonance OTA's bias: self-oscillation sets in near 2.5x the
+* cutoff current, so its range is 3.5x. The RTL scales the damping code by the
+* modulated cutoff, which keeps k fixed while the cutoff sweeps.
+Xcutcurrent cutvoltage cut1 cut2 cut3 cut4 cutbias filteren filterenn vdd vss control_current_quad output_scale=.25
+Xdampcurrent dampvoltage damping dampbias filteren filterenn vdd vss control_current output_scale=.875
+* Converter reference sinks (render: 10 uA each) and VCO/follower sources.
+Xsink_pitch pitchbias nbias vss vss nfet_06v0 w=8u l=8u
+Xsink_env envbias nbias vss vss nfet_06v0 w=8u l=8u
+Xsink_cut cutbias nbias vss vss nfet_06v0 w=8u l=8u
+Xsink_damp dampbias nbias vss vss nfet_06v0 w=8u l=8u
+* W/L one tenth of the 10 uA unit: ~1 uA comparator reference.
+Xsource_comp comp pbias vdd vdd pfet_06v0 w=2u l=10u
+* Seven units: ~70 uA shared by the wave selector's amplifier and buffer.
+Xsource_buf buf pbias vdd vdd pfet_06v0 w=16u l=8u m=7
+* 28 units: ~35 uA for each of the filter's eight state followers.
+Xsource_fbuf fbuf pbias vdd vdd pfet_06v0 w=16u l=8u m=28
+Xosc tri low high comp charge discharge rst w1 vdd vss q qb triangle_vco_observed
+Xwave tri q wave vref buf vdd vss w0 wn0 w1 wn1 w2 wn2 w3 wn3 voice_wave_selector
+Xfilter wave lpp lpm bpp bpm hpp hpm cut1 cut2 cut3 cut4 damping fbuf vref vdd vss voice_filter
+* Filter mode, one-hot fm0 LP / fm1 BP / fm2 HP: each switch pair connects a
+* differential tap to the VCA gates. The taps load nothing else, so the filter
+* is identical in every mode.
+Xfm_lpp lpp vca_p fm0 fmn0 vdd vss voice_tgate
+Xfm_lpm lpm vca_m fm0 fmn0 vdd vss voice_tgate
+Xfm_bpp bpp vca_p fm1 fmn1 vdd vss voice_tgate
+Xfm_bpm bpm vca_m fm1 fmn1 vdd vss voice_tgate
+Xfm_hpp hpp vca_p fm2 fmn2 vdd vss voice_tgate
+Xfm_hpm hpm vca_m fm2 fmn2 vdd vss voice_tgate
+Xamp vca_p vca_m out amp vref vdd vss voice_vca
+.ends synth_voice

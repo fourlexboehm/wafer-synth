@@ -1,0 +1,56 @@
+{
+  "mounts": [
+    {
+      "ref": "MH1",
+      "board_mm": [
+        41.5,
+        2.5
+      ],
+      "panel_mm": [
+        43.89,
+        10.75
+      ],
+      "hole_mm": 2.7
+    },
+    {
+      "ref": "MH2",
+      "board_mm": [
+        116.5,
+        3.5
+      ],
+      "panel_mm": [
+        118.89,
+        11.75
+      ],
+      "hole_mm": 2.7
+    },
+    {
+      "ref": "MH3",
+      "board_mm": [
+        65.0,
+        96.5
+      ],
+      "panel_mm": [
+        67.39,
+        104.75
+      ],
+      "hole_mm": 2.7
+    },
+    {
+      "ref": "MH4",
+      "board_mm": [
+        124.0,
+        96.5
+      ],
+      "panel_mm": [
+        126.39,
+        104.75
+      ],
+      "hole_mm": 2.7
+    }
+  ],
+  "standoff": "M2.5 female-female nylon, 12mm long, maximum body diameter 5mm",
+  "screws": "M2.5 x 6mm plus insulating washers, front and rear",
+  "height_mm": 12,
+  "status": "Hole/route/body clearances checked; actual shaft engagement, connector depth and standoff fit require dry fit."
+}

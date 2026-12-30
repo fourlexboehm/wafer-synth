@@ -1,0 +1,685 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-18T21:38:19+1030",
+    "kicad_version": "9.0.7",
+    "schematic_parity": [],
+    "source": "discrete.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 101.525
+                    },
+                    "uuid": "25ecde81-88b5-4943-a57e-ea51e14066a2"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.2828 mm",
+                    "pos": {
+                        "x": 60.9471,
+                        "y": 93.8986
+                    },
+                    "uuid": "e777bba8-b113-4dac-bb1b-52ce6095e203"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [LIN_FREQ_2] on B.Cu, length 0.4833 mm",
+                    "pos": {
+                        "x": 64.9515,
+                        "y": 27.0249
+                    },
+                    "uuid": "bf52d7f3-d548-4640-a263-d72f2dd034ff"
+                },
+                {
+                    "description": "Pad 2 [LIN_FREQ_2] of R89 on B.Cu",
+                    "pos": {
+                        "x": 68.5,
+                        "y": 7.175
+                    },
+                    "uuid": "da12b549-56b4-435a-95cd-ae8a77e739b2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [POT_WIPER_15] of RV16",
+                    "pos": {
+                        "x": 6.609999,
+                        "y": 102.75
+                    },
+                    "uuid": "1117a3e4-58b0-4524-910f-94c008edb1c4"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 1.7884 mm",
+                    "pos": {
+                        "x": 107.7176,
+                        "y": 60.965
+                    },
+                    "uuid": "de422315-ee13-4c74-b3a0-bdb7e107c8d8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [USB_VBUS_SENSE] of R223 on B.Cu",
+                    "pos": {
+                        "x": 70.675,
+                        "y": 7.5
+                    },
+                    "uuid": "bb31e5c8-05d7-4ac6-9442-8ba815239954"
+                },
+                {
+                    "description": "Track [USB_VBUS_SENSE] on B.Cu, length 0.2827 mm",
+                    "pos": {
+                        "x": 58.4034,
+                        "y": 25.0966
+                    },
+                    "uuid": "8e45a31c-125d-46c1-85f1-f60ec98c1776"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 0.5735 mm",
+                    "pos": {
+                        "x": 52.7469,
+                        "y": 16.4758
+                    },
+                    "uuid": "f6353012-da89-46dc-9aa7-6ae6fe1947ce"
+                },
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 2.3000 mm",
+                    "pos": {
+                        "x": 40.2,
+                        "y": 94.7
+                    },
+                    "uuid": "ac596a1e-a743-4373-b26a-f7a56b10404e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [AUDIO_RUN] on B.Cu, length 0.6170 mm",
+                    "pos": {
+                        "x": 59.1464,
+                        "y": 23.6004
+                    },
+                    "uuid": "3ffd0189-7ad7-4433-ace9-86f600de201c"
+                },
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.6364 mm",
+                    "pos": {
+                        "x": 59.1,
+                        "y": 24.05
+                    },
+                    "uuid": "79fe3c8b-7847-4554-9c4d-0d41b8a1720d"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Clearance violation (netclass 'DigitalDistribution' clearance 0.1000 mm; actual 0.0487 mm)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.6364 mm",
+                    "pos": {
+                        "x": 59.1,
+                        "y": 24.05
+                    },
+                    "uuid": "79fe3c8b-7847-4554-9c4d-0d41b8a1720d"
+                },
+                {
+                    "description": "Track [AUDIO_RUN] on B.Cu, length 0.0820 mm",
+                    "pos": {
+                        "x": 59.1464,
+                        "y": 24.2174
+                    },
+                    "uuid": "920bf387-1fce-4237-b357-eacc44479951"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and AUDIO_RUN)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 1.2000 mm",
+                    "pos": {
+                        "x": 59.1,
+                        "y": 25.25
+                    },
+                    "uuid": "03a8bd25-5d1e-4faa-8965-973260f46684"
+                },
+                {
+                    "description": "Track [AUDIO_RUN] on B.Cu, length 1.0138 mm",
+                    "pos": {
+                        "x": 59.0884,
+                        "y": 24.2754
+                    },
+                    "uuid": "9e19bf6d-e926-41c0-bc2e-49b90d088723"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 1.2000 mm",
+                    "pos": {
+                        "x": 59.1,
+                        "y": 25.25
+                    },
+                    "uuid": "03a8bd25-5d1e-4faa-8965-973260f46684"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.2882 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 24.6471
+                    },
+                    "uuid": "ea2ac649-042a-4ba3-8b01-bd46bfde3998"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 59.65,
+                        "y": 23.4
+                    },
+                    "uuid": "04dbb81a-72c1-46c1-822a-657b242e4f30"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 59.05,
+                        "y": 25.3
+                    },
+                    "uuid": "22674bda-6bd1-4b6b-9bb9-16ac03cd4160"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.2882 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 24.6471
+                    },
+                    "uuid": "ea2ac649-042a-4ba3-8b01-bd46bfde3998"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 59.55,
+                        "y": 23.55
+                    },
+                    "uuid": "3a473313-a673-4495-a3f4-a08538600133"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.9500 mm",
+                    "pos": {
+                        "x": 59.25,
+                        "y": 22.25
+                    },
+                    "uuid": "3c34a156-f9da-4447-b1ca-5b6813b8cf4e"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.7792 mm",
+                    "pos": {
+                        "x": 59.2234,
+                        "y": 22.1874
+                    },
+                    "uuid": "680b41c6-c9a1-4cca-a4c5-a97d4f606865"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.6500 mm",
+                    "pos": {
+                        "x": 59.7,
+                        "y": 23.35
+                    },
+                    "uuid": "4c5cf45d-c473-4d18-839e-fdb178e12438"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.6364 mm",
+                    "pos": {
+                        "x": 59.7,
+                        "y": 22.7
+                    },
+                    "uuid": "56db1d65-77d9-4273-90c0-f6d0adc23752"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.0500 mm",
+                    "pos": {
+                        "x": 59.65,
+                        "y": 23.45
+                    },
+                    "uuid": "61f3d776-e18e-4f77-a3b2-662126ef562a"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation (netclass 'DigitalPower' clearance 0.1000 mm; actual 0.0494 mm)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.6364 mm",
+                    "pos": {
+                        "x": 59.1,
+                        "y": 24.05
+                    },
+                    "uuid": "79fe3c8b-7847-4554-9c4d-0d41b8a1720d"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.8500 mm",
+                    "pos": {
+                        "x": 57.95,
+                        "y": 25.6
+                    },
+                    "uuid": "a350c929-f1bf-4878-8698-8ad8b76f5c13"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.0225 mm",
+                    "pos": {
+                        "x": 58.8635,
+                        "y": 25.558
+                    },
+                    "uuid": "ebe7531a-6855-4c7a-a96d-daaef47118b9"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.0500 mm",
+                    "pos": {
+                        "x": 59.05,
+                        "y": 25.35
+                    },
+                    "uuid": "a99b7988-4eb8-4785-95b2-1a68101615e0"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.2882 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 24.6471
+                    },
+                    "uuid": "ea2ac649-042a-4ba3-8b01-bd46bfde3998"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation (netclass 'DigitalPower' clearance 0.1000 mm; actual 0.0494 mm)",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                },
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.0500 mm",
+                    "pos": {
+                        "x": 59.55,
+                        "y": 23.6
+                    },
+                    "uuid": "c24a10df-0786-4ee4-8891-2a8220089623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.3536 mm",
+                    "pos": {
+                        "x": 58.8,
+                        "y": 25.6
+                    },
+                    "uuid": "c8fdb0c6-033e-490e-9343-96f0b7df97e1"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.0225 mm",
+                    "pos": {
+                        "x": 58.8635,
+                        "y": 25.558
+                    },
+                    "uuid": "ebe7531a-6855-4c7a-a96d-daaef47118b9"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.5608 mm",
+                    "pos": {
+                        "x": 57.6626,
+                        "y": 22.1874
+                    },
+                    "uuid": "70d529df-4cd1-489c-aa35-b380ef550dd5"
+                },
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.7778 mm",
+                    "pos": {
+                        "x": 58.3,
+                        "y": 22.25
+                    },
+                    "uuid": "d03d4508-fcd3-4930-b331-ca55e2844597"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.6500 mm",
+                    "pos": {
+                        "x": 59.7,
+                        "y": 23.35
+                    },
+                    "uuid": "4c5cf45d-c473-4d18-839e-fdb178e12438"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.7792 mm",
+                    "pos": {
+                        "x": 59.2234,
+                        "y": 22.1874
+                    },
+                    "uuid": "680b41c6-c9a1-4cca-a4c5-a97d4f606865"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.6364 mm",
+                    "pos": {
+                        "x": 59.7,
+                        "y": 22.7
+                    },
+                    "uuid": "56db1d65-77d9-4273-90c0-f6d0adc23752"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.5608 mm",
+                    "pos": {
+                        "x": 57.6626,
+                        "y": 22.1874
+                    },
+                    "uuid": "70d529df-4cd1-489c-aa35-b380ef550dd5"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.8500 mm",
+                    "pos": {
+                        "x": 57.95,
+                        "y": 25.6
+                    },
+                    "uuid": "a350c929-f1bf-4878-8698-8ad8b76f5c13"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.6251 mm",
+                    "pos": {
+                        "x": 58.841,
+                        "y": 25.558
+                    },
+                    "uuid": "b02dd6e3-56db-4c8a-976e-34dd0f61da3b"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RX and +3V3)",
+            "items": [
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 0.8500 mm",
+                    "pos": {
+                        "x": 57.95,
+                        "y": 25.6
+                    },
+                    "uuid": "a350c929-f1bf-4878-8698-8ad8b76f5c13"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.2882 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 24.6471
+                    },
+                    "uuid": "ea2ac649-042a-4ba3-8b01-bd46bfde3998"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [LIN_FREQ_2] on B.Cu, length 0.4833 mm",
+                    "pos": {
+                        "x": 64.9515,
+                        "y": 27.0249
+                    },
+                    "uuid": "bf52d7f3-d548-4640-a263-d72f2dd034ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 1.7884 mm",
+                    "pos": {
+                        "x": 107.7176,
+                        "y": 60.965
+                    },
+                    "uuid": "de422315-ee13-4c74-b3a0-bdb7e107c8d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [USB_VBUS_SENSE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.6861,
+                        "y": 25.0966
+                    },
+                    "uuid": "100f950c-8c15-4b59-a33b-d685a4a54f80"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 0.7644 mm",
+                    "pos": {
+                        "x": 51.725,
+                        "y": 13.5095
+                    },
+                    "uuid": "8407ba70-57e1-4926-90bc-cbcb1b58b22b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 0.5735 mm",
+                    "pos": {
+                        "x": 52.7469,
+                        "y": 16.4758
+                    },
+                    "uuid": "f6353012-da89-46dc-9aa7-6ae6fe1947ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

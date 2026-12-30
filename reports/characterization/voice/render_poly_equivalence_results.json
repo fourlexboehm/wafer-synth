@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "linear_model_sha256": "0380554f01d79a8d10bbd03b3947ec5fc113cd0f8d77a0f2804ab33d91bec65c",
+  "cases": [
+    {
+      "temperature_c": 27,
+      "voltage_difference": 1.33227e-15,
+      "current_difference": 7.23163e-17
+    },
+    {
+      "temperature_c": 70,
+      "voltage_difference": 1.44329e-15,
+      "current_difference": 5.9089e-17
+    }
+  ],
+  "scope": "Original vs identical RC topology with zero-valued voltage terms eliminated; fast-edge fixture at nominal process, 27/70 C. All MOS model files untouched."
+}

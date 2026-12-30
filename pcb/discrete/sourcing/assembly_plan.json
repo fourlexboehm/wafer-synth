@@ -1,0 +1,1057 @@
+{
+  "hand_assembly": [
+    "RV1",
+    "RV2",
+    "RV3",
+    "RV4",
+    "RV5",
+    "RV6",
+    "RV7",
+    "RV8",
+    "RV9",
+    "RV10",
+    "RV11",
+    "RV12",
+    "RV13",
+    "RV14",
+    "RV15",
+    "RV16",
+    "J4",
+    "J10",
+    "J11"
+  ],
+  "part_overrides": {
+    "U1": {
+      "MPN": "RP2354A",
+      "LCSC ID": "C41378174"
+    },
+    "U2": {
+      "MPN": "TLV74311PDBVR",
+      "LCSC ID": "C485147"
+    },
+    "C79": {
+      "MPN": "GCM1885C1H392FA16J",
+      "LCSC ID": "C3905874"
+    },
+    "C98": {
+      "MPN": "GCM1885C1H392FA16J",
+      "LCSC ID": "C3905874"
+    },
+    "C117": {
+      "MPN": "GCM1885C1H392FA16J",
+      "LCSC ID": "C3905874"
+    },
+    "C136": {
+      "MPN": "GCM1885C1H392FA16J",
+      "LCSC ID": "C3905874"
+    },
+    "C155": {
+      "MPN": "GCM1885C1H392FA16J",
+      "LCSC ID": "C3905874"
+    },
+    "C174": {
+      "MPN": "GCM1885C1H392FA16J",
+      "LCSC ID": "C3905874"
+    },
+    "R66": {
+      "MPN": "RT0603BRD07499KL",
+      "LCSC ID": "C515607"
+    },
+    "R89": {
+      "MPN": "RT0603BRD07499KL",
+      "LCSC ID": "C515607"
+    },
+    "R112": {
+      "MPN": "RT0603BRD07499KL",
+      "LCSC ID": "C515607"
+    },
+    "R135": {
+      "MPN": "RT0603BRD07499KL",
+      "LCSC ID": "C515607"
+    },
+    "R158": {
+      "MPN": "RT0603BRD07499KL",
+      "LCSC ID": "C515607"
+    },
+    "R181": {
+      "MPN": "RT0603BRD07499KL",
+      "LCSC ID": "C515607"
+    },
+    "R76": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R99": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R122": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R145": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R168": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R191": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "J3": {
+      "MPN": "TYPE-C-31-M-12",
+      "LCSC ID": "C165948"
+    },
+    "Q1": {
+      "MPN": "AO3400A",
+      "LCSC ID": "C20917"
+    },
+    "U13": {
+      "MPN": "DAC80501ZDGSR",
+      "LCSC ID": "C1852033"
+    },
+    "Y1": {
+      "MPN": "ABM8-272-T3",
+      "LCSC ID": "C20625731"
+    },
+    "SW1": {
+      "MPN": "TL3342F160QG",
+      "LCSC ID": "C2886898"
+    },
+    "R65": {
+      "MPN": "RT0603BRD0726K7L",
+      "LCSC ID": "C728587"
+    },
+    "R88": {
+      "MPN": "RT0603BRD0726K7L",
+      "LCSC ID": "C728587"
+    },
+    "R111": {
+      "MPN": "RT0603BRD0726K7L",
+      "LCSC ID": "C728587"
+    },
+    "R134": {
+      "MPN": "RT0603BRD0726K7L",
+      "LCSC ID": "C728587"
+    },
+    "R157": {
+      "MPN": "RT0603BRD0726K7L",
+      "LCSC ID": "C728587"
+    },
+    "R180": {
+      "MPN": "RT0603BRD0726K7L",
+      "LCSC ID": "C728587"
+    },
+    "C86": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C87": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C88": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C105": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C106": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C107": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C124": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C125": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C126": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C143": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C144": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C145": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C162": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C163": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C164": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C181": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C182": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "C183": {
+      "MPN": "C0603X682J5GAC7867",
+      "LCSC ID": "C3830378"
+    },
+    "SW2": {
+      "MPN": "TL3342F160QG",
+      "LCSC ID": "C2886898"
+    },
+    "R10": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R12": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "C16": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C17": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C18": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C19": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C20": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C21": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C22": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C23": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C24": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C28": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C30": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C31": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R30": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R31": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R32": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R33": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R34": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R35": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R36": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "C32": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C33": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C35": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C36": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R38": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R39": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "C38": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C43": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C44": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C49": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C50": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C51": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C56": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C57": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C62": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C63": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C64": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C69": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C70": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C75": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C76": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C77": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C78": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C81": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R70": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "C83": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C84": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C90": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C91": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R86": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "C96": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C97": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C100": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R93": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "C102": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C103": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C109": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C110": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C115": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C116": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C119": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R116": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "C121": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C122": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C128": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C129": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C134": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C135": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C138": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R139": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "C140": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C141": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C147": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C148": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C153": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C154": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C157": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R162": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "C159": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C160": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C166": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C167": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C172": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C173": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C176": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R185": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "C178": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C179": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C185": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C186": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R200": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "C191": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C192": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C193": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C194": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C195": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C196": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C197": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C198": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "R202": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R203": {
+      "MPN": "0603WAF2002T5E",
+      "LCSC ID": "C4184"
+    },
+    "R205": {
+      "MPN": "0603WAF2002T5E",
+      "LCSC ID": "C4184"
+    },
+    "R207": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "R208": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R209": {
+      "MPN": "0603WAF2002T5E",
+      "LCSC ID": "C4184"
+    },
+    "R211": {
+      "MPN": "0603WAF2002T5E",
+      "LCSC ID": "C4184"
+    },
+    "R213": {
+      "MPN": "0603WAF1003T5E",
+      "LCSC ID": "C25803"
+    },
+    "R214": {
+      "MPN": "0603WAF5600T5E",
+      "LCSC ID": "C23204"
+    },
+    "R215": {
+      "MPN": "0603WAF2002T5E",
+      "LCSC ID": "C4184"
+    },
+    "C208": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C210": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C212": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "U16": {
+      "MPN": "OPA2192IDR",
+      "LCSC ID": "C110074"
+    },
+    "U19": {
+      "MPN": "OPA2192IDR",
+      "LCSC ID": "C110074"
+    },
+    "U22": {
+      "MPN": "OPA2192IDR",
+      "LCSC ID": "C110074"
+    },
+    "U17": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "U20": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "U23": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "U52": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "U53": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "U54": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "U55": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "U56": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "U57": {
+      "MPN": "TL072CDT",
+      "LCSC ID": "C6961"
+    },
+    "C213": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C214": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C215": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C216": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C217": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C218": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C219": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C220": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C221": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C222": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C223": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C224": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "U58": {
+      "MPN": "CD74HC4067M96",
+      "LCSC ID": "C496123"
+    },
+    "R216": {
+      "MPN": "0603WAF1001T5E",
+      "LCSC ID": "C21190"
+    },
+    "C225": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    },
+    "C226": {
+      "MPN": "CL10B102KB8NNNC",
+      "LCSC ID": "C1588"
+    },
+    "C10": {
+      "MPN": "CL10C150JB8NNNC",
+      "LCSC ID": "C1644"
+    },
+    "C11": {
+      "MPN": "CL10C150JB8NNNC",
+      "LCSC ID": "C1644"
+    },
+    "R41": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R42": {
+      "MPN": "RT0603BRD073K2L",
+      "LCSC ID": "C861375"
+    },
+    "R43": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R45": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R46": {
+      "MPN": "RT0603BRD073K2L",
+      "LCSC ID": "C861375"
+    },
+    "R47": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R49": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R50": {
+      "MPN": "RT0603BRD073K2L",
+      "LCSC ID": "C861375"
+    },
+    "R51": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R53": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R54": {
+      "MPN": "RT0603BRD073K2L",
+      "LCSC ID": "C861375"
+    },
+    "R55": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R57": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R58": {
+      "MPN": "RT0603BRD073K2L",
+      "LCSC ID": "C861375"
+    },
+    "R59": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R61": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R62": {
+      "MPN": "RT0603BRD073K2L",
+      "LCSC ID": "C861375"
+    },
+    "R63": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R71": {
+      "LCSC ID": "C22790",
+      "MPN": "0603WAF1202T5E"
+    },
+    "R72": {
+      "MPN": "0603WAF2000T5E",
+      "LCSC ID": "C8218"
+    },
+    "R73": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R77": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R81": {
+      "MPN": "0603WAF4991T5E",
+      "LCSC ID": "C23046"
+    },
+    "R82": {
+      "MPN": "0603WAF1001T5E",
+      "LCSC ID": "C21190"
+    },
+    "R84": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R94": {
+      "LCSC ID": "C22790",
+      "MPN": "0603WAF1202T5E"
+    },
+    "R95": {
+      "MPN": "0603WAF2000T5E",
+      "LCSC ID": "C8218"
+    },
+    "R96": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R100": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R104": {
+      "MPN": "0603WAF4991T5E",
+      "LCSC ID": "C23046"
+    },
+    "R105": {
+      "MPN": "0603WAF1001T5E",
+      "LCSC ID": "C21190"
+    },
+    "R107": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R117": {
+      "LCSC ID": "C22790",
+      "MPN": "0603WAF1202T5E"
+    },
+    "R118": {
+      "MPN": "0603WAF2000T5E",
+      "LCSC ID": "C8218"
+    },
+    "R119": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R123": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R127": {
+      "MPN": "0603WAF4991T5E",
+      "LCSC ID": "C23046"
+    },
+    "R128": {
+      "MPN": "0603WAF1001T5E",
+      "LCSC ID": "C21190"
+    },
+    "R130": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R140": {
+      "LCSC ID": "C22790",
+      "MPN": "0603WAF1202T5E"
+    },
+    "R141": {
+      "MPN": "0603WAF2000T5E",
+      "LCSC ID": "C8218"
+    },
+    "R142": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R146": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R150": {
+      "MPN": "0603WAF4991T5E",
+      "LCSC ID": "C23046"
+    },
+    "R151": {
+      "MPN": "0603WAF1001T5E",
+      "LCSC ID": "C21190"
+    },
+    "R153": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R163": {
+      "LCSC ID": "C22790",
+      "MPN": "0603WAF1202T5E"
+    },
+    "R164": {
+      "MPN": "0603WAF2000T5E",
+      "LCSC ID": "C8218"
+    },
+    "R165": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R169": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R173": {
+      "MPN": "0603WAF4991T5E",
+      "LCSC ID": "C23046"
+    },
+    "R174": {
+      "MPN": "0603WAF1001T5E",
+      "LCSC ID": "C21190"
+    },
+    "R176": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "R186": {
+      "LCSC ID": "C22790",
+      "MPN": "0603WAF1202T5E"
+    },
+    "R187": {
+      "MPN": "0603WAF2000T5E",
+      "LCSC ID": "C8218"
+    },
+    "R188": {
+      "MPN": "RT0603BRD0710KL",
+      "LCSC ID": "C95204"
+    },
+    "R192": {
+      "LCSC ID": "C136967",
+      "MPN": "RT0603BRD0724K9L"
+    },
+    "R196": {
+      "MPN": "0603WAF4991T5E",
+      "LCSC ID": "C23046"
+    },
+    "R197": {
+      "MPN": "0603WAF1001T5E",
+      "LCSC ID": "C21190"
+    },
+    "R199": {
+      "MPN": "0603WAF1002T5E",
+      "LCSC ID": "C25804"
+    },
+    "C200": {
+      "MPN": "0603CG122J500NT",
+      "LCSC ID": "C68659"
+    },
+    "C204": {
+      "MPN": "0603CG122J500NT",
+      "LCSC ID": "C68659"
+    },
+    "U59": {
+      "MPN": "USBLC6-2SC6",
+      "LCSC ID": "C7519"
+    },
+    "C227": {
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC ID": "C14663"
+    }
+  },
+  "rotation_offsets_degrees": {
+    "J3": 180
+  },
+  "notes": "Desktop Rev D. LCSC entries are sourcing candidates, not stock/rotation approval. Through-hole pots and headers excluded from SMD upload. J11 keyed JST-XH needs exact connector and matching harness procurement."
+}

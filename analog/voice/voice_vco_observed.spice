@@ -1,0 +1,55 @@
+* Experimental cascode-output VCO variant. Compare against gf180 baseline.
+* Two OTA comparators, CMOS SR latch, switched mirrored charging currents.
+* External ideal current inputs and threshold references are characterization aids.
+.include ../gf180/ota6.spice
+.include ../dac/cascode_mirror.spice
+.subckt synth_nor2 a b y vdd vss
+Xp0 mid a vdd vdd pfet_06v0 w=4u l=0.7u
+Xp1 y b mid vdd pfet_06v0 w=4u l=0.7u
+Xn0 y a vss vss nfet_06v0 w=2u l=0.7u
+Xn1 y b vss vss nfet_06v0 w=2u l=0.7u
+.ends synth_nor2
+.subckt synth_inv a y vdd vss
+Xp y a vdd vdd pfet_06v0 w=2u l=0.7u
+Xn y a vss vss nfet_06v0 w=1u l=0.7u
+.ends synth_inv
+.subckt vco_nsink_reset ref out boost vss params: boost_m=32
+Xcr ref ref rb vss nfet_06v0 w=2u l=4u
+Xbr rb rb vss vss nfet_06v0 w=2u l=4u
+Xco out ref mid vss nfet_06v0 w=2u l=4u
+Xbo mid rb vss vss nfet_06v0 w=2u l=4u
+Xboost boost rb vss vss nfet_06v0 w=2u l=4u m={boost_m}
+.ends vco_nsink_reset
+* saw high: a 32x discharge leg joins the sink, so the ramp resets in ~3% of
+* the period. Every cycle is then the same rising ramp, and charge/discharge
+* mirror mismatch (~10% sigma) changes only the saw's pitch, which host tuning
+* measures, instead of alternating ramp lengths (a ~-20 dB undertone).
+.subckt triangle_vco_observed tri low high ibcomp ibcharge ibdischarge rst saw vdd vss q qb
+Xupper tri high upper_raw ibcomp vdd vss ota6
+Xu0 upper_raw upper_n vdd vss synth_inv
+Xu1 upper_n reset vdd vss synth_inv
+Xlower low tri lower_raw ibcomp vdd vss ota6
+Xl0 lower_raw lower_n vdd vss synth_inv
+Xl1 lower_n set vdd vss synth_inv
+Xq reset qb q vdd vss synth_nor2
+Xqb set q qb vdd vss synth_nor2
+Xreset qb rst vss vss nfet_06v0 w=4u l=0.7u
+Xp_dac ibcharge psource vdd dac_pcascode
+Xp_switch tri qb psource vdd pfet_06v0 w=2u l=0.7u
+Xn_dac ibdischarge nsink nboost vss vco_nsink_reset
+Xn_switch tri qb nsink vss nfet_06v0 w=2u l=0.7u
+* The boost waits for qb to pass an inverter threshold, i.e. for the latch to
+* regenerate on its own. Driven from qb directly, a half-switched latch let the
+* boost pull tri back below high before it committed: runt resets that shaved
+* a random amount off the ramp (~4% period scatter in the six-voice render).
+Xboost_n qb boost_n vdd vss synth_inv
+Xboost_on boost_n boost_on vdd vss synth_inv
+Xn_boost_switch tri boost_on boost_mid vss nfet_06v0 w=2u l=0.7u
+Xn_boost_enable boost_mid saw nboost vss nfet_06v0 w=2u l=0.7u
+* Explicit legal-size MIM capacitances tame comparator/latch edge dynamics.
+Xedge_upper_raw upper_raw vss cap_mim_2f0_m4m5_noshield c_length=10u c_width=10u
+Xedge_lower_raw lower_raw vss cap_mim_2f0_m4m5_noshield c_length=10u c_width=10u
+Xedge_q q vss cap_mim_2f0_m4m5_noshield c_length=10u c_width=10u
+Xedge_qb qb vss cap_mim_2f0_m4m5_noshield c_length=10u c_width=10u
+Xtiming tri vss cap_mim_2f0_m4m5_noshield c_length=100u c_width=100u
+.ends triangle_vco_observed

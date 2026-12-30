@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-26",
+  "currency": "USD",
+  "quantity_basis": 1000,
+  "status": "Planning allowances, not 1,000-unit supplier quotations",
+  "lines": [
+    {
+      "item": "Components including pots and engine",
+      "wafersynth": [
+        28,
+        41
+      ],
+      "discrete": [
+        115,
+        158
+      ]
+    },
+    {
+      "item": "Four-layer main PCB",
+      "wafersynth": [
+        5,
+        8
+      ],
+      "discrete": [
+        5,
+        8
+      ]
+    },
+    {
+      "item": "SMT assembly, setup and inspection allocation",
+      "wafersynth": [
+        2,
+        4
+      ],
+      "discrete": [
+        4,
+        7
+      ]
+    },
+    {
+      "item": "Sixteen knobs",
+      "wafersynth": [
+        8,
+        16
+      ],
+      "discrete": [
+        8,
+        16
+      ]
+    },
+    {
+      "item": "Finished PCB faceplate",
+      "wafersynth": [
+        4,
+        8
+      ],
+      "discrete": [
+        4,
+        8
+      ]
+    },
+    {
+      "item": "Panel USB breakout, three jacks and button",
+      "wafersynth": [
+        7,
+        12
+      ],
+      "discrete": [
+        7,
+        12
+      ]
+    },
+    {
+      "item": "Harnesses, rack ribbon, spacers and screws",
+      "wafersynth": [
+        3,
+        6
+      ],
+      "discrete": [
+        3,
+        6
+      ]
+    },
+    {
+      "item": "Final hand assembly, calibration and functional testing",
+      "wafersynth": [
+        6,
+        12
+      ],
+      "discrete": [
+        10,
+        18
+      ]
+    },
+    {
+      "item": "Packaging",
+      "wafersynth": [
+        2,
+        3
+      ],
+      "discrete": [
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Bulk inbound freight, brokerage and duty contingency",
+      "wafersynth": [
+        3,
+        6
+      ],
+      "discrete": [
+        3,
+        6
+      ]
+    }
+  ],
+  "rework_scrap_warranty_reserve_fraction": 0.07,
+  "cash_GST_allowance_fraction": 0.1,
+  "illustrative_remaining_engineering_budget_per_design": 30000,
+  "notes": [
+    "Component line retains conservative small-order price estimates rather than assuming unquoted volume discounts.",
+    "Engineering USD30000 is a user-reviewable budgeting assumption, not measured labor or a supplier quote; includes firmware/layout completion, fixtures, prototypes, compliance assessment and contingency.",
+    "No double counting: initial silicon fabrication/COB cost is in the component line. Additional respins or a second batch needed for yield would consume or exceed project contingency.",
+    "GST is a cash budgeting allowance; eligibility for input tax credits and actual import value/treatment change net business cost.",
+    "Finished rack-powered Eurorack module, not a standalone case/power supply; no seller margin, retail/distributor fees or outbound delivery to 1000 individual buyers."
+  ],
+  "wafersynth": {
+    "manufacturing_subtotal": [
+      68,
+      116
+    ],
+    "reserve": [
+      4.76,
+      8.12
+    ],
+    "cash_GST_allowance": [
+      7.28,
+      12.41
+    ],
+    "finished_module_landed_cash": [
+      80.04,
+      136.53
+    ],
+    "including_illustrative_engineering_allocation": [
+      110.04,
+      166.53
+    ],
+    "total_1000_including_engineering": [
+      110036.0,
+      166532.0
+    ]
+  },
+  "discrete": {
+    "manufacturing_subtotal": [
+      161,
+      242
+    ],
+    "reserve": [
+      11.27,
+      16.94
+    ],
+    "cash_GST_allowance": [
+      17.23,
+      25.89
+    ],
+    "finished_module_landed_cash": [
+      189.5,
+      284.83
+    ],
+    "including_illustrative_engineering_allocation": [
+      219.5,
+      314.83
+    ],
+    "total_1000_including_engineering": [
+      219497.0,
+      314834.0
+    ]
+  }
+}

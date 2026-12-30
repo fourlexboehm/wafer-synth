@@ -1,0 +1,32 @@
+* Ideal architecture model only, not SSI2130 circuitry or GF180 devices.
+* pitch = MIDI-note volts; cutoff = Hz volts; gate/volume = 0..1 volts.
+.subckt synth_filter in cutoff state out vref vss params: CFILT=20p
+Bota vss state I={6.28318530718*CFILT*max(V(cutoff,vss),20)*(V(in,vss)-V(state,vss))}
+Bbuf out vss V={V(state,vss)}
+.ends
+.subckt synth_voice pitch cutoff gate out vref vss
+Bphase vss phase I={440*pow(2,(V(pitch,vss)-69)/12)}
+Cphase phase vss 1 IC=0
+Rphase phase vss 1e12
+Btri tri vss V={2*abs(2*(V(phase,vss)-floor(V(phase,vss)))-1)-1}
+Bpulse pulse vss V={(V(tri,vss)>0 ? 1 : -1)}
+Bwave wave vss V={V(vref,vss)+0.6*(0.75*V(tri,vss)+0.25*V(pulse,vss))}
+Xfilter wave cutoff state filtered vref vss synth_filter
+* Independent local filter capacitor; value is a candidate, not signed off.
+Cfilter state vss 20p IC=2.5
+* Ideal envelope smoothing, NOT a proposal for an on-chip 100n capacitor.
+Renv gate env 20k
+Cenv env vss 100n IC=0
+Bvoice out vss V={V(vref,vss)+(V(filtered,vss)-V(vref,vss))*V(env,vss)}
+.ends
+.subckt voice6_behavioral p0 p1 p2 p3 p4 p5 f0 f1 f2 f3 f4 f5 g0 g1 g2 g3 g4 g5 vol audio_l audio_r vref vdd vss
+X0 p0 f0 g0 a0 vref vss synth_voice
+X1 p1 f1 g1 a1 vref vss synth_voice
+X2 p2 f2 g2 a2 vref vss synth_voice
+X3 p3 f3 g3 a3 vref vss synth_voice
+X4 p4 f4 g4 a4 vref vss synth_voice
+X5 p5 f5 g5 a5 vref vss synth_voice
+Bmix mix vss V={(V(a0,vss)+V(a1,vss)+V(a2,vss)+V(a3,vss)+V(a4,vss)+V(a5,vss))/6}
+Bout audio_l vss V={V(vref,vss)+V(vol,vss)*(V(mix,vss)-V(vref,vss))}
+Br audio_r vss V={V(audio_l,vss)}
+.ends

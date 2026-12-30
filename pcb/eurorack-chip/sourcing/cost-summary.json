@@ -1,0 +1,111 @@
+{
+  "date": "2026-10-26",
+  "currency": "USD",
+  "method": "Fitted content only; individual row catalog anchors/allowances. Not a checkout or assembly quotation.",
+  "chip_carrier": {
+    "components_in_manifest": 125,
+    "test_pads_no_purchase": 10,
+    "groups": {
+      "ICs / crystal / magnetics": {
+        "count": 12,
+        "low": 7.26,
+        "high": 9.35
+      },
+      "passives": {
+        "count": 71,
+        "low": 0.88,
+        "high": 4.78
+      },
+      "switches / connectors": {
+        "count": 9,
+        "low": 0.82,
+        "high": 2.41
+      },
+      "test pads": {
+        "count": 10,
+        "low": 0,
+        "high": 0
+      },
+      "sixteen pots": {
+        "count": 16,
+        "low": 11.92,
+        "high": 15.94
+      },
+      "protection": {
+        "count": 6,
+        "low": 0.22,
+        "high": 0.71
+      },
+      "COB mating connector": {
+        "count": 1,
+        "low": 0.88,
+        "high": 1.05
+      }
+    },
+    "fitted_parts_including_pots_excluding_custom_chip": [
+      21.99,
+      34.24
+    ],
+    "fitted_parts_excluding_pots_and_custom_chip": [
+      10.07,
+      18.3
+    ]
+  },
+  "discrete_comparison": {
+    "components_in_manifest": 522,
+    "test_pads_no_purchase": 6,
+    "groups": {
+      "ICs / crystal / magnetics": {
+        "count": 55,
+        "low": 97.7,
+        "high": 114.3
+      },
+      "passives": {
+        "count": 426,
+        "low": 4.14,
+        "high": 23.37
+      },
+      "switches / connectors": {
+        "count": 9,
+        "low": 0.82,
+        "high": 2.41
+      },
+      "other logic": {
+        "count": 3,
+        "low": 0.15,
+        "high": 0.75
+      },
+      "test pads": {
+        "count": 6,
+        "low": 0,
+        "high": 0
+      },
+      "protection": {
+        "count": 7,
+        "low": 0.24,
+        "high": 0.77
+      },
+      "sixteen pots": {
+        "count": 16,
+        "low": 11.92,
+        "high": 15.94
+      }
+    },
+    "fitted_parts_including_pots_excluding_custom_chip": [
+      114.97,
+      157.54
+    ],
+    "fitted_parts_excluding_pots_and_custom_chip": [
+      103.05,
+      141.6
+    ]
+  },
+  "packaged_silicon_allocation": [
+    5.5,
+    6.5
+  ],
+  "silicon_upfront_1000_dies_and_COB": [
+    5500,
+    6500
+  ]
+}

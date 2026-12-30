@@ -1,0 +1,65 @@
+* Unbuffered R-2R fine-voltage DAC candidate, not a complete pitch-current DAC.
+* 0..2.5V reference, 5V bit/complement controls; high-impedance output.
+* All R and 2R legs use paired identical 2um x 30um unsalicided P-poly units.
+.subckt dac_res_unit a b sub
+Xr0 a mid sub ppolyf_u r_width=2u r_length=30u
+Xr1 mid b sub ppolyf_u r_width=2u r_length=30u
+.ends dac_res_unit
+.param dac_switch_scale=128 dac_taper=1
+.subckt dac_select bit bit_n y ref vdd vss params: weight=1
+Xnh y bit ref vss nfet_06v0 w=4u l=0.7u m={max(1,dac_switch_scale/(1+dac_taper*(weight-1)))}
+Xph y bit_n ref vdd pfet_06v0 w=8u l=0.7u m={max(1,dac_switch_scale/(1+dac_taper*(weight-1)))}
+Xnl y bit_n vss vss nfet_06v0 w=4u l=0.7u m={max(1,dac_switch_scale/(1+dac_taper*(weight-1)))}
+Xpl y bit vss vdd pfet_06v0 w=8u l=0.7u m={max(1,dac_switch_scale/(1+dac_taper*(weight-1)))}
+.ends dac_select
+.subckt fine_dac12 out ref vdd vss b0 bn0 b1 bn1 b2 bn2 b3 bn3 b4 bn4 b5 bn5 b6 bn6 b7 bn7 b8 bn8 b9 bn9 b10 bn10 b11 bn11
+Xs0 b0 bn0 s0 ref vdd vss dac_select weight=2048
+Xleg0a n0 t0 vss dac_res_unit
+Xleg0b t0 s0 vss dac_res_unit
+Xs1 b1 bn1 s1 ref vdd vss dac_select weight=1024
+Xleg1a n1 t1 vss dac_res_unit
+Xleg1b t1 s1 vss dac_res_unit
+Xlink1 n1 n0 vss dac_res_unit
+Xs2 b2 bn2 s2 ref vdd vss dac_select weight=512
+Xleg2a n2 t2 vss dac_res_unit
+Xleg2b t2 s2 vss dac_res_unit
+Xlink2 n2 n1 vss dac_res_unit
+Xs3 b3 bn3 s3 ref vdd vss dac_select weight=256
+Xleg3a n3 t3 vss dac_res_unit
+Xleg3b t3 s3 vss dac_res_unit
+Xlink3 n3 n2 vss dac_res_unit
+Xs4 b4 bn4 s4 ref vdd vss dac_select weight=128
+Xleg4a n4 t4 vss dac_res_unit
+Xleg4b t4 s4 vss dac_res_unit
+Xlink4 n4 n3 vss dac_res_unit
+Xs5 b5 bn5 s5 ref vdd vss dac_select weight=64
+Xleg5a n5 t5 vss dac_res_unit
+Xleg5b t5 s5 vss dac_res_unit
+Xlink5 n5 n4 vss dac_res_unit
+Xs6 b6 bn6 s6 ref vdd vss dac_select weight=32
+Xleg6a n6 t6 vss dac_res_unit
+Xleg6b t6 s6 vss dac_res_unit
+Xlink6 n6 n5 vss dac_res_unit
+Xs7 b7 bn7 s7 ref vdd vss dac_select weight=16
+Xleg7a n7 t7 vss dac_res_unit
+Xleg7b t7 s7 vss dac_res_unit
+Xlink7 n7 n6 vss dac_res_unit
+Xs8 b8 bn8 s8 ref vdd vss dac_select weight=8
+Xleg8a n8 t8 vss dac_res_unit
+Xleg8b t8 s8 vss dac_res_unit
+Xlink8 n8 n7 vss dac_res_unit
+Xs9 b9 bn9 s9 ref vdd vss dac_select weight=4
+Xleg9a n9 t9 vss dac_res_unit
+Xleg9b t9 s9 vss dac_res_unit
+Xlink9 n9 n8 vss dac_res_unit
+Xs10 b10 bn10 s10 ref vdd vss dac_select weight=2
+Xleg10a n10 t10 vss dac_res_unit
+Xleg10b t10 s10 vss dac_res_unit
+Xlink10 n10 n9 vss dac_res_unit
+Xs11 b11 bn11 s11 ref vdd vss dac_select weight=1
+Xleg11a out t11 vss dac_res_unit
+Xleg11b t11 s11 vss dac_res_unit
+Xlink11 out n10 vss dac_res_unit
+Xterm0 n0 term vss dac_res_unit
+Xterm1 term vss vss dac_res_unit
+.ends fine_dac12

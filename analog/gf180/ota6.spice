@@ -1,0 +1,12 @@
+* Experimental six-transistor OTA, GF180 6V devices on a 5V supply.
+* inp is non-inverting, inn inverting. ibias is an external current input.
+* Reference/tail mirror 1:1; NMOS pair and PMOS active-load mirror.
+* No linearization, output buffer, DAC or physical layout yet.
+.subckt ota6 inp inn out ibias vdd vss
+Xref ibias ibias vss vss nfet_06v0 w=2u l=4u
+Xtail tail ibias vss vss nfet_06v0 w=2u l=4u
+Xplus mirror inp tail vss nfet_06v0 w=4u l=2u
+Xminus out inn tail vss nfet_06v0 w=4u l=2u
+Xpload mirror mirror vdd vdd pfet_06v0 w=4u l=4u
+Xpout out mirror vdd vdd pfet_06v0 w=4u l=4u
+.ends ota6

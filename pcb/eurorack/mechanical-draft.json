@@ -1,0 +1,113 @@
+{
+  "status": "Routed rack prototype with separate PCB faceplate and four M2.5 standoff holes; physical stack fit pending",
+  "format": "3U",
+  "hp": 26,
+  "panel_mm": [
+    131.78,
+    128.5
+  ],
+  "nominal_hp_width_mm": 132.08,
+  "pcb_target_mm": [
+    127,
+    112
+  ],
+  "architecture": "single PCB; THT controls front, all SMD rear",
+  "pot_centers_mm": [
+    [
+      16,
+      25
+    ],
+    [
+      41,
+      25
+    ],
+    [
+      66,
+      25
+    ],
+    [
+      91,
+      25
+    ],
+    [
+      116,
+      25
+    ],
+    [
+      16,
+      55
+    ],
+    [
+      41,
+      55
+    ],
+    [
+      66,
+      55
+    ],
+    [
+      91,
+      55
+    ],
+    [
+      116,
+      55
+    ],
+    [
+      16,
+      85
+    ],
+    [
+      41,
+      85
+    ],
+    [
+      66,
+      85
+    ],
+    [
+      91,
+      85
+    ],
+    [
+      116,
+      85
+    ],
+    [
+      16,
+      111
+    ]
+  ],
+  "knob_diameter_mm": 20,
+  "main_grid": {
+    "columns": 5,
+    "rows": 3,
+    "pitch_mm": [
+      25,
+      30
+    ]
+  },
+  "sixteenth_control": "master volume, separate bottom row",
+  "interfaces": [
+    "stereo audio",
+    "MIDI input (TRS Type A proposed)",
+    "USB data/programming"
+  ],
+  "cv_gate_inputs": false,
+  "rack_supply": [
+    "+12V",
+    "GND",
+    "-12V"
+  ],
+  "rack_5V_required": false,
+  "usb_power": false,
+  "sources": [
+    "https://www.doepfer.de/a100_man/a100m_e.htm",
+    "https://www.doepfer.de/a100_man/a100t_e.htm"
+  ],
+  "pcb_offset_from_panel_mm": [
+    2.39,
+    8.25
+  ],
+  "mounting": "mounting-holes.json: four 12mm M2.5 nylon female-female spacers"
+}

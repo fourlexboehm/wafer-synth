@@ -1,0 +1,8 @@
+{
+  "mcu": "RP2354A",
+  "flash": "2 MB in-package; U3 removed",
+  "core_supply": "TLV74311PDBVR external 1.1V; VREG_FB grounded; VREG_LX NC; VREG_AVDD/VIN powered",
+  "crystal": "ABM8-272-T3 CL10pF; two 15pF C0G load capacitors",
+  "oscillators": "6 x SSI2131SS-TU SOIC-16; included in BOM/CPL",
+  "scope": "Pin assignments/package identity. Does not replace hardware bring-up or firmware validation."
+}

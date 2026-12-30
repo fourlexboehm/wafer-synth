@@ -1,0 +1,110 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-18T21:53:46+1030",
+    "kicad_version": "9.0.7",
+    "schematic_parity": [],
+    "source": "discrete.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [USB_VBUS_SENSE] on In2.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 60.6,
+                        "y": 25.475
+                    },
+                    "uuid": "05608663-8122-4f71-be1c-697c0c01e67b"
+                },
+                {
+                    "description": "Track [USB_VBUS_SENSE] on B.Cu, length 0.3250 mm",
+                    "pos": {
+                        "x": 70.675,
+                        "y": 7.5
+                    },
+                    "uuid": "2267dc48-875e-4a27-9bdf-199b35b276d9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [LIN_FREQ_2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 68.1441,
+                        "y": 6.447
+                    },
+                    "uuid": "353216bc-150c-4ecc-abc8-c90b9416e125"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [POT_WIPER_15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 77.8049,
+                        "y": 103.4845
+                    },
+                    "uuid": "2d754765-4d1c-458f-9d86-919472a1796f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [MIDI_RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 57.75,
+                        "y": 21.7
+                    },
+                    "uuid": "4c14c074-28cf-432a-baad-3cbbe9a2a267"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 0.7644 mm",
+                    "pos": {
+                        "x": 51.725,
+                        "y": 13.5095
+                    },
+                    "uuid": "8407ba70-57e1-4926-90bc-cbcb1b58b22b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

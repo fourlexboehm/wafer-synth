@@ -1,0 +1,37 @@
+* Current-controlled VCA with a differential input: one of the filter's
+* mode taps (~60 mV diff at full input). ibamp is the envelope current; gain
+* is not linear in it. The tail mirrors ibamp 2:1 so the stacked PMOS mirror
+* keeps headroom at full envelope current; NMOS cascodes hold both pair drains
+* at the same voltage, otherwise the mirror node swings ~4.4 -> 2.1 V with
+* envelope current and channel-length modulation puts a ~-30 dB envelope step
+* on out.
+.subckt voice_vca inp inn out ibamp ref vdd vss
+Xref ibamp ibamp vss vss nfet_06v0 w=8u l=16u m=8
+* Multi-tanh doublet (as in the filter OTAs) for twice the linear input range.
+* Long pair and tails: at full envelope current their 1/f noise dominated.
+XtailA tailA ibamp vss vss nfet_06v0 w=8u l=16u m=2
+XtailB tailB ibamp vss vss nfet_06v0 w=8u l=16u m=2
+XplusA dp inp tailA vss nfet_06v0 w=32u l=16u m=3
+XminusA dm inn tailA vss nfet_06v0 w=32u l=16u m=1
+XplusB dp inp tailB vss nfet_06v0 w=32u l=16u m=1
+XminusB dm inn tailB vss nfet_06v0 w=32u l=16u m=3
+Xcas_p mirror casc dp vss nfet_06v0 w=16u l=2u m=4
+Xcas_m out casc dm vss nfet_06v0 w=16u l=2u m=4
+* Cascode gate 5/8 VDD (~3.1 V) from VDD/VSS, keeping vref unloaded; ~19 uA.
+Xcasc0 vdd casc1 vss ppolyf_u r_width=2u r_length=90u
+Xcasc1 casc1 casc2 vss ppolyf_u r_width=2u r_length=90u
+Xcasc2 casc2 casc vss ppolyf_u r_width=2u r_length=90u
+Xcasc3 casc casc3 vss ppolyf_u r_width=2u r_length=90u
+Xcasc4 casc3 casc4 vss ppolyf_u r_width=2u r_length=90u
+Xcasc5 casc4 casc5 vss ppolyf_u r_width=2u r_length=90u
+Xcasc6 casc5 casc6 vss ppolyf_u r_width=2u r_length=90u
+Xcasc7 casc6 vss vss ppolyf_u r_width=2u r_length=90u
+Xp_ref0 pref pref vdd vdd pfet_06v0 w=16u l=8u m=32
+Xp_ref1 mirror mirror pref vdd pfet_06v0 w=16u l=8u m=32
+Xp_out0 pmid pref vdd vdd pfet_06v0 w=16u l=8u m=32
+Xp_out1 out mirror pmid vdd pfet_06v0 w=16u l=8u m=32
+* Load sized for the previous full-scale output level (~90 mV peak per voice
+* at full envelope), which the stereo mixer's headroom is set for.
+Xload0 out loadmid vss ppolyf_u r_width=2u r_length=30u
+Xload1 loadmid ref vss ppolyf_u r_width=2u r_length=30u
+.ends voice_vca

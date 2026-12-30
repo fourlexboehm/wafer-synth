@@ -1,0 +1,341 @@
+{
+  "note": "Baseline and self-biased stacked cascode 2um/4um mirrors at 5V, 27C, ideal reference currents. No output switch, mismatch, noise, layout or calibration. Compliance span is not a direct pitch-error measurement.",
+  "cases": [
+    {
+      "corner": "typical",
+      "reference_current_a": 1.9621917397544896e-09,
+      "n": {
+        "current_at_1p75v_a": 2.16601e-09,
+        "current_at_3p25v_a": 2.41004e-09,
+        "compliance_span_percent": 12.43660316450691,
+        "max_reference_error_percent": 22.823878582912883
+      },
+      "p": {
+        "current_at_1p75v_a": 2.01319e-09,
+        "current_at_3p25v_a": 1.98573e-09,
+        "compliance_span_percent": 1.3994554886586181,
+        "max_reference_error_percent": 2.599045710583381
+      },
+      "nc": {
+        "current_at_1p75v_a": 1.96286e-09,
+        "current_at_3p25v_a": 1.96503e-09,
+        "compliance_span_percent": 0.11059061946065078,
+        "max_reference_error_percent": 0.14464744642466165
+      },
+      "pc": {
+        "current_at_1p75v_a": 1.96366e-09,
+        "current_at_3p25v_a": 1.96208e-09,
+        "compliance_span_percent": 0.08052220218792665,
+        "max_reference_error_percent": 0.07482756224903575
+      }
+    },
+    {
+      "corner": "typical",
+      "reference_current_a": 2.64e-08,
+      "n": {
+        "current_at_1p75v_a": 2.83207e-08,
+        "current_at_3p25v_a": 3.08534e-08,
+        "compliance_span_percent": 9.593560606060608,
+        "max_reference_error_percent": 16.868939393939385
+      },
+      "p": {
+        "current_at_1p75v_a": 2.69952e-08,
+        "current_at_3p25v_a": 2.66507e-08,
+        "compliance_span_percent": 1.304924242424243,
+        "max_reference_error_percent": 2.2545454545454424
+      },
+      "nc": {
+        "current_at_1p75v_a": 2.6401e-08,
+        "current_at_3p25v_a": 2.64088e-08,
+        "compliance_span_percent": 0.029545454545460474,
+        "max_reference_error_percent": 0.03333333333332966
+      },
+      "pc": {
+        "current_at_1p75v_a": 2.64013e-08,
+        "current_at_3p25v_a": 2.63995e-08,
+        "compliance_span_percent": 0.0068181818181745095,
+        "max_reference_error_percent": 0.0049242424242423866
+      }
+    },
+    {
+      "corner": "typical",
+      "reference_current_a": 1e-07,
+      "n": {
+        "current_at_1p75v_a": 1.0493e-07,
+        "current_at_3p25v_a": 1.11775e-07,
+        "compliance_span_percent": 6.845000000000006,
+        "max_reference_error_percent": 11.775000000000002
+      },
+      "p": {
+        "current_at_1p75v_a": 1.02123e-07,
+        "current_at_3p25v_a": 1.00828e-07,
+        "compliance_span_percent": 1.2949999999999995,
+        "max_reference_error_percent": 2.123000000000008
+      },
+      "nc": {
+        "current_at_1p75v_a": 1e-07,
+        "current_at_3p25v_a": 1.00017e-07,
+        "compliance_span_percent": 0.01700000000000604,
+        "max_reference_error_percent": 0.017000000000000348
+      },
+      "pc": {
+        "current_at_1p75v_a": 1.00001e-07,
+        "current_at_3p25v_a": 9.99987e-08,
+        "compliance_span_percent": 0.0022999999999920202,
+        "max_reference_error_percent": 0.0012999999999929734
+      }
+    },
+    {
+      "corner": "typical",
+      "reference_current_a": 5.023210853771493e-07,
+      "n": {
+        "current_at_1p75v_a": 5.15263e-07,
+        "current_at_3p25v_a": 5.34636e-07,
+        "compliance_span_percent": 3.856696556039344,
+        "max_reference_error_percent": 6.433119286360078
+      },
+      "p": {
+        "current_at_1p75v_a": 5.11939e-07,
+        "current_at_3p25v_a": 5.05382e-07,
+        "compliance_span_percent": 1.3053403870309301,
+        "max_reference_error_percent": 1.914694585362553
+      },
+      "nc": {
+        "current_at_1p75v_a": 5.02316e-07,
+        "current_at_3p25v_a": 5.02356e-07,
+        "compliance_span_percent": 0.007963034235366175,
+        "max_reference_error_percent": 0.006950658426863043
+      },
+      "pc": {
+        "current_at_1p75v_a": 5.02324e-07,
+        "current_at_3p25v_a": 5.02308e-07,
+        "compliance_span_percent": 0.00318521369414647,
+        "max_reference_error_percent": 0.002604982655574073
+      }
+    },
+    {
+      "corner": "ff",
+      "reference_current_a": 1.9621917397544896e-09,
+      "n": {
+        "current_at_1p75v_a": 2.19231e-09,
+        "current_at_3p25v_a": 2.4398e-09,
+        "compliance_span_percent": 12.612936594614673,
+        "max_reference_error_percent": 24.340549935515952
+      },
+      "p": {
+        "current_at_1p75v_a": 2.01704e-09,
+        "current_at_3p25v_a": 1.98964e-09,
+        "compliance_span_percent": 1.3963976835122147,
+        "max_reference_error_percent": 2.795254874142561
+      },
+      "nc": {
+        "current_at_1p75v_a": 1.96331e-09,
+        "current_at_3p25v_a": 1.96561e-09,
+        "compliance_span_percent": 0.11721586394447206,
+        "max_reference_error_percent": 0.17420622950630182
+      },
+      "pc": {
+        "current_at_1p75v_a": 1.96399e-09,
+        "current_at_3p25v_a": 1.96239e-09,
+        "compliance_span_percent": 0.08154147057006111,
+        "max_reference_error_percent": 0.0916454905541153
+      }
+    },
+    {
+      "corner": "ff",
+      "reference_current_a": 2.64e-08,
+      "n": {
+        "current_at_1p75v_a": 2.86217e-08,
+        "current_at_3p25v_a": 3.12246e-08,
+        "compliance_span_percent": 9.8594696969697,
+        "max_reference_error_percent": 18.275
+      },
+      "p": {
+        "current_at_1p75v_a": 2.70416e-08,
+        "current_at_3p25v_a": 2.6698e-08,
+        "compliance_span_percent": 1.301515151515156,
+        "max_reference_error_percent": 2.430303030303027
+      },
+      "nc": {
+        "current_at_1p75v_a": 2.64026e-08,
+        "current_at_3p25v_a": 2.64115e-08,
+        "compliance_span_percent": 0.03371212121212685,
+        "max_reference_error_percent": 0.04356060606061085
+      },
+      "pc": {
+        "current_at_1p75v_a": 2.64017e-08,
+        "current_at_3p25v_a": 2.63998e-08,
+        "compliance_span_percent": 0.0071969696969703375,
+        "max_reference_error_percent": 0.006439393939383642
+      }
+    },
+    {
+      "corner": "ff",
+      "reference_current_a": 1e-07,
+      "n": {
+        "current_at_1p75v_a": 1.05812e-07,
+        "current_at_3p25v_a": 1.12915e-07,
+        "compliance_span_percent": 7.103000000000008,
+        "max_reference_error_percent": 12.91500000000001
+      },
+      "p": {
+        "current_at_1p75v_a": 1.02294e-07,
+        "current_at_3p25v_a": 1.01003e-07,
+        "compliance_span_percent": 1.2910000000000081,
+        "max_reference_error_percent": 2.2940000000000182
+      },
+      "nc": {
+        "current_at_1p75v_a": 1.00004e-07,
+        "current_at_3p25v_a": 1.00023e-07,
+        "compliance_span_percent": 0.018999999999995076,
+        "max_reference_error_percent": 0.022999999999995246
+      },
+      "pc": {
+        "current_at_1p75v_a": 1.00002e-07,
+        "current_at_3p25v_a": 9.99993e-08,
+        "compliance_span_percent": 0.0027000000000004147,
+        "max_reference_error_percent": 0.0020000000000131024
+      }
+    },
+    {
+      "corner": "ff",
+      "reference_current_a": 5.023210853771493e-07,
+      "n": {
+        "current_at_1p75v_a": 5.17997e-07,
+        "current_at_3p25v_a": 5.38248e-07,
+        "compliance_span_percent": 4.031485157505452,
+        "max_reference_error_percent": 7.15218127781283
+      },
+      "p": {
+        "current_at_1p75v_a": 5.12799e-07,
+        "current_at_3p25v_a": 5.06274e-07,
+        "compliance_span_percent": 1.298969959642616,
+        "max_reference_error_percent": 2.08589982142271
+      },
+      "nc": {
+        "current_at_1p75v_a": 5.02325e-07,
+        "current_at_3p25v_a": 5.02372e-07,
+        "compliance_span_percent": 0.009356565226549986,
+        "max_reference_error_percent": 0.010135872120997647
+      },
+      "pc": {
+        "current_at_1p75v_a": 5.02327e-07,
+        "current_at_3p25v_a": 5.02312e-07,
+        "compliance_span_percent": 0.0029861378382781243,
+        "max_reference_error_percent": 0.0018086792320404221
+      }
+    },
+    {
+      "corner": "ss",
+      "reference_current_a": 1.9621917397544896e-09,
+      "n": {
+        "current_at_1p75v_a": 2.14298e-09,
+        "current_at_3p25v_a": 2.38373e-09,
+        "compliance_span_percent": 12.269443149838292,
+        "max_reference_error_percent": 21.483031026226485
+      },
+      "p": {
+        "current_at_1p75v_a": 2.0096e-09,
+        "current_at_3p25v_a": 1.98215e-09,
+        "compliance_span_percent": 1.3989458544675615,
+        "max_reference_error_percent": 2.4160870359918096
+      },
+      "nc": {
+        "current_at_1p75v_a": 1.96246e-09,
+        "current_at_3p25v_a": 1.96457e-09,
+        "compliance_span_percent": 0.10753281431426848,
+        "max_reference_error_percent": 0.12120427363575548
+      },
+      "pc": {
+        "current_at_1p75v_a": 1.96334e-09,
+        "current_at_3p25v_a": 1.96178e-09,
+        "compliance_span_percent": 0.07950293380581328,
+        "max_reference_error_percent": 0.058519268135026614
+      }
+    },
+    {
+      "corner": "ss",
+      "reference_current_a": 2.64e-08,
+      "n": {
+        "current_at_1p75v_a": 2.80555e-08,
+        "current_at_3p25v_a": 3.05171e-08,
+        "compliance_span_percent": 9.324242424242426,
+        "max_reference_error_percent": 15.59507575757575
+      },
+      "p": {
+        "current_at_1p75v_a": 2.69512e-08,
+        "current_at_3p25v_a": 2.66066e-08,
+        "compliance_span_percent": 1.3053030303030264,
+        "max_reference_error_percent": 2.087878787878772
+      },
+      "nc": {
+        "current_at_1p75v_a": 2.63996e-08,
+        "current_at_3p25v_a": 2.64068e-08,
+        "compliance_span_percent": 0.027272727272723105,
+        "max_reference_error_percent": 0.025757575757556772
+      },
+      "pc": {
+        "current_at_1p75v_a": 2.64009e-08,
+        "current_at_3p25v_a": 2.63991e-08,
+        "compliance_span_percent": 0.006818181818187043,
+        "max_reference_error_percent": 0.0034090909091011312
+      }
+    },
+    {
+      "corner": "ss",
+      "reference_current_a": 1e-07,
+      "n": {
+        "current_at_1p75v_a": 1.0416e-07,
+        "current_at_3p25v_a": 1.10743e-07,
+        "compliance_span_percent": 6.583,
+        "max_reference_error_percent": 10.743000000000013
+      },
+      "p": {
+        "current_at_1p75v_a": 1.0196e-07,
+        "current_at_3p25v_a": 1.00663e-07,
+        "compliance_span_percent": 1.2969999999999884,
+        "max_reference_error_percent": 1.9600000000000062
+      },
+      "nc": {
+        "current_at_1p75v_a": 9.99976e-08,
+        "current_at_3p25v_a": 1.00013e-07,
+        "compliance_span_percent": 0.015399999999998934,
+        "max_reference_error_percent": 0.012999999999996348
+      },
+      "pc": {
+        "current_at_1p75v_a": 1.00001e-07,
+        "current_at_3p25v_a": 9.9998e-08,
+        "compliance_span_percent": 0.002999999999990167,
+        "max_reference_error_percent": 0.001999999999990898
+      }
+    },
+    {
+      "corner": "ss",
+      "reference_current_a": 5.023210853771493e-07,
+      "n": {
+        "current_at_1p75v_a": 5.12904e-07,
+        "current_at_3p25v_a": 5.31384e-07,
+        "compliance_span_percent": 3.6789218167349995,
+        "max_reference_error_percent": 5.785724603025533
+      },
+      "p": {
+        "current_at_1p75v_a": 5.11111e-07,
+        "current_at_3p25v_a": 5.04539e-07,
+        "compliance_span_percent": 1.308326524869166,
+        "max_reference_error_percent": 1.7498597766906432
+      },
+      "nc": {
+        "current_at_1p75v_a": 5.02308e-07,
+        "current_at_3p25v_a": 5.02346e-07,
+        "compliance_span_percent": 0.007564882523608406,
+        "max_reference_error_percent": 0.004959899868040019
+      },
+      "pc": {
+        "current_at_1p75v_a": 5.02321e-07,
+        "current_at_3p25v_a": 5.02301e-07,
+        "compliance_span_percent": 0.003981517117683088,
+        "max_reference_error_percent": 0.003998513646763513
+      }
+    }
+  ]
+}

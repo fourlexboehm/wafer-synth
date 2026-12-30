@@ -1,0 +1,28 @@
+Reference,Value,Footprint,Status
+U1,Teensy 3.6 complete module,WaferSynth:U1_Teensy36_Socket,DRAFT
+J1,COB RUN2 ASSUMPTION,WaferSynth:J1_COB_Mate_70,DRAFT
+FB1,600R@100MHz >=500mA,WaferSynth:FB1_R_0603_1608Metric,DRAFT
+C1,10u 16V X7R,WaferSynth:C1_C_1206_3216Metric,DRAFT
+C2,100n 16V,WaferSynth:C2_C_0603_1608Metric,DRAFT
+C3,100n 16V,WaferSynth:C3_C_0603_1608Metric,DRAFT
+C4,100n 16V,WaferSynth:C4_C_0603_1608Metric,DRAFT
+C5,100n 16V,WaferSynth:C5_C_0603_1608Metric,DRAFT
+R1,1k 1%,WaferSynth:R1_R_0603_1608Metric,DRAFT
+R2,2k 1%,WaferSynth:R2_R_0603_1608Metric,DRAFT
+R3,10k,WaferSynth:R3_R_0603_1608Metric,DRAFT
+R4,10k,WaferSynth:R4_R_0603_1608Metric,DRAFT
+R5,390k 1%,WaferSynth:R5_R_0603_1608Metric,DRAFT
+R6,560R 1%,WaferSynth:R6_R_0603_1608Metric,DRAFT
+U2,LM4040DBZ-2.5,WaferSynth:U2_SOT-23,DRAFT
+C6,10u 10V X7R,WaferSynth:C6_C_1206_3216Metric,DRAFT
+C7,10u 10V X7R,WaferSynth:C7_C_1206_3216Metric,DRAFT
+R7,100k,WaferSynth:R7_R_0603_1608Metric,DRAFT
+C8,10u 10V X7R,WaferSynth:C8_C_1206_3216Metric,DRAFT
+R8,100k,WaferSynth:R8_R_0603_1608Metric,DRAFT
+J2,L GND R line out,WaferSynth:J2_PinHeader_1x03_P2.54mm_Vertical,DRAFT
+TP1,GND,WaferSynth:TP1_TestPoint_Pad_D1.5mm,DRAFT
+TP2,+5V_A,WaferSynth:TP2_TestPoint_Pad_D1.5mm,DRAFT
+TP3,VREF,WaferSynth:TP3_TestPoint_Pad_D1.5mm,DRAFT
+TP4,IREF,WaferSynth:TP4_TestPoint_Pad_D1.5mm,DRAFT
+TP5,CLK,WaferSynth:TP5_TestPoint_Pad_D1.5mm,DRAFT
+TP6,MISO,WaferSynth:TP6_TestPoint_Pad_D1.5mm,DRAFT

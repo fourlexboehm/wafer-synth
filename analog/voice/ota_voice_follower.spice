@@ -1,0 +1,11 @@
+* Unity-gain state follower for the differential filter: NMOS pair, single
+* PMOS mirror. Class A: it can sink at most its tail current, so the filter's
+* resistor networks must stay above ~25 kOhm per output (35 uA bias).
+.subckt ota_voice_follower inp inn out ibias vdd vss
+Xref ibias ibias vss vss nfet_06v0 w=8u l=4u m=1
+Xtail tail ibias vss vss nfet_06v0 w=8u l=4u m=1
+Xplus mirror inp tail vss nfet_06v0 w=16u l=4u m=2
+Xminus out inn tail vss nfet_06v0 w=16u l=4u m=2
+Xp_ref mirror mirror vdd vdd pfet_06v0 w=8u l=8u m=4
+Xp_out out mirror vdd vdd pfet_06v0 w=8u l=8u m=4
+.ends ota_voice_follower

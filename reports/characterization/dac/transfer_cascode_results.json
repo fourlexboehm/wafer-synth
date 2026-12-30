@@ -1,0 +1,116 @@
+{
+  "note": "TT 27 C only. Ideal DAC, thresholds and references. No mismatch, noise, extracted parasitics or calibration loop. Gain-correction residual is diagnostic only.",
+  "cascode_output": true,
+  "cases": [
+    {
+      "note": 24,
+      "target_hz": 32.70319566257483,
+      "octave": 0,
+      "fine_code": 0,
+      "ideal_dac_current_a": 1.9621917397544896e-09,
+      "oscillates": true,
+      "measured_hz": 32.995133217850366,
+      "error_cents": 15.385948809043972,
+      "residual_after_a4_gain_correction_cents": 2.8501652316486465
+    },
+    {
+      "note": 36,
+      "target_hz": 65.40639132514966,
+      "octave": 1,
+      "fine_code": 0,
+      "ideal_dac_current_a": 3.924383479508979e-09,
+      "oscillates": true,
+      "measured_hz": 65.93087806743411,
+      "error_cents": 13.827211995555386,
+      "residual_after_a4_gain_correction_cents": 1.291428418159728
+    },
+    {
+      "note": 48,
+      "target_hz": 130.8127826502993,
+      "octave": 2,
+      "fine_code": 0,
+      "ideal_dac_current_a": 7.848766959017958e-09,
+      "oscillates": true,
+      "measured_hz": 131.87845026995518,
+      "error_cents": 14.046378087178738,
+      "residual_after_a4_gain_correction_cents": 1.510594509783348
+    },
+    {
+      "note": 60,
+      "target_hz": 261.6255653005986,
+      "octave": 3,
+      "fine_code": 0,
+      "ideal_dac_current_a": 1.5697533918035917e-08,
+      "oscillates": true,
+      "measured_hz": 263.6567610821528,
+      "error_cents": 13.388963030939744,
+      "residual_after_a4_gain_correction_cents": 0.8531794535442987
+    },
+    {
+      "note": 69,
+      "target_hz": 440.0,
+      "octave": 3,
+      "fine_code": 2792,
+      "ideal_dac_current_a": 2.6400223710259672e-08,
+      "oscillates": true,
+      "measured_hz": 443.1975819139931,
+      "error_cents": 12.53578357739557,
+      "residual_after_a4_gain_correction_cents": 0.0
+    },
+    {
+      "note": 72,
+      "target_hz": 523.2511306011972,
+      "octave": 4,
+      "fine_code": 0,
+      "ideal_dac_current_a": 3.1395067836071834e-08,
+      "oscillates": true,
+      "measured_hz": 525.936561531948,
+      "error_cents": 8.862322063181908,
+      "residual_after_a4_gain_correction_cents": -3.673461514213567
+    },
+    {
+      "note": 84,
+      "target_hz": 1046.5022612023945,
+      "octave": 5,
+      "fine_code": 0,
+      "ideal_dac_current_a": 6.279013567214367e-08,
+      "oscillates": true,
+      "measured_hz": 1055.0214802373375,
+      "error_cents": 14.036332367933015,
+      "residual_after_a4_gain_correction_cents": 1.5005487905377555
+    },
+    {
+      "note": 96,
+      "target_hz": 2093.004522404789,
+      "octave": 6,
+      "fine_code": 0,
+      "ideal_dac_current_a": 1.2558027134428734e-07,
+      "oscillates": true,
+      "measured_hz": 2099.816895966672,
+      "error_cents": 5.625721807142668,
+      "residual_after_a4_gain_correction_cents": -6.910061770252949
+    },
+    {
+      "note": 108,
+      "target_hz": 4186.009044809578,
+      "octave": 7,
+      "fine_code": 0,
+      "ideal_dac_current_a": 2.5116054268857467e-07,
+      "oscillates": true,
+      "measured_hz": 4195.898090027189,
+      "error_cents": 4.085051161170975,
+      "residual_after_a4_gain_correction_cents": -8.450732416224536
+    },
+    {
+      "note": 120,
+      "target_hz": 8372.018089619156,
+      "octave": 7,
+      "fine_code": 4095,
+      "ideal_dac_current_a": 5.023210853771493e-07,
+      "oscillates": true,
+      "measured_hz": 8383.283732237918,
+      "error_cents": 2.328035296835753,
+      "residual_after_a4_gain_correction_cents": -10.20774828056018
+    }
+  ]
+}

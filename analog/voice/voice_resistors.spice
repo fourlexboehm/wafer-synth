@@ -1,0 +1,5 @@
+* Poly resistor unit (2 x 2 um x 30 um ppolyf_u, ~10.9 kOhm).
+.subckt voice_res_unit a b sub
+Xr0 a mid sub ppolyf_u r_width=2u r_length=30u
+Xr1 mid b sub ppolyf_u r_width=2u r_length=30u
+.ends voice_res_unit

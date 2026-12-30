@@ -1,0 +1,52 @@
+{
+  "precision_signoff": false,
+  "scope": "Separate single-voice A4 characterization at 27/70 C, typical models, ideal references; no mismatch/noise/PEX or live SPI/counter/analog feedback co-simulation.",
+  "controller": "External host; correction(2769, hot_uncorrected.frequency_hz, 440) = 2742",
+  "cases": {
+    "nominal": {
+      "note": 69,
+      "input_word": 2208,
+      "octave": 3,
+      "fine": 2769,
+      "desired_hz": 440.0,
+      "charge_a": 2.63985e-08,
+      "discharge_a": 2.639244e-08,
+      "ideal_needed_a": 2.6399999999999998e-08,
+      "dac_v": 1.693571,
+      "summed_v": 2.096785,
+      "frequency_hz": 440.00382803330393,
+      "triangle_pp_v": 1.49965,
+      "raw_pitch_error_cents": 0.015061801745988368
+    },
+    "hot_uncorrected": {
+      "note": 69,
+      "input_word": 2208,
+      "octave": 3,
+      "fine": 2769,
+      "desired_hz": 440.0,
+      "charge_a": 2.64998e-08,
+      "discharge_a": 2.649305e-08,
+      "ideal_needed_a": 2.6399999999999998e-08,
+      "dac_v": 1.693491,
+      "summed_v": 2.096745,
+      "frequency_hz": 441.7117212622354,
+      "triangle_pp_v": 1.49865,
+      "raw_pitch_error_cents": 6.721910990026409
+    },
+    "hot_corrected": {
+      "note": 69,
+      "input_word": 2208,
+      "octave": 3,
+      "fine": 2742,
+      "desired_hz": 440.0,
+      "charge_a": 2.6397e-08,
+      "discharge_a": 2.639026e-08,
+      "ideal_needed_a": 2.6399999999999998e-08,
+      "dac_v": 1.67712,
+      "summed_v": 2.08856,
+      "frequency_hz": 440.00721611834433,
+      "triangle_pp_v": 1.49862,
+      "raw_pitch_error_cents": 0.028392471223634662
+    }
+  }
+}

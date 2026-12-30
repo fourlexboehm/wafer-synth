@@ -1,0 +1,54 @@
+* Generated 6-voice stereo mixer; complementary 2:1 pan weights, inverting
+* gain 3 (favored) / 1.5 into the line outputs. Each base arm uses 5
+* identical resistor units. Two line amplifiers share external ibuf.
+.subckt voice_mix_arm a b vss
+Xr0 a r1 vss voice_res_unit
+Xr1 r1 r2 vss voice_res_unit
+Xr2 r2 r3 vss voice_res_unit
+Xr3 r3 r4 vss voice_res_unit
+Xr4 r4 b vss voice_res_unit
+.ends voice_mix_arm
+.subckt voice_mix_feedback a b vss
+Xr0 a r1 vss voice_res_unit
+Xr1 r1 r2 vss voice_res_unit
+Xr2 r2 r3 vss voice_res_unit
+Xr3 r3 r4 vss voice_res_unit
+Xr4 r4 r5 vss voice_res_unit
+Xr5 r5 r6 vss voice_res_unit
+Xr6 r6 r7 vss voice_res_unit
+Xr7 r7 r8 vss voice_res_unit
+Xr8 r8 r9 vss voice_res_unit
+Xr9 r9 r10 vss voice_res_unit
+Xr10 r10 r11 vss voice_res_unit
+Xr11 r11 r12 vss voice_res_unit
+Xr12 r12 r13 vss voice_res_unit
+Xr13 r13 r14 vss voice_res_unit
+Xr14 r14 b vss voice_res_unit
+.ends voice_mix_feedback
+.subckt voice_stereo_mixer v0 v1 v2 v3 v4 v5 left right ibuf ref vdd vss
+Xl0 v0 lm vss voice_mix_arm
+Xl1a v1 l1mid vss voice_mix_arm
+Xl1b l1mid lm vss voice_mix_arm
+Xl2 v2 lm vss voice_mix_arm
+Xl3a v3 l3mid vss voice_mix_arm
+Xl3b l3mid lm vss voice_mix_arm
+Xl4 v4 lm vss voice_mix_arm
+Xl5a v5 l5mid vss voice_mix_arm
+Xl5b l5mid lm vss voice_mix_arm
+Xr0a v0 r0mid vss voice_mix_arm
+Xr0b r0mid rm vss voice_mix_arm
+Xr1 v1 rm vss voice_mix_arm
+Xr2a v2 r2mid vss voice_mix_arm
+Xr2b r2mid rm vss voice_mix_arm
+Xr3 v3 rm vss voice_mix_arm
+Xr4a v4 r4mid vss voice_mix_arm
+Xr4b r4mid rm vss voice_mix_arm
+Xr5 v5 rm vss voice_mix_arm
+* 470 Ohm outside each loop isolates cable capacitance at the pad.
+Xlf left_amp lm vss voice_mix_feedback
+Xleft ref lm left_amp ibuf vdd vss ota_voice_amp cc_side=70
+Xliso left_amp left vss ppolyf_u r_width=10u r_length=13u
+Xrf right_amp rm vss voice_mix_feedback
+Xright ref rm right_amp ibuf vdd vss ota_voice_amp cc_side=70
+Xriso right_amp right vss ppolyf_u r_width=10u r_length=13u
+.ends voice_stereo_mixer

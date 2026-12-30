@@ -1,0 +1,66 @@
+{
+  "manifest_sha256": "ab901d11737c6bc83efbd9eb230cb516eee45e114e5b99d6e99ced17a5a3bb15",
+  "model": "Actual external R/C network from generate.py; ideal SSI pin interfaces and ideal NE5532 closed-loop gain. No SSI internal transistor/behavioral macro model.",
+  "assumptions": {
+    "ssi2131_output": "0\u20132.5 V, 1 kHz sine surrogate; actual triangle/saw/pulse not modeled",
+    "control_dac_range_v": [
+      0,
+      2.5
+    ],
+    "ssi2144_q_pin": "ideal virtual ground",
+    "ssi2144_input_pin": "infinite impedance nominal proxy",
+    "ideal_opamp": "-2 cutoff summer"
+  },
+  "results": [
+    {
+      "cutoff_cv_v": 0.0,
+      "ssi2144_freq_pin_mv": 92.9368,
+      "cutoff_opamp_output_v": 0.0,
+      "ssi2144_q_pin_current_ua": 0.0,
+      "ssi2144_input_peak_mv_at_1khz": 20.489420005927055,
+      "ssi2144_input_peak_mv_transient": 20.5067554,
+      "signal_attenuation_db_at_1khz": -35.70760696016113
+    },
+    {
+      "cutoff_cv_v": 0.625,
+      "ssi2144_freq_pin_mv": 46.4684,
+      "cutoff_opamp_output_v": -1.25,
+      "ssi2144_q_pin_current_ua": 100.96929999999999,
+      "ssi2144_input_peak_mv_at_1khz": 20.489420005927055,
+      "ssi2144_input_peak_mv_transient": 20.5067554,
+      "signal_attenuation_db_at_1khz": -35.70760696016113
+    },
+    {
+      "cutoff_cv_v": 1.25,
+      "ssi2144_freq_pin_mv": 3.136226e-15,
+      "cutoff_opamp_output_v": -2.5,
+      "ssi2144_q_pin_current_ua": 201.93859999999998,
+      "ssi2144_input_peak_mv_at_1khz": 20.489420005927055,
+      "ssi2144_input_peak_mv_transient": 20.5067554,
+      "signal_attenuation_db_at_1khz": -35.70760696016113
+    },
+    {
+      "cutoff_cv_v": 1.875,
+      "ssi2144_freq_pin_mv": -46.4684,
+      "cutoff_opamp_output_v": -3.75,
+      "ssi2144_q_pin_current_ua": 302.9079,
+      "ssi2144_input_peak_mv_at_1khz": 20.489420005927055,
+      "ssi2144_input_peak_mv_transient": 20.5067554,
+      "signal_attenuation_db_at_1khz": -35.70760696016113
+    },
+    {
+      "cutoff_cv_v": 2.5,
+      "ssi2144_freq_pin_mv": -92.9368,
+      "cutoff_opamp_output_v": -5.0,
+      "ssi2144_q_pin_current_ua": 403.87719999999996,
+      "ssi2144_input_peak_mv_at_1khz": 20.489420005927055,
+      "ssi2144_input_peak_mv_transient": 20.5067554,
+      "signal_attenuation_db_at_1khz": -35.70760696016113
+    }
+  ],
+  "sources": [
+    "https://www.soundsemiconductor.com/downloads/ssi2131datasheet.pdf",
+    "https://www.soundsemiconductor.com/downloads/ssi2144datasheet.pdf",
+    "https://www.soundsemiconductor.com/downloads/ssi2164datasheet.pdf"
+  ]
+}

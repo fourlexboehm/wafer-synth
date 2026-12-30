@@ -1,0 +1,88 @@
+{
+  "manifest_sha256": "ab901d11737c6bc83efbd9eb230cb516eee45e114e5b99d6e99ced17a5a3bb15",
+  "fixture_sha256": "00cf596c96d6b3fd8756b19ad0a0dfd7de59bab34c48e22c6b0d423b94199a47",
+  "firmware_source_sha256": {
+    "mcu/ssi_rp2354/engine.h": "febf959fa7688d928f4c7945e73dde15c67764979899c81cf055daf1909d0011",
+    "mcu/ssi_rp2354/refresh_protocol.h": "7c83e069ae9d964d51b63eba6b09c1f9ee55cdd0a45527057da1ad27b1cdeb89",
+    "mcu/shared/midi_stream.h": "76181776ec24b1832371f897091951d700d608f3930a77c8400f0a19db5371c3",
+    "mcu/shared/voice_allocator.h": "b7033d78aad4a9d10d55ce2d9c5f2107d4d17b54d893223d912283647f268192",
+    "mcu/shared/patch_defaults.h": "e77828585b03ff7a405cb637bce839eba755ad5a416200f219fa40fb17323f23"
+  },
+  "scope": "Actual production parser, allocator, envelopes, DAC packet and refresh_slot code; ngspice actual 24 hold capacitors and charge resistor. Synthetic calibration, 2us SPI, ideal buffer, assumed 0.5us DAC settling, 4.5 ohm mux Ron, 1nA leakage, 195pF bus and nominal SSI gain/10k control impedance. Excludes charge injection/coupling (separate sensitivity suite), hardware drivers, USB/UART transport, oscillator/filter audio internals, noise and temperature.",
+  "checks": [
+    {
+      "test": "voice 1 MIDI attack/hold gain",
+      "actual": 0.382675,
+      "expected_from_firmware_code": 0.3819985967670899,
+      "pass": true
+    },
+    {
+      "test": "voice 1 MIDI note-off release gain",
+      "actual": 1.00036e-05,
+      "pass": true
+    },
+    {
+      "test": "voice 2 MIDI attack/hold gain",
+      "actual": 0.382661,
+      "expected_from_firmware_code": 0.3819985967670899,
+      "pass": true
+    },
+    {
+      "test": "voice 2 MIDI note-off release gain",
+      "actual": 1.00033e-05,
+      "pass": true
+    },
+    {
+      "test": "voice 3 MIDI attack/hold gain",
+      "actual": 0.382647,
+      "expected_from_firmware_code": 0.3819985967670899,
+      "pass": true
+    },
+    {
+      "test": "voice 3 MIDI note-off release gain",
+      "actual": 1.00029e-05,
+      "pass": true
+    },
+    {
+      "test": "voice 4 MIDI attack/hold gain",
+      "actual": 0.382632,
+      "expected_from_firmware_code": 0.3819985967670899,
+      "pass": true
+    },
+    {
+      "test": "voice 4 MIDI note-off release gain",
+      "actual": 1.00025e-05,
+      "pass": true
+    },
+    {
+      "test": "voice 5 MIDI attack/hold gain",
+      "actual": 0.382618,
+      "expected_from_firmware_code": 0.3819985967670899,
+      "pass": true
+    },
+    {
+      "test": "voice 5 MIDI note-off release gain",
+      "actual": 1.00021e-05,
+      "pass": true
+    },
+    {
+      "test": "voice 6 MIDI attack/hold gain",
+      "actual": 0.382603,
+      "expected_from_firmware_code": 0.3819985967670899,
+      "pass": true
+    },
+    {
+      "test": "voice 6 MIDI note-off release gain",
+      "actual": 1.00018e-05,
+      "pass": true
+    },
+    {
+      "test": "loaded startup mute reaches nominal 100 dB control voltage",
+      "voltage_v": 4.38596,
+      "typical_attenuation_db": 132.9078787878788,
+      "pass": true
+    }
+  ],
+  "passed": 13,
+  "failed": 0
+}

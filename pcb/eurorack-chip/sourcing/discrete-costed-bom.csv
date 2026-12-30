@@ -1,0 +1,523 @@
+Reference,Value,Group,Fitted USD low,Fitted USD high,Source,Basis
+U1,RP2354A 2MB in-package flash,ICs / crystal / magnetics,1.3177,1.5,https://www.lcsc.com/product-detail/C41378174.html,catalog 1+ anchor $1.3177
+R10,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+SW1,BOOTSEL,switches / connectors,0.06,0.18,,Allowance: exact supplier MPN/MOQ not qualified
+R11,1k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+SW2,RESET,switches / connectors,0.06,0.18,,Allowance: exact supplier MPN/MOQ not qualified
+R12,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+Y1,ABM8-272-T3 12MHz CL10pF,ICs / crystal / magnetics,0.6257,0.8,https://www.lcsc.com/product-detail/C20625731.html,catalog 1+ anchor $0.6257
+R13,1k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C10,15p C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C11,15p C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U4,AP2112K-3.3,ICs / crystal / magnetics,0.15,0.25,https://www.lcsc.com/product-detail/C51118.html,allowance; manufacturer part retained
+C12,1u 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C13,1u 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C14,1u 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C15,1u 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C16,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C17,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C18,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C19,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C20,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C21,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C22,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C23,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C24,100n 10V,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+J3,Front USB-C harness: VBUS / D- / D+ / GND,switches / connectors,0.25,0.65,,Allowance: exact supplier MPN/MOQ not qualified
+R16,27R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R17,27R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+J4,SWD GND SWCLK SWDIO 3V3,switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+U2,TLV74311PDBVR 1.1V core LDO,ICs / crystal / magnetics,0.0686,0.12,https://www.lcsc.com/product-detail/C485147.html,catalog 5+ anchor $0.0686; fitted cost only
+C25,4.7u 16V X5R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C26,4.7u 16V X5R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C27,4.7u 16V X5R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C28,100n 10V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U10,SN74HC595PW,other logic,0.05,0.25,,Allowance: exact supplier MPN/MOQ not qualified
+C30,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U11,SN74HC595PW,other logic,0.05,0.25,,Allowance: exact supplier MPN/MOQ not qualified
+C31,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R30,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R31,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R32,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R33,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R34,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R35,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R36,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U12,SN74LVC14APW,other logic,0.05,0.25,,Allowance: exact supplier MPN/MOQ not qualified
+C32,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U13,DAC80501ZDGSR 16-bit,ICs / crystal / magnetics,8,10,,allowance from existing supplier study
+C33,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C34,1u 50V X5R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U14,OPA2192IDR DAC and reference buffers,ICs / crystal / magnetics,1.1064,1.4,https://www.lcsc.com/product-detail/C110074.html,historical catalog; widened allowance
+C35,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C36,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R37,100R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R38,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R39,10k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C37,100n 50V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+TP10,DAC_BUS,test pads,0,0,,PCB copper; no purchased component
+TP11,VREF_2V5,test pads,0,0,,PCB copper; no purchased component
+U15,TMUX1108PWR hold demux,ICs / crystal / magnetics,2.8971,3.5,https://www.lcsc.com/product-detail/C1021800.html,historical catalog; widened allowance
+C38,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R40,14k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R41,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C39,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C40,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C41,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R42,3.20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R43,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C42,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C43,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C44,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R44,14k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R45,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C45,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C46,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C47,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R46,3.20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R47,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C48,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C49,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C50,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U18,TMUX1108PWR hold demux,ICs / crystal / magnetics,2.8971,3.5,https://www.lcsc.com/product-detail/C1021800.html,historical catalog; widened allowance
+C51,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R48,14k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R49,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C52,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C53,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C54,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R50,3.20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R51,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C55,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C56,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C57,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R52,14k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R53,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C58,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C59,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C60,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R54,3.20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R55,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C61,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C62,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C63,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U21,TMUX1108PWR hold demux,ICs / crystal / magnetics,2.8971,3.5,https://www.lcsc.com/product-detail/C1021800.html,historical catalog; widened allowance
+C64,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R56,14k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R57,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C65,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C66,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C67,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R58,3.20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R59,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C68,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C69,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C70,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R60,14k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R61,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C71,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C72,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C73,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R62,3.20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R63,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C74,10n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C75,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C76,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U24,SSI2131SS-TU,ICs / crystal / magnetics,4.615,5.1475,,"GBP3.55; planning USD/GBP 1.30–1.45, not live FX"
+C77,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C78,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C79,3.9n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R64,49.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R65,26.7k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R66,499k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R67,267k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R68,4.30k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R69,270R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C80,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U25,TMUX1204DGSR waveform selector,ICs / crystal / magnetics,0.4352,0.6,https://www.lcsc.com/product-detail/C2840022.html,historical catalog; widened allowance
+C81,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C82,1u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R70,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R71,12k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R72,200R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U26,SSI2144SS-TU four-pole LPF,ICs / crystal / magnetics,4.875,5.4375,,"GBP3.75; planning USD/GBP 1.30–1.45, not live FX"
+C83,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C84,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C85,560p C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C86,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C87,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C88,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C89,3.3n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U27,NE5532DR cutoff and voice output,ICs / crystal / magnetics,0.1186,0.18,https://www.lcsc.com/product-detail/C7426.html,historical catalog; widened allowance
+C90,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C91,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R73,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R74,6.65k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R75,20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R76,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R77,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R78,1k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R79,6.19k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R80,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C92,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R81,4.99k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C93,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R82,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R83,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C94,560p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R84,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C95,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R85,47.5k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R86,100k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U28,SSI2131SS-TU,ICs / crystal / magnetics,4.615,5.1475,,"GBP3.55; planning USD/GBP 1.30–1.45, not live FX"
+C96,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C97,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C98,3.9n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R87,49.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R88,26.7k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R89,499k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R90,267k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R91,4.30k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R92,270R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C99,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U29,TMUX1204DGSR waveform selector,ICs / crystal / magnetics,0.4352,0.6,https://www.lcsc.com/product-detail/C2840022.html,historical catalog; widened allowance
+C100,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C101,1u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R93,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R94,12k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R95,200R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U30,SSI2144SS-TU four-pole LPF,ICs / crystal / magnetics,4.875,5.4375,,"GBP3.75; planning USD/GBP 1.30–1.45, not live FX"
+C102,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C103,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C104,560p C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C105,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C106,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C107,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C108,3.3n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U31,NE5532DR cutoff and voice output,ICs / crystal / magnetics,0.1186,0.18,https://www.lcsc.com/product-detail/C7426.html,historical catalog; widened allowance
+C109,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C110,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R96,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R97,6.65k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R98,20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R99,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R100,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R101,1k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R102,6.19k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R103,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C111,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R104,4.99k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C112,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R105,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R106,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C113,560p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R107,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C114,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R108,56.2k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R109,82.5k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U32,SSI2131SS-TU,ICs / crystal / magnetics,4.615,5.1475,,"GBP3.55; planning USD/GBP 1.30–1.45, not live FX"
+C115,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C116,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C117,3.9n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R110,49.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R111,26.7k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R112,499k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R113,267k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R114,4.30k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R115,270R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C118,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U33,TMUX1204DGSR waveform selector,ICs / crystal / magnetics,0.4352,0.6,https://www.lcsc.com/product-detail/C2840022.html,historical catalog; widened allowance
+C119,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C120,1u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R116,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R117,12k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R118,200R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U34,SSI2144SS-TU four-pole LPF,ICs / crystal / magnetics,4.875,5.4375,,"GBP3.75; planning USD/GBP 1.30–1.45, not live FX"
+C121,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C122,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C123,560p C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C124,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C125,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C126,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C127,3.3n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U35,NE5532DR cutoff and voice output,ICs / crystal / magnetics,0.1186,0.18,https://www.lcsc.com/product-detail/C7426.html,historical catalog; widened allowance
+C128,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C129,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R119,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R120,6.65k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R121,20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R122,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R123,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R124,1k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R125,6.19k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R126,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C130,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R127,4.99k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C131,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R128,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R129,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C132,560p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R130,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C133,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R131,68.1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R132,68.1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U36,SSI2131SS-TU,ICs / crystal / magnetics,4.615,5.1475,,"GBP3.55; planning USD/GBP 1.30–1.45, not live FX"
+C134,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C135,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C136,3.9n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R133,49.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R134,26.7k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R135,499k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R136,267k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R137,4.30k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R138,270R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C137,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U37,TMUX1204DGSR waveform selector,ICs / crystal / magnetics,0.4352,0.6,https://www.lcsc.com/product-detail/C2840022.html,historical catalog; widened allowance
+C138,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C139,1u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R139,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R140,12k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R141,200R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U38,SSI2144SS-TU four-pole LPF,ICs / crystal / magnetics,4.875,5.4375,,"GBP3.75; planning USD/GBP 1.30–1.45, not live FX"
+C140,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C141,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C142,560p C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C143,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C144,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C145,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C146,3.3n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U39,NE5532DR cutoff and voice output,ICs / crystal / magnetics,0.1186,0.18,https://www.lcsc.com/product-detail/C7426.html,historical catalog; widened allowance
+C147,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C148,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R142,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R143,6.65k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R144,20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R145,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R146,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R147,1k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R148,6.19k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R149,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C149,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R150,4.99k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C150,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R151,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R152,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C151,560p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R153,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C152,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R154,68.1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R155,68.1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U40,SSI2131SS-TU,ICs / crystal / magnetics,4.615,5.1475,,"GBP3.55; planning USD/GBP 1.30–1.45, not live FX"
+C153,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C154,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C155,3.9n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R156,49.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R157,26.7k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R158,499k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R159,267k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R160,4.30k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R161,270R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C156,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U41,TMUX1204DGSR waveform selector,ICs / crystal / magnetics,0.4352,0.6,https://www.lcsc.com/product-detail/C2840022.html,historical catalog; widened allowance
+C157,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C158,1u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R162,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R163,12k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R164,200R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U42,SSI2144SS-TU four-pole LPF,ICs / crystal / magnetics,4.875,5.4375,,"GBP3.75; planning USD/GBP 1.30–1.45, not live FX"
+C159,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C160,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C161,560p C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C162,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C163,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C164,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C165,3.3n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U43,NE5532DR cutoff and voice output,ICs / crystal / magnetics,0.1186,0.18,https://www.lcsc.com/product-detail/C7426.html,historical catalog; widened allowance
+C166,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C167,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R165,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R166,6.65k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R167,20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R168,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R169,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R170,1k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R171,6.19k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R172,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C168,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R173,4.99k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C169,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R174,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R175,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C170,560p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R176,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C171,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R177,82.5k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R178,56.2k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U44,SSI2131SS-TU,ICs / crystal / magnetics,4.615,5.1475,,"GBP3.55; planning USD/GBP 1.30–1.45, not live FX"
+C172,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C173,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C174,3.9n C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R179,49.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R180,26.7k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R181,499k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R182,267k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R183,4.30k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R184,270R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C175,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U45,TMUX1204DGSR waveform selector,ICs / crystal / magnetics,0.4352,0.6,https://www.lcsc.com/product-detail/C2840022.html,historical catalog; widened allowance
+C176,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C177,1u 16V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R185,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R186,12k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R187,200R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U46,SSI2144SS-TU four-pole LPF,ICs / crystal / magnetics,4.875,5.4375,,"GBP3.75; planning USD/GBP 1.30–1.45, not live FX"
+C178,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C179,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C180,560p C0G 2% 25V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C181,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C182,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C183,6.8n C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+C184,3.3n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+U47,NE5532DR cutoff and voice output,ICs / crystal / magnetics,0.1186,0.18,https://www.lcsc.com/product-detail/C7426.html,historical catalog; widened allowance
+C185,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C186,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R188,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R189,6.65k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R190,20k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R191,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R192,24.9k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R193,1k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+R194,6.19k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R195,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C187,10n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R196,4.99k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C188,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R197,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R198,499R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C189,560p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R199,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C190,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R200,100k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R201,47.5k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U48,SSI2164S-TU / class AB,ICs / crystal / magnetics,4.94,5.51,,"GBP3.80; planning USD/GBP 1.30–1.45, not live FX"
+C191,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C192,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U49,SSI2164S-TU / class AB,ICs / crystal / magnetics,4.94,5.51,,"GBP3.80; planning USD/GBP 1.30–1.45, not live FX"
+C193,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C194,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U50,NE5532DR stereo summer,ICs / crystal / magnetics,0.1186,0.18,https://www.lcsc.com/product-detail/C7426.html,historical catalog; widened allowance
+C195,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C196,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U51,NE5532DR line output,ICs / crystal / magnetics,0.1186,0.18,https://www.lcsc.com/product-detail/C7426.html,historical catalog; widened allowance
+C197,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C198,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+R202,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C199,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R203,20k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R204,220R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C200,1.2n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R205,20k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C201,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R206,100R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C202,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R207,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R208,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C203,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R209,20k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R210,220R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C204,1.2n C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R211,20k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C205,100p C0G,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+R212,100R,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C206,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R213,100k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R214,560R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R215,20k,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+Q1,AO3400A hardware mute,protection,0.015,0.06,,Allowance: exact supplier MPN/MOQ not qualified
+J11,Eurorack 10-pin: RED -12V / GND / +12V,switches / connectors,0.25,0.65,,Allowance: exact supplier MPN/MOQ not qualified
+C207,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C208,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+TP12,+12V_A,test pads,0,0,,PCB copper; no purchased component
+C209,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C210,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+TP13,-12V_A,test pads,0,0,,PCB copper; no purchased component
+C211,10u 25V X7R,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C212,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+TP14,+5V_A,test pads,0,0,,PCB copper; no purchased component
+TP15,GND,test pads,0,0,,PCB copper; no purchased component
+U16,OPA2192IDR pitch hold buffers,ICs / crystal / magnetics,1.1064,1.4,https://www.lcsc.com/product-detail/C110074.html,historical catalog; widened allowance
+U17,TL072CDT cutoff hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+U52,TL072CDT res hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+C213,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C214,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U53,TL072CDT amp hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+C215,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C216,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U19,OPA2192IDR pitch hold buffers,ICs / crystal / magnetics,1.1064,1.4,https://www.lcsc.com/product-detail/C110074.html,historical catalog; widened allowance
+U20,TL072CDT cutoff hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+U54,TL072CDT res hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+C217,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C218,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U55,TL072CDT amp hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+C219,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C220,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U22,OPA2192IDR pitch hold buffers,ICs / crystal / magnetics,1.1064,1.4,https://www.lcsc.com/product-detail/C110074.html,historical catalog; widened allowance
+U23,TL072CDT cutoff hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+U56,TL072CDT res hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+C221,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C222,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+U57,TL072CDT amp hold buffers,ICs / crystal / magnetics,0.1628,0.25,https://www.lcsc.com/product-detail/C6961.html,historical catalog; widened allowance
+C223,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C224,100n 25V X7R,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+RV1,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV2,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV3,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV4,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV5,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV6,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV7,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV8,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV9,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV10,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV11,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV12,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV13,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV14,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV15,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+RV16,PTV09A-4020F-B103 10k linear,sixteen pots,0.745,0.996,https://www.newark.com/bourns/ptv09a-4020f-b103/rotary-potentiometer-carbon-ptv09a/dp/42Y0947,Exact PTV09A-4020F-B103: DigiKey $0.745 at 10+; Newark $0.996 at 10+
+U58,CD74HC4067M96 pot scanner,ICs / crystal / magnetics,0.6635,0.8,https://www.lcsc.com/product-detail/C496123.html,catalog 1+ anchor $0.6635
+R216,1k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C225,100n 10V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C226,1n 50V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+F1,SMD1812P050TF/30 0.5A 30V PPTC,protection,0.08,0.22,,Allowance: exact supplier MPN/MOQ not qualified
+F2,SMD1812P050TF/30 0.5A 30V PPTC,protection,0.08,0.22,,Allowance: exact supplier MPN/MOQ not qualified
+D1,SS34 3A 40V reverse protection,protection,0.015,0.07,,Allowance: exact supplier MPN/MOQ not qualified
+D2,SS34 3A 40V reverse protection,protection,0.015,0.07,,Allowance: exact supplier MPN/MOQ not qualified
+U59,TPS54302DDCR 5V buck,ICs / crystal / magnetics,0.19,0.4,https://www.lcsc.com/product-detail/C311983.html,historical catalog anchor; widened allowance
+L1,SRP7050TA-100M 10uH 4A Isat7.5A,ICs / crystal / magnetics,0.97,1.5,https://www.lcsc.com/product-detail/C2041441.html,historical catalog $0.967; widened allowance
+C227,10u 50V X7R 10%,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C228,100n 50V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C229,100n 25V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+C230,22u 16V X7R 10%,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+C231,22u 16V X7R 10%,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+R217,73.2k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R218,10k 0.1%,passives,0.01,0.04,,Allowance: exact supplier MPN/MOQ not qualified
+C232,100p C0G 5% 50V,passives,0.015,0.1,,Allowance: exact supplier MPN/MOQ not qualified
+L2,GZ2012D601TF 600R at100MHz 0.5A,ICs / crystal / magnetics,0.015,0.06,https://www.lcsc.com/product-detail/C1017.html,allowance
+C233,10u 50V X5R 10%,passives,0.06,0.3,,Allowance: exact supplier MPN/MOQ not qualified
+J12,Front audio L: tip / sleeve,switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+J13,Front audio R: tip / sleeve,switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+J14,Front TRS MIDI A: ring / tip (ISOLATED),switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+U60,H11L1SR2M MIDI Schmitt optocoupler,ICs / crystal / magnetics,0.5556,0.7,https://www.lcsc.com/product-detail/C20082.html,catalog 1+ anchor $0.5556
+R219,220R 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+D3,1N4148W reverse LED protection,protection,0.015,0.07,,Allowance: exact supplier MPN/MOQ not qualified
+R220,2.2k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C234,100n 10V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+J15,Front SHIFT momentary: GPIO / GND,switches / connectors,0.04,0.15,,Allowance: exact supplier MPN/MOQ not qualified
+R221,100k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+R222,1M 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+C235,1n 50V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified
+Q2,2N7002 USB VBUS detector (active LOW),protection,0.015,0.06,,Allowance: exact supplier MPN/MOQ not qualified
+R223,10k 1%,passives,0.003,0.015,,Allowance: exact supplier MPN/MOQ not qualified
+U61,USBLC6-2SC6 USB ESD,ICs / crystal / magnetics,0.1844,0.25,https://www.lcsc.com/product-detail/C7519.html,catalog 5+ anchor $0.1844; fitted cost only
+C236,100n 10V X7R 10%,passives,0.003,0.025,,Allowance: exact supplier MPN/MOQ not qualified

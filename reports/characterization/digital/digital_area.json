@@ -1,0 +1,8 @@
+{
+  "top": "composed_control",
+  "library": "pdk/gf180mcu/ciel/gf180mcu/versions/f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib",
+  "cell_area_mm2": 0.3141155584,
+  "placement_density_assumption": 0.35,
+  "placement_area_estimate_mm2": 0.8974730240000001,
+  "note": "Estimate excludes CTS, routing, pads and analog."
+}

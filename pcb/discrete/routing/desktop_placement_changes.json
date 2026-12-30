@@ -1,0 +1,946 @@
+{
+  "moved": [
+    "C10",
+    "C100",
+    "C102",
+    "C103",
+    "C109",
+    "C11",
+    "C110",
+    "C115",
+    "C116",
+    "C117",
+    "C119",
+    "C121",
+    "C122",
+    "C128",
+    "C129",
+    "C134",
+    "C135",
+    "C136",
+    "C138",
+    "C14",
+    "C140",
+    "C141",
+    "C147",
+    "C148",
+    "C15",
+    "C153",
+    "C154",
+    "C155",
+    "C157",
+    "C159",
+    "C16",
+    "C160",
+    "C166",
+    "C167",
+    "C17",
+    "C172",
+    "C173",
+    "C174",
+    "C176",
+    "C178",
+    "C179",
+    "C18",
+    "C185",
+    "C186",
+    "C19",
+    "C191",
+    "C192",
+    "C193",
+    "C194",
+    "C195",
+    "C196",
+    "C197",
+    "C198",
+    "C20",
+    "C21",
+    "C213",
+    "C214",
+    "C215",
+    "C216",
+    "C217",
+    "C218",
+    "C219",
+    "C22",
+    "C220",
+    "C221",
+    "C222",
+    "C223",
+    "C224",
+    "C225",
+    "C227",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C35",
+    "C36",
+    "C38",
+    "C39",
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "C46",
+    "C47",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52",
+    "C53",
+    "C54",
+    "C55",
+    "C56",
+    "C57",
+    "C58",
+    "C59",
+    "C60",
+    "C61",
+    "C62",
+    "C63",
+    "C64",
+    "C65",
+    "C66",
+    "C67",
+    "C68",
+    "C69",
+    "C70",
+    "C71",
+    "C72",
+    "C73",
+    "C74",
+    "C75",
+    "C76",
+    "C77",
+    "C78",
+    "C79",
+    "C81",
+    "C83",
+    "C84",
+    "C90",
+    "C91",
+    "C96",
+    "C97",
+    "C98",
+    "H452",
+    "H453",
+    "J11",
+    "MH5",
+    "MH6",
+    "R13",
+    "R40",
+    "R41",
+    "R42",
+    "R43",
+    "R44",
+    "R45",
+    "R46",
+    "R47",
+    "R48",
+    "R49",
+    "R50",
+    "R51",
+    "R52",
+    "R53",
+    "R54",
+    "R55",
+    "R56",
+    "R57",
+    "R58",
+    "R59",
+    "R60",
+    "R61",
+    "R62",
+    "R63",
+    "U15",
+    "U16",
+    "U18",
+    "U19",
+    "U22",
+    "U59",
+    "Y1"
+  ],
+  "local_capacitors": [
+    {
+      "ref": "C28",
+      "target": "U1.6",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C23",
+      "target": "U1.23",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C24",
+      "target": "U1.39",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C16",
+      "target": "U1.1",
+      "supply_or_signal_pad_distance_mm": 2.5
+    },
+    {
+      "ref": "C17",
+      "target": "U1.11",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C18",
+      "target": "U1.20",
+      "supply_or_signal_pad_distance_mm": 1.9039432764659772
+    },
+    {
+      "ref": "C19",
+      "target": "U1.30",
+      "supply_or_signal_pad_distance_mm": 1.8200274723201297
+    },
+    {
+      "ref": "C20",
+      "target": "U1.38",
+      "supply_or_signal_pad_distance_mm": 2.3048861143232218
+    },
+    {
+      "ref": "C21",
+      "target": "U1.44",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C22",
+      "target": "U1.46",
+      "supply_or_signal_pad_distance_mm": 1.7677669529663689
+    },
+    {
+      "ref": "C15",
+      "target": "U1.54",
+      "supply_or_signal_pad_distance_mm": 3.0103986446980735
+    },
+    {
+      "ref": "C25",
+      "target": "U2.1",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C26",
+      "target": "U2.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C27",
+      "target": "U2.1",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C14",
+      "target": "U2.5",
+      "supply_or_signal_pad_distance_mm": 2.23606797749979
+    },
+    {
+      "ref": "C30",
+      "target": "U10.16",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C31",
+      "target": "U11.16",
+      "supply_or_signal_pad_distance_mm": 1.5
+    },
+    {
+      "ref": "C32",
+      "target": "U12.14",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C33",
+      "target": "U13.1",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C35",
+      "target": "U14.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C36",
+      "target": "U14.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C38",
+      "target": "U15.13",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C51",
+      "target": "U18.13",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C64",
+      "target": "U21.13",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C225",
+      "target": "U58.24",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C227",
+      "target": "U59.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C43",
+      "target": "U16.8",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C44",
+      "target": "U16.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C49",
+      "target": "U17.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C50",
+      "target": "U17.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C213",
+      "target": "U52.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C214",
+      "target": "U52.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C215",
+      "target": "U53.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C216",
+      "target": "U53.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C56",
+      "target": "U19.8",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C57",
+      "target": "U19.4",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C62",
+      "target": "U20.8",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C63",
+      "target": "U20.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C217",
+      "target": "U54.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C218",
+      "target": "U54.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C219",
+      "target": "U55.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C220",
+      "target": "U55.4",
+      "supply_or_signal_pad_distance_mm": 3.010398644698074
+    },
+    {
+      "ref": "C69",
+      "target": "U22.8",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C70",
+      "target": "U22.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C75",
+      "target": "U23.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C76",
+      "target": "U23.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C221",
+      "target": "U56.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C222",
+      "target": "U56.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C223",
+      "target": "U57.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C224",
+      "target": "U57.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C191",
+      "target": "U48.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C192",
+      "target": "U48.9",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C193",
+      "target": "U49.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C194",
+      "target": "U49.9",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C195",
+      "target": "U50.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C196",
+      "target": "U50.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C197",
+      "target": "U51.8",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C198",
+      "target": "U51.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C77",
+      "target": "U24.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C78",
+      "target": "U24.7",
+      "supply_or_signal_pad_distance_mm": 3.25
+    },
+    {
+      "ref": "C81",
+      "target": "U25.6",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C83",
+      "target": "U26.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C84",
+      "target": "U26.8",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C90",
+      "target": "U27.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C91",
+      "target": "U27.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C96",
+      "target": "U28.16",
+      "supply_or_signal_pad_distance_mm": 2.0155644370746373
+    },
+    {
+      "ref": "C97",
+      "target": "U28.7",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C100",
+      "target": "U29.6",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C102",
+      "target": "U30.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C103",
+      "target": "U30.8",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C109",
+      "target": "U31.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C110",
+      "target": "U31.4",
+      "supply_or_signal_pad_distance_mm": 2.358495283014151
+    },
+    {
+      "ref": "C115",
+      "target": "U32.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C116",
+      "target": "U32.7",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C119",
+      "target": "U33.6",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C121",
+      "target": "U34.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C122",
+      "target": "U34.8",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C128",
+      "target": "U35.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C129",
+      "target": "U35.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C134",
+      "target": "U36.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C135",
+      "target": "U36.7",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C138",
+      "target": "U37.6",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C140",
+      "target": "U38.16",
+      "supply_or_signal_pad_distance_mm": 2.8284271247461903
+    },
+    {
+      "ref": "C141",
+      "target": "U38.8",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C147",
+      "target": "U39.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C148",
+      "target": "U39.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C153",
+      "target": "U40.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C154",
+      "target": "U40.7",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C157",
+      "target": "U41.6",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C159",
+      "target": "U42.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C160",
+      "target": "U42.8",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C166",
+      "target": "U43.8",
+      "supply_or_signal_pad_distance_mm": 2.0615528128088303
+    },
+    {
+      "ref": "C167",
+      "target": "U43.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C172",
+      "target": "U44.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C173",
+      "target": "U44.7",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C176",
+      "target": "U45.6",
+      "supply_or_signal_pad_distance_mm": 3.2015621187164243
+    },
+    {
+      "ref": "C178",
+      "target": "U46.16",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C179",
+      "target": "U46.8",
+      "supply_or_signal_pad_distance_mm": 1.75
+    },
+    {
+      "ref": "C185",
+      "target": "U47.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C186",
+      "target": "U47.4",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C46",
+      "target": "U17.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C72",
+      "target": "U23.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C68",
+      "target": "U57.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C65",
+      "target": "U22.3",
+      "supply_or_signal_pad_distance_mm": 3.69120576505835
+    },
+    {
+      "ref": "C59",
+      "target": "U20.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C40",
+      "target": "U17.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C74",
+      "target": "U57.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C39",
+      "target": "U16.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C55",
+      "target": "U55.3",
+      "supply_or_signal_pad_distance_mm": 3.363406011768428
+    },
+    {
+      "ref": "C58",
+      "target": "U19.5",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C60",
+      "target": "U54.5",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C48",
+      "target": "U53.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C54",
+      "target": "U54.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C42",
+      "target": "U53.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C52",
+      "target": "U19.3",
+      "supply_or_signal_pad_distance_mm": 2.304886114323222
+    },
+    {
+      "ref": "C47",
+      "target": "U52.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C73",
+      "target": "U56.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C45",
+      "target": "U16.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C61",
+      "target": "U55.5",
+      "supply_or_signal_pad_distance_mm": 2.704163456597992
+    },
+    {
+      "ref": "C71",
+      "target": "U22.5",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C53",
+      "target": "U20.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C66",
+      "target": "U23.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C67",
+      "target": "U56.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C41",
+      "target": "U52.3",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "C79",
+      "target": "U24.8",
+      "supply_or_signal_pad_distance_mm": 3.75
+    },
+    {
+      "ref": "C98",
+      "target": "U28.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C117",
+      "target": "U32.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C136",
+      "target": "U36.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C155",
+      "target": "U40.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "C174",
+      "target": "U44.8",
+      "supply_or_signal_pad_distance_mm": 2.0
+    },
+    {
+      "ref": "R50",
+      "target": "U55.2",
+      "supply_or_signal_pad_distance_mm": 3.69120576505835
+    },
+    {
+      "ref": "R45",
+      "target": "U16.6",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "R41",
+      "target": "U16.2",
+      "supply_or_signal_pad_distance_mm": 2.304886114323222
+    },
+    {
+      "ref": "R47",
+      "target": "U53.6",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "R54",
+      "target": "U55.6",
+      "supply_or_signal_pad_distance_mm": 3.010398644698074
+    },
+    {
+      "ref": "R48",
+      "target": "U19.2",
+      "supply_or_signal_pad_distance_mm": 2.462214450449026
+    },
+    {
+      "ref": "R52",
+      "target": "U19.6",
+      "supply_or_signal_pad_distance_mm": 2.304886114323222
+    },
+    {
+      "ref": "R43",
+      "target": "U53.2",
+      "supply_or_signal_pad_distance_mm": 2.304886114323222
+    },
+    {
+      "ref": "R61",
+      "target": "U22.6",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "R62",
+      "target": "U57.6",
+      "supply_or_signal_pad_distance_mm": 2.25
+    },
+    {
+      "ref": "R56",
+      "target": "U22.2",
+      "supply_or_signal_pad_distance_mm": 6.373774391990981
+    },
+    {
+      "ref": "R59",
+      "target": "U57.2",
+      "supply_or_signal_pad_distance_mm": 2.304886114323222
+    },
+    {
+      "ref": "R51",
+      "target": "U55.2",
+      "supply_or_signal_pad_distance_mm": 5.5
+    },
+    {
+      "ref": "R57",
+      "target": "U22.2",
+      "supply_or_signal_pad_distance_mm": 6.519202405202649
+    },
+    {
+      "ref": "R42",
+      "target": "U53.2",
+      "supply_or_signal_pad_distance_mm": 3.25
+    },
+    {
+      "ref": "R58",
+      "target": "U57.2",
+      "supply_or_signal_pad_distance_mm": 3.25
+    },
+    {
+      "ref": "R55",
+      "target": "U55.6",
+      "supply_or_signal_pad_distance_mm": 5.129571132170798
+    },
+    {
+      "ref": "R63",
+      "target": "U57.6",
+      "supply_or_signal_pad_distance_mm": 3.010398644698074
+    },
+    {
+      "ref": "R40",
+      "target": "U16.2",
+      "supply_or_signal_pad_distance_mm": 3.363406011768428
+    },
+    {
+      "ref": "R53",
+      "target": "U19.6",
+      "supply_or_signal_pad_distance_mm": 5.70087712549569
+    },
+    {
+      "ref": "R44",
+      "target": "U16.6",
+      "supply_or_signal_pad_distance_mm": 3.8160843806184372
+    },
+    {
+      "ref": "R49",
+      "target": "U19.2",
+      "supply_or_signal_pad_distance_mm": 3.905124837953328
+    },
+    {
+      "ref": "R46",
+      "target": "U53.6",
+      "supply_or_signal_pad_distance_mm": 3.010398644698074
+    },
+    {
+      "ref": "R60",
+      "target": "U22.6",
+      "supply_or_signal_pad_distance_mm": 3.8160843806184372
+    }
+  ],
+  "scope": "Placement/routing work in progress; run native DRC and release audits"
+}

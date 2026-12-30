@@ -1,0 +1,20 @@
+{
+  "note": "Unbuffered resistor/MOS-switch DAC. Ideal voltage references/digital drivers. No mismatch, noise, settling, octave scaling, voltage-to-current converter or extraction. res_typical used for all runs; FET corner sections do not necessarily vary 6V devices.",
+  "cases": [
+    {
+      "switch_scale": 64,
+      "corner": "typical",
+      "temperature_c": 27,
+      "codes": 4096,
+      "zero_v": 5.208479015398e-09,
+      "fullscale_v": 2.499388040829,
+      "endpoint_lsb_v": 0.0006103511686496999,
+      "max_abs_inl_lsb": 0.5119922023834533,
+      "min_dnl_lsb": -0.6443481160522722,
+      "max_dnl_lsb": 0.002069401051504549,
+      "monotonic": true,
+      "peak_abs_untrimmed_fine_pitch_error_cents": 0.144643230899647,
+      "max_reference_current_a": 0.0003331743059973
+    }
+  ]
+}

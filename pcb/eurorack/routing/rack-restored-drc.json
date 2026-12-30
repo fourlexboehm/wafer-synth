@@ -1,0 +1,1068 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-18T21:44:48+1030",
+    "kicad_version": "9.0.7",
+    "schematic_parity": [],
+    "source": "discrete.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.5128 mm",
+                    "pos": {
+                        "x": 57.3,
+                        "y": 22.55
+                    },
+                    "uuid": "43e3208e-8843-46e5-9315-87bd35332126"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.2824 mm",
+                    "pos": {
+                        "x": 56.4252,
+                        "y": 24.1444
+                    },
+                    "uuid": "6650424b-8da1-4c11-a4f3-ffd5350afd65"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [USB_VBUS_SENSE] on B.Cu, length 0.3250 mm",
+                    "pos": {
+                        "x": 70.675,
+                        "y": 7.5
+                    },
+                    "uuid": "2267dc48-875e-4a27-9bdf-199b35b276d9"
+                },
+                {
+                    "description": "Via [USB_VBUS_SENSE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.6861,
+                        "y": 25.0966
+                    },
+                    "uuid": "100f950c-8c15-4b59-a33b-d685a4a54f80"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 0.5735 mm",
+                    "pos": {
+                        "x": 52.7469,
+                        "y": 16.4758
+                    },
+                    "uuid": "f6353012-da89-46dc-9aa7-6ae6fe1947ce"
+                },
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 2.3000 mm",
+                    "pos": {
+                        "x": 40.2,
+                        "y": 94.7
+                    },
+                    "uuid": "ac596a1e-a743-4373-b26a-f7a56b10404e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items shorting two nets (nets +12V_A and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Track [+12V_A] on F.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 20.1,
+                        "y": 103.6
+                    },
+                    "uuid": "3a5053c9-b2e0-4b50-861f-5b75a6f97124"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets +12V_A and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Track [+12V_A] on F.Cu, length 5.9000 mm",
+                    "pos": {
+                        "x": 22.7,
+                        "y": 103.6
+                    },
+                    "uuid": "43e7e857-d87b-4af3-9f44-299658601231"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets +12V_A and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Track [+12V_A] on F.Cu, length 0.1000 mm",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 103.6
+                    },
+                    "uuid": "46acb52f-2610-432a-9995-cb3b041b5031"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets POT_WIPER_15 and +12V_A)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "Track [+12V_A] on F.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 22.6,
+                        "y": 103.7
+                    },
+                    "uuid": "c22b52f8-0c57-4326-8825-9b1c39ac966d"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets POT_WIPER_15 and +12V_A)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "Track [+12V_A] on F.Cu, length 2.4000 mm",
+                    "pos": {
+                        "x": 20.2,
+                        "y": 103.7
+                    },
+                    "uuid": "fbee8ca0-c67b-4c35-a49b-cd832742377b"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "Track [+12V_A] on F.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 19.4,
+                        "y": 103.0
+                    },
+                    "uuid": "fc0abdaa-733d-4980-901f-e4212addd729"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets +12V_A and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Via [+12V_A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 28.6,
+                        "y": 103.6
+                    },
+                    "uuid": "817d1c56-4105-4454-bb55-0e11c6c76f86"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on B.Cu, length 10.9179 mm",
+                    "pos": {
+                        "x": 77.8049,
+                        "y": 103.4845
+                    },
+                    "uuid": "02954d4e-c97a-4008-ba4f-69a0a7d1ddd5"
+                },
+                {
+                    "description": "Track [LINE_L] on B.Cu, length 10.8000 mm",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 96.0
+                    },
+                    "uuid": "2cf2cf06-573f-4234-a85b-a2da652509a9"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets LINE_L_SERIES and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Track [LINE_L_SERIES] on F.Cu, length 13.6000 mm",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 103.5
+                    },
+                    "uuid": "561c74d0-3b7f-41d3-b862-0735e612c24d"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets LINE_L_SERIES and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Track [LINE_L_SERIES] on F.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 29.4,
+                        "y": 103.5
+                    },
+                    "uuid": "6ab27530-a121-4e21-a5bf-684c34b3dba8"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets POT_WIPER_15 and LINE_L_SERIES)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "Via [LINE_L_SERIES] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 103.5
+                    },
+                    "uuid": "e34b9073-507d-4b3d-903a-e69ea78cab99"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 67.6,
+                        "y": 6.3
+                    },
+                    "uuid": "eb6b533e-0f75-4769-a9b5-d2f3e0049bb7"
+                },
+                {
+                    "description": "Track [LIN_FREQ_2] on F.Cu, length 1.7535 mm",
+                    "pos": {
+                        "x": 66.9042,
+                        "y": 7.6869
+                    },
+                    "uuid": "f243eb6b-e856-42b8-9f05-bc45124d67cf"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and LIN_FREQ_2)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 67.6,
+                        "y": 7.3
+                    },
+                    "uuid": "e7d15e8c-93e5-498e-9b96-e76b28e1ef6f"
+                },
+                {
+                    "description": "Track [LIN_FREQ_2] on F.Cu, length 1.7535 mm",
+                    "pos": {
+                        "x": 66.9042,
+                        "y": 7.6869
+                    },
+                    "uuid": "f243eb6b-e856-42b8-9f05-bc45124d67cf"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on B.Cu, length 10.9179 mm",
+                    "pos": {
+                        "x": 77.8049,
+                        "y": 103.4845
+                    },
+                    "uuid": "02954d4e-c97a-4008-ba4f-69a0a7d1ddd5"
+                },
+                {
+                    "description": "Track [LINE_R] on B.Cu, length 8.6000 mm",
+                    "pos": {
+                        "x": 86.2,
+                        "y": 96.7
+                    },
+                    "uuid": "e6a2ea68-b2d2-44d2-a32a-f1c57346725f"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and +1V1)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 6.9175 mm",
+                    "pos": {
+                        "x": 57.3071,
+                        "y": 19.25
+                    },
+                    "uuid": "2fd6dd69-1640-47f5-b297-d2bf04b0964d"
+                },
+                {
+                    "description": "Track [+1V1] on B.Cu, length 3.1768 mm",
+                    "pos": {
+                        "x": 60.3268,
+                        "y": 25.6732
+                    },
+                    "uuid": "d1824994-e8ec-4286-bc4e-ba77b56c2897"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and +1V1)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 6.9175 mm",
+                    "pos": {
+                        "x": 57.3071,
+                        "y": 19.25
+                    },
+                    "uuid": "2fd6dd69-1640-47f5-b297-d2bf04b0964d"
+                },
+                {
+                    "description": "Track [+1V1] on B.Cu, length 1.9253 mm",
+                    "pos": {
+                        "x": 60.3268,
+                        "y": 22.4964
+                    },
+                    "uuid": "f2654e65-b0c7-40a9-81dd-904c9f9d2426"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets POT_WIPER_15 and -12V_A)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "Track [-12V_A] on F.Cu, length 4.2426 mm",
+                    "pos": {
+                        "x": 19.1,
+                        "y": 103.6
+                    },
+                    "uuid": "dc4a1ada-d179-4852-ba10-5a620884842a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets POT_WIPER_15 and -12V_A)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "Track [-12V_A] on F.Cu, length 1.7000 mm",
+                    "pos": {
+                        "x": 17.4,
+                        "y": 103.6
+                    },
+                    "uuid": "eb000d8e-97b2-49c7-9872-98a5b39ed591"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and LIN_FREQ_2)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of R222 on B.Cu",
+                    "pos": {
+                        "x": 66.325,
+                        "y": 8.0
+                    },
+                    "uuid": "5b308d9f-7b25-4565-abc3-2cf31b2afbe0"
+                },
+                {
+                    "description": "Via [LIN_FREQ_2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 66.7055,
+                        "y": 7.6869
+                    },
+                    "uuid": "9c7f6b7f-9656-4c0c-a515-338300023b68"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets LIN_FREQ_2 and GND)",
+            "items": [
+                {
+                    "description": "Track [LIN_FREQ_2] on B.Cu, length 11.0762 mm",
+                    "pos": {
+                        "x": 66.0455,
+                        "y": 8.3469
+                    },
+                    "uuid": "4b384d77-d2cc-47c5-bf2f-b152851d851e"
+                },
+                {
+                    "description": "Pad 2 [GND] of R222 on B.Cu",
+                    "pos": {
+                        "x": 66.325,
+                        "y": 8.0
+                    },
+                    "uuid": "5b308d9f-7b25-4565-abc3-2cf31b2afbe0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and LIN_FREQ_2)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 66.325,
+                        "y": 8.0
+                    },
+                    "uuid": "2b80f83d-699e-47b8-ad75-8b2fe6f2ddc0"
+                },
+                {
+                    "description": "Track [LIN_FREQ_2] on B.Cu, length 0.9334 mm",
+                    "pos": {
+                        "x": 66.7055,
+                        "y": 7.6869
+                    },
+                    "uuid": "fec8d4f5-d2ae-4ebf-91f8-d719b37f258d"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on B.Cu, length 4.6314 mm",
+                    "pos": {
+                        "x": 85.525,
+                        "y": 91.0067
+                    },
+                    "uuid": "4f2abc23-d9c4-496f-8589-9655de715bc6"
+                },
+                {
+                    "description": "Track [MIDI_RX] on B.Cu, length 3.5000 mm",
+                    "pos": {
+                        "x": 87.3,
+                        "y": 88.65
+                    },
+                    "uuid": "a8881139-e8b0-468c-84e6-fb3bf03d5f8b"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets POT_WIPER_15 and -12V_A)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "Via [-12V_A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 17.4,
+                        "y": 103.6
+                    },
+                    "uuid": "faeb0bc1-66c2-4f70-94d1-962bcf1e95e8"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PITCH_FB_3 and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Track [PITCH_FB_3] on F.Cu, length 0.2828 mm",
+                    "pos": {
+                        "x": 43.6,
+                        "y": 103.5
+                    },
+                    "uuid": "6886f2bc-b544-4937-8e86-56875e96a546"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets +3V3 and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.7678 mm",
+                    "pos": {
+                        "x": 86.85,
+                        "y": 90.55
+                    },
+                    "uuid": "0389cbfc-f3ad-457a-a6b9-1197ffa6eb7a"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on B.Cu, length 4.7577 mm",
+                    "pos": {
+                        "x": 85.525,
+                        "y": 95.7644
+                    },
+                    "uuid": "7838e7ff-e600-479d-868f-a2f3dc0ffe1e"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0905 mm)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "Track [PITCH_FB_3] on F.Cu, length 0.1000 mm",
+                    "pos": {
+                        "x": 43.4,
+                        "y": 103.7
+                    },
+                    "uuid": "bfbb40f1-c2ff-46b8-aef4-a565a8464ba3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets PITCH_FB_3 and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "Via [PITCH_FB_3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.6,
+                        "y": 103.5
+                    },
+                    "uuid": "8c629cfb-5838-4b93-869c-4ee6513d3bc2"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on B.Cu, length 10.9179 mm",
+                    "pos": {
+                        "x": 77.8049,
+                        "y": 103.4845
+                    },
+                    "uuid": "02954d4e-c97a-4008-ba4f-69a0a7d1ddd5"
+                },
+                {
+                    "description": "Track [MIDI_TIP] on B.Cu, length 3.3941 mm",
+                    "pos": {
+                        "x": 77.1,
+                        "y": 101.9
+                    },
+                    "uuid": "f5a8d4fe-eddd-4d80-a316-27a040df4ed5"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on B.Cu, length 4.6314 mm",
+                    "pos": {
+                        "x": 85.525,
+                        "y": 91.0067
+                    },
+                    "uuid": "4f2abc23-d9c4-496f-8589-9655de715bc6"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 3.1000 mm",
+                    "pos": {
+                        "x": 87.95,
+                        "y": 86.35
+                    },
+                    "uuid": "81cf9785-ebd6-4d87-863b-1af3273d93dd"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets POT_WIPER_15 and +3V3)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on B.Cu, length 4.7577 mm",
+                    "pos": {
+                        "x": 85.525,
+                        "y": 95.7644
+                    },
+                    "uuid": "7838e7ff-e600-479d-868f-a2f3dc0ffe1e"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 3.3941 mm",
+                    "pos": {
+                        "x": 85.6,
+                        "y": 93.2
+                    },
+                    "uuid": "eaf0a0d2-f886-452b-827d-894e73d34b69"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets POT_WIPER_15 and +3V3)",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on B.Cu, length 4.7577 mm",
+                    "pos": {
+                        "x": 85.525,
+                        "y": 95.7644
+                    },
+                    "uuid": "7838e7ff-e600-479d-868f-a2f3dc0ffe1e"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.4000 mm",
+                    "pos": {
+                        "x": 85.6,
+                        "y": 91.8
+                    },
+                    "uuid": "fd930b4b-09f1-474d-ad43-1a41b88e149a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets MIDI_RING and POT_WIPER_15)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [MIDI_RING] of J14",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 103.0
+                    },
+                    "uuid": "884d7b0b-baef-458b-83d0-5c1153cf65b0"
+                },
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 1.5556 mm",
+                    "pos": {
+                        "x": 66.3,
+                        "y": 8.0
+                    },
+                    "uuid": "8a29aa75-c5b9-4406-bc4c-7a1f3b5618da"
+                },
+                {
+                    "description": "Track [LIN_FREQ_2] on B.Cu, length 0.9334 mm",
+                    "pos": {
+                        "x": 66.7055,
+                        "y": 7.6869
+                    },
+                    "uuid": "fec8d4f5-d2ae-4ebf-91f8-d719b37f258d"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Hole clearance violation (rule 'Via drill to SMT copper' clearance 0.2250 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of R222 on B.Cu",
+                    "pos": {
+                        "x": 66.325,
+                        "y": 8.0
+                    },
+                    "uuid": "5b308d9f-7b25-4565-abc3-2cf31b2afbe0"
+                },
+                {
+                    "description": "Via [LIN_FREQ_2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 66.7055,
+                        "y": 7.6869
+                    },
+                    "uuid": "9c7f6b7f-9656-4c0c-a515-338300023b68"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Via [LIN_FREQ_2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 66.7055,
+                        "y": 7.6869
+                    },
+                    "uuid": "9c7f6b7f-9656-4c0c-a515-338300023b68"
+                },
+                {
+                    "description": "Pad 2 [GND] of R222 on B.Cu",
+                    "pos": {
+                        "x": 66.325,
+                        "y": 8.0
+                    },
+                    "uuid": "5b308d9f-7b25-4565-abc3-2cf31b2afbe0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [LIN_FREQ_2] on B.Cu, length 11.0762 mm",
+                    "pos": {
+                        "x": 66.0455,
+                        "y": 8.3469
+                    },
+                    "uuid": "4b384d77-d2cc-47c5-bf2f-b152851d851e"
+                },
+                {
+                    "description": "Pad 2 [GND] of R222 on B.Cu",
+                    "pos": {
+                        "x": 66.325,
+                        "y": 8.0
+                    },
+                    "uuid": "5b308d9f-7b25-4565-abc3-2cf31b2afbe0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [LIN_FREQ_2] on B.Cu, length 0.9334 mm",
+                    "pos": {
+                        "x": 66.7055,
+                        "y": 7.6869
+                    },
+                    "uuid": "fec8d4f5-d2ae-4ebf-91f8-d719b37f258d"
+                },
+                {
+                    "description": "Pad 2 [GND] of R222 on B.Cu",
+                    "pos": {
+                        "x": 66.325,
+                        "y": 8.0
+                    },
+                    "uuid": "5b308d9f-7b25-4565-abc3-2cf31b2afbe0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [POT_WIPER_15] on F.Cu, length 70.4604 mm",
+                    "pos": {
+                        "x": 7.3445,
+                        "y": 103.4845
+                    },
+                    "uuid": "b613c736-2cce-4990-a3b3-c924d787ac91"
+                },
+                {
+                    "description": "PTH pad 1 [MIDI_RING] of J14",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 103.0
+                    },
+                    "uuid": "884d7b0b-baef-458b-83d0-5c1153cf65b0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.825
+                    },
+                    "uuid": "1b525bc6-0148-45b5-8634-de5c37f77d17"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.9087 mm",
+                    "pos": {
+                        "x": 59.7744,
+                        "y": 22.7384
+                    },
+                    "uuid": "8d278ca6-ca73-40ca-b36c-3d8bc7f7e50f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [MIDI_RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 57.75,
+                        "y": 21.7
+                    },
+                    "uuid": "4c14c074-28cf-432a-baad-3cbbe9a2a267"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [USB_VBUS_SENSE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.6861,
+                        "y": 25.0966
+                    },
+                    "uuid": "100f950c-8c15-4b59-a33b-d685a4a54f80"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 0.7644 mm",
+                    "pos": {
+                        "x": 51.725,
+                        "y": 13.5095
+                    },
+                    "uuid": "8407ba70-57e1-4926-90bc-cbcb1b58b22b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+5V_D] on B.Cu, length 0.5735 mm",
+                    "pos": {
+                        "x": 52.7469,
+                        "y": 16.4758
+                    },
+                    "uuid": "f6353012-da89-46dc-9aa7-6ae6fe1947ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [POT_WIPER_15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.7176,
+                        "y": 60.965
+                    },
+                    "uuid": "2b52fc16-5c62-4e3c-b952-1528c540571c"
+                },
+                {
+                    "description": "Via [POT_WIPER_15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.7176,
+                        "y": 60.965
+                    },
+                    "uuid": "dc89ce81-fa97-401b-9203-779e79534c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        }
+    ]
+}

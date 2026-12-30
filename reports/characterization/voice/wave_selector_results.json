@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "scope": "Transistor selector, ideal input triangle/phase/bias/reference fixtures; no noise/mismatch/PEX, no THD qualification.",
+  "cases": [
+    {
+      "waveform": "triangle",
+      "expected_samples_v": [
+        2.35,
+        2.65
+      ],
+      "rise_sample": 2.35416,
+      "fall_sample": 2.65346,
+      "output_pp": 1.19654,
+      "max_sample_error_v": 0.0041599999999997195
+    },
+    {
+      "waveform": "saw",
+      "expected_samples_v": [
+        2.35,
+        2.65
+      ],
+      "rise_sample": 2.35416,
+      "fall_sample": 2.65346,
+      "output_pp": 1.19654,
+      "max_sample_error_v": 0.0041599999999997195
+    },
+    {
+      "waveform": "pulse",
+      "expected_samples_v": [
+        3.25,
+        1.75
+      ],
+      "rise_sample": 3.25185,
+      "fall_sample": 1.75578,
+      "output_pp": 1.50553,
+      "max_sample_error_v": 0.005779999999999896
+    },
+    {
+      "waveform": "mute",
+      "expected_samples_v": [
+        2.5,
+        2.5
+      ],
+      "rise_sample": 2.50382,
+      "fall_sample": 2.50382,
+      "output_pp": 7.12231e-09,
+      "max_sample_error_v": 0.0038200000000001566
+    }
+  ]
+}

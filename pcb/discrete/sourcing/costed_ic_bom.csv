@@ -1,0 +1,6 @@
+MPN,References,Quantity per board,LCSC ID,Listed USD unit price,USD fitted subtotal,Status
+NE5532DR,U27 U31 U35 U39 U43 U47 U50 U51,8,C7426,0.1186,0.9488,Listed price only; MOQ/attrition/JLC sourcing not included
+TMUX1204DGSR,U25 U29 U33 U37 U41 U45,6,C2840022,0.5436,3.2616,Listed price only; MOQ/attrition/JLC sourcing not included
+TMUX1108PWR,U15 U18 U21,3,C1021800,3.2903,9.8709,Listed price only; MOQ/attrition/JLC sourcing not included
+OPA2192IDR,U14 U16 U19 U22,4,C110074,1.1064,4.4256,Historical listed price; obtain revised JLC quote
+TL072CDT,U17 U20 U23 U52 U53 U54 U55 U56 U57,9,C6961,0.1628,1.4652,LCSC 5+ USD price checked 2026-10-12; JLC Basic; assembly price/attrition unconfirmed

@@ -1,0 +1,24 @@
+Designator,Comment,Footprint
+J3,Front USB-C harness: VBUS / D- / D+ / GND,J3_JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical
+J4,SWD GND SWCLK SWDIO 3V3,J4_PinHeader_1x04_P2.54mm_Vertical
+J11,Eurorack 10-pin: RED -12V / GND / +12V,J11_IDC-Header_2x05_P2.54mm_Vertical
+J12,Front audio L: tip / sleeve,J12_PinHeader_1x02_P2.54mm_Vertical
+J13,Front audio R: tip / sleeve,J13_PinHeader_1x02_P2.54mm_Vertical
+J14,Front TRS MIDI A: ring / tip (ISOLATED),J14_PinHeader_1x02_P2.54mm_Vertical
+J15,Front SHIFT momentary: GPIO / GND,J15_PinHeader_1x02_P2.54mm_Vertical
+RV1,PTV09A-4020F-B103 10k linear,RV1_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV2,PTV09A-4020F-B103 10k linear,RV2_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV3,PTV09A-4020F-B103 10k linear,RV3_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV4,PTV09A-4020F-B103 10k linear,RV4_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV5,PTV09A-4020F-B103 10k linear,RV5_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV6,PTV09A-4020F-B103 10k linear,RV6_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV7,PTV09A-4020F-B103 10k linear,RV7_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV8,PTV09A-4020F-B103 10k linear,RV8_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV9,PTV09A-4020F-B103 10k linear,RV9_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV10,PTV09A-4020F-B103 10k linear,RV10_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV11,PTV09A-4020F-B103 10k linear,RV11_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV12,PTV09A-4020F-B103 10k linear,RV12_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV13,PTV09A-4020F-B103 10k linear,RV13_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV14,PTV09A-4020F-B103 10k linear,RV14_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV15,PTV09A-4020F-B103 10k linear,RV15_Potentiometer_Bourns_PTV09A-1_Single_Vertical
+RV16,PTV09A-4020F-B103 10k linear,RV16_Potentiometer_Bourns_PTV09A-1_Single_Vertical

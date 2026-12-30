@@ -1,0 +1,31 @@
+* Experimental cascode-output VCO variant. Compare against gf180 baseline.
+* Two OTA comparators, CMOS SR latch, switched mirrored charging currents.
+* External ideal current inputs and threshold references are characterization aids.
+.include ../gf180/ota6.spice
+.include cascode_mirror.spice
+.subckt synth_nor2 a b y vdd vss
+Xp0 mid a vdd vdd pfet_06v0 w=4u l=0.6u
+Xp1 y b mid vdd pfet_06v0 w=4u l=0.6u
+Xn0 y a vss vss nfet_06v0 w=2u l=0.6u
+Xn1 y b vss vss nfet_06v0 w=2u l=0.6u
+.ends synth_nor2
+.subckt synth_inv a y vdd vss
+Xp y a vdd vdd pfet_06v0 w=2u l=0.6u
+Xn y a vss vss nfet_06v0 w=1u l=0.6u
+.ends synth_inv
+.subckt triangle_vco tri low high ibcomp ibcharge ibdischarge rst vdd vss
+Xupper tri high upper_raw ibcomp vdd vss ota6
+Xu0 upper_raw upper_n vdd vss synth_inv
+Xu1 upper_n reset vdd vss synth_inv
+Xlower low tri lower_raw ibcomp vdd vss ota6
+Xl0 lower_raw lower_n vdd vss synth_inv
+Xl1 lower_n set vdd vss synth_inv
+Xq reset qb q vdd vss synth_nor2
+Xqb set q qb vdd vss synth_nor2
+Xreset qb rst vss vss nfet_06v0 w=4u l=0.6u
+Xp_dac ibcharge psource vdd dac_pcascode
+Xp_switch tri qb psource vdd pfet_06v0 w=2u l=0.6u
+Xn_dac ibdischarge nsink vss dac_ncascode
+Xn_switch tri qb nsink vss nfet_06v0 w=2u l=0.6u
+Xtiming tri vss cap_mim_2f0_m4m5_noshield c_length=100u c_width=100u
+.ends triangle_vco

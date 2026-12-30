@@ -1,0 +1,21 @@
+{
+  "mechanical_pose_differences": 0,
+  "outline_differences": 0,
+  "retained_poses": 97,
+  "pots": 16,
+  "mounting_holes": 4,
+  "connector_pinout_differences": 0,
+  "components": 125,
+  "board_footprints": 129,
+  "source_board_sha256": "3fdf62e8d7127e2dc7f2bb1f5569b3bc3b512c65e1b261abbe98057d9cbabf2f",
+  "usb_lengths_mm": {
+    "D+": 28.58703,
+    "D-": 22.9397,
+    "USB_DP": 44.02443,
+    "USB_DM": 37.84326
+  },
+  "usb_geometry_exact": true,
+  "track_segments": 2012,
+  "vias": 185,
+  "ground_planes": 2
+}

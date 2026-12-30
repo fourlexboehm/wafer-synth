@@ -1,0 +1,325 @@
+* Coarse/fine pitch current candidate. Fixed 27um sensing resistor segments.
+* Experimental regulated voltage-to-current converter with PDK devices.
+* PMOS input pair senses ground-referenced DAC voltage and resistor voltage.
+* Reference/amplifier bias external; no behavioral current conversion.
+.subckt pitch_current_regulator vin out ibias enable enable_n vdd vss params: output_scale=1
+Xp_ref ibias ibias vdd vdd pfet_06v0 w=32u l=8u m=4
+Xp_tail tail ibias vdd vdd pfet_06v0 w=32u l=8u m=4
+Xp_plus mirror sense tail vdd pfet_06v0 w=64u l=8u m=4
+Xp_minus error vin tail vdd pfet_06v0 w=64u l=8u m=4
+Xn_ref mirror mirror vss vss nfet_06v0 w=16u l=8u m=4
+Xn_out error mirror vss vss nfet_06v0 w=16u l=8u m=4
+Xp_stage drive ibias vdd vdd pfet_06v0 w=32u l=8u m=8
+Xn_stage drive error vss vss nfet_06v0 w=16u l=4u m=4
+Xreg collect drive sense vss nfet_06v0 w=64u l=4u m=4
+Xrs0 sense r0 vss ppolyf_u r_width=2u r_length=27u
+Xrs1 r0 r1 vss ppolyf_u r_width=2u r_length=27u
+Xrs2 r1 r2 vss ppolyf_u r_width=2u r_length=27u
+Xrs3 r2 vss vss ppolyf_u r_width=2u r_length=27u
+Xp_mirror_ref collect collect vdd vdd pfet_06v0 w=32u l=8u m=8
+Xn_gate out_gate enable collect vss nfet_06v0 w=4u l=.7u
+Xp_gate out_gate enable_n collect vdd pfet_06v0 w=8u l=.7u
+Xp_mute out_gate enable vdd vdd pfet_06v0 w=4u l=.7u
+Xp_mirror_out out out_gate vdd vdd pfet_06v0 w=32u l=8u m={8*output_scale}
+Xcomp error drive cap_mim_2f0_m4m5_noshield c_length=30u c_width=30u
+.ends pitch_current_regulator
+
+.subckt pitch_nreduce ref out vss params: ratio=128
+Xcr ref ref rb vss nfet_06v0 w=2u l=4u m={ratio}
+Xbr rb rb vss vss nfet_06v0 w=2u l=4u m={ratio}
+Xco out ref mid vss nfet_06v0 w=2u l=4u
+Xbo mid rb vss vss nfet_06v0 w=2u l=4u
+.ends pitch_nreduce
+.subckt pitch_gate bias gate en en_n vdd vss
+Xn gate en bias vss nfet_06v0 w=2u l=.7u
+Xp gate en_n bias vdd pfet_06v0 w=4u l=.7u
+Xoff gate en vdd vdd pfet_06v0 w=2u l=.7u
+.ends pitch_gate
+.subckt pitch_current vdac charge discharge ibias ref vdd vss o0 on0 o1 on1 o2 on2 o3 on3 o4 on4 o5 on5 o6 on6 o7 on7
+* High-resistance equal branches average DAC and reference; finite ladder loading modeled.
+Xfine0 vdac fine1 vss dac_res_unit
+Xfine1 fine1 fine2 vss dac_res_unit
+Xfine2 fine2 fine3 vss dac_res_unit
+Xfine3 fine3 fine4 vss dac_res_unit
+Xfine4 fine4 fine5 vss dac_res_unit
+Xfine5 fine5 fine6 vss dac_res_unit
+Xfine6 fine6 fine7 vss dac_res_unit
+Xfine7 fine7 fine8 vss dac_res_unit
+Xfine8 fine8 fine9 vss dac_res_unit
+Xfine9 fine9 fine10 vss dac_res_unit
+Xfine10 fine10 fine11 vss dac_res_unit
+Xfine11 fine11 fine12 vss dac_res_unit
+Xfine12 fine12 fine13 vss dac_res_unit
+Xfine13 fine13 fine14 vss dac_res_unit
+Xfine14 fine14 fine15 vss dac_res_unit
+Xfine15 fine15 fine16 vss dac_res_unit
+Xfine16 fine16 fine17 vss dac_res_unit
+Xfine17 fine17 fine18 vss dac_res_unit
+Xfine18 fine18 fine19 vss dac_res_unit
+Xfine19 fine19 fine20 vss dac_res_unit
+Xfine20 fine20 fine21 vss dac_res_unit
+Xfine21 fine21 fine22 vss dac_res_unit
+Xfine22 fine22 fine23 vss dac_res_unit
+Xfine23 fine23 fine24 vss dac_res_unit
+Xfine24 fine24 fine25 vss dac_res_unit
+Xfine25 fine25 fine26 vss dac_res_unit
+Xfine26 fine26 fine27 vss dac_res_unit
+Xfine27 fine27 fine28 vss dac_res_unit
+Xfine28 fine28 fine29 vss dac_res_unit
+Xfine29 fine29 fine30 vss dac_res_unit
+Xfine30 fine30 fine31 vss dac_res_unit
+Xfine31 fine31 fine32 vss dac_res_unit
+Xfine32 fine32 fine33 vss dac_res_unit
+Xfine33 fine33 fine34 vss dac_res_unit
+Xfine34 fine34 fine35 vss dac_res_unit
+Xfine35 fine35 fine36 vss dac_res_unit
+Xfine36 fine36 fine37 vss dac_res_unit
+Xfine37 fine37 fine38 vss dac_res_unit
+Xfine38 fine38 fine39 vss dac_res_unit
+Xfine39 fine39 fine40 vss dac_res_unit
+Xfine40 fine40 fine41 vss dac_res_unit
+Xfine41 fine41 fine42 vss dac_res_unit
+Xfine42 fine42 fine43 vss dac_res_unit
+Xfine43 fine43 fine44 vss dac_res_unit
+Xfine44 fine44 fine45 vss dac_res_unit
+Xfine45 fine45 fine46 vss dac_res_unit
+Xfine46 fine46 fine47 vss dac_res_unit
+Xfine47 fine47 fine48 vss dac_res_unit
+Xfine48 fine48 fine49 vss dac_res_unit
+Xfine49 fine49 fine50 vss dac_res_unit
+Xfine50 fine50 fine51 vss dac_res_unit
+Xfine51 fine51 fine52 vss dac_res_unit
+Xfine52 fine52 fine53 vss dac_res_unit
+Xfine53 fine53 fine54 vss dac_res_unit
+Xfine54 fine54 fine55 vss dac_res_unit
+Xfine55 fine55 fine56 vss dac_res_unit
+Xfine56 fine56 fine57 vss dac_res_unit
+Xfine57 fine57 fine58 vss dac_res_unit
+Xfine58 fine58 fine59 vss dac_res_unit
+Xfine59 fine59 fine60 vss dac_res_unit
+Xfine60 fine60 fine61 vss dac_res_unit
+Xfine61 fine61 fine62 vss dac_res_unit
+Xfine62 fine62 fine63 vss dac_res_unit
+Xfine63 fine63 fine64 vss dac_res_unit
+Xfine64 fine64 fine65 vss dac_res_unit
+Xfine65 fine65 fine66 vss dac_res_unit
+Xfine66 fine66 fine67 vss dac_res_unit
+Xfine67 fine67 fine68 vss dac_res_unit
+Xfine68 fine68 fine69 vss dac_res_unit
+Xfine69 fine69 fine70 vss dac_res_unit
+Xfine70 fine70 fine71 vss dac_res_unit
+Xfine71 fine71 fine72 vss dac_res_unit
+Xfine72 fine72 fine73 vss dac_res_unit
+Xfine73 fine73 fine74 vss dac_res_unit
+Xfine74 fine74 fine75 vss dac_res_unit
+Xfine75 fine75 fine76 vss dac_res_unit
+Xfine76 fine76 fine77 vss dac_res_unit
+Xfine77 fine77 fine78 vss dac_res_unit
+Xfine78 fine78 fine79 vss dac_res_unit
+Xfine79 fine79 fine80 vss dac_res_unit
+Xfine80 fine80 fine81 vss dac_res_unit
+Xfine81 fine81 fine82 vss dac_res_unit
+Xfine82 fine82 fine83 vss dac_res_unit
+Xfine83 fine83 fine84 vss dac_res_unit
+Xfine84 fine84 fine85 vss dac_res_unit
+Xfine85 fine85 fine86 vss dac_res_unit
+Xfine86 fine86 fine87 vss dac_res_unit
+Xfine87 fine87 fine88 vss dac_res_unit
+Xfine88 fine88 fine89 vss dac_res_unit
+Xfine89 fine89 fine90 vss dac_res_unit
+Xfine90 fine90 fine91 vss dac_res_unit
+Xfine91 fine91 fine92 vss dac_res_unit
+Xfine92 fine92 fine93 vss dac_res_unit
+Xfine93 fine93 fine94 vss dac_res_unit
+Xfine94 fine94 fine95 vss dac_res_unit
+Xfine95 fine95 fine96 vss dac_res_unit
+Xfine96 fine96 fine97 vss dac_res_unit
+Xfine97 fine97 fine98 vss dac_res_unit
+Xfine98 fine98 fine99 vss dac_res_unit
+Xfine99 fine99 sum vss dac_res_unit
+Xbase0 ref base1 vss dac_res_unit
+Xbase1 base1 base2 vss dac_res_unit
+Xbase2 base2 base3 vss dac_res_unit
+Xbase3 base3 base4 vss dac_res_unit
+Xbase4 base4 base5 vss dac_res_unit
+Xbase5 base5 base6 vss dac_res_unit
+Xbase6 base6 base7 vss dac_res_unit
+Xbase7 base7 base8 vss dac_res_unit
+Xbase8 base8 base9 vss dac_res_unit
+Xbase9 base9 base10 vss dac_res_unit
+Xbase10 base10 base11 vss dac_res_unit
+Xbase11 base11 base12 vss dac_res_unit
+Xbase12 base12 base13 vss dac_res_unit
+Xbase13 base13 base14 vss dac_res_unit
+Xbase14 base14 base15 vss dac_res_unit
+Xbase15 base15 base16 vss dac_res_unit
+Xbase16 base16 base17 vss dac_res_unit
+Xbase17 base17 base18 vss dac_res_unit
+Xbase18 base18 base19 vss dac_res_unit
+Xbase19 base19 base20 vss dac_res_unit
+Xbase20 base20 base21 vss dac_res_unit
+Xbase21 base21 base22 vss dac_res_unit
+Xbase22 base22 base23 vss dac_res_unit
+Xbase23 base23 base24 vss dac_res_unit
+Xbase24 base24 base25 vss dac_res_unit
+Xbase25 base25 base26 vss dac_res_unit
+Xbase26 base26 base27 vss dac_res_unit
+Xbase27 base27 base28 vss dac_res_unit
+Xbase28 base28 base29 vss dac_res_unit
+Xbase29 base29 base30 vss dac_res_unit
+Xbase30 base30 base31 vss dac_res_unit
+Xbase31 base31 base32 vss dac_res_unit
+Xbase32 base32 base33 vss dac_res_unit
+Xbase33 base33 base34 vss dac_res_unit
+Xbase34 base34 base35 vss dac_res_unit
+Xbase35 base35 base36 vss dac_res_unit
+Xbase36 base36 base37 vss dac_res_unit
+Xbase37 base37 base38 vss dac_res_unit
+Xbase38 base38 base39 vss dac_res_unit
+Xbase39 base39 base40 vss dac_res_unit
+Xbase40 base40 base41 vss dac_res_unit
+Xbase41 base41 base42 vss dac_res_unit
+Xbase42 base42 base43 vss dac_res_unit
+Xbase43 base43 base44 vss dac_res_unit
+Xbase44 base44 base45 vss dac_res_unit
+Xbase45 base45 base46 vss dac_res_unit
+Xbase46 base46 base47 vss dac_res_unit
+Xbase47 base47 base48 vss dac_res_unit
+Xbase48 base48 base49 vss dac_res_unit
+Xbase49 base49 base50 vss dac_res_unit
+Xbase50 base50 base51 vss dac_res_unit
+Xbase51 base51 base52 vss dac_res_unit
+Xbase52 base52 base53 vss dac_res_unit
+Xbase53 base53 base54 vss dac_res_unit
+Xbase54 base54 base55 vss dac_res_unit
+Xbase55 base55 base56 vss dac_res_unit
+Xbase56 base56 base57 vss dac_res_unit
+Xbase57 base57 base58 vss dac_res_unit
+Xbase58 base58 base59 vss dac_res_unit
+Xbase59 base59 base60 vss dac_res_unit
+Xbase60 base60 base61 vss dac_res_unit
+Xbase61 base61 base62 vss dac_res_unit
+Xbase62 base62 base63 vss dac_res_unit
+Xbase63 base63 base64 vss dac_res_unit
+Xbase64 base64 base65 vss dac_res_unit
+Xbase65 base65 base66 vss dac_res_unit
+Xbase66 base66 base67 vss dac_res_unit
+Xbase67 base67 base68 vss dac_res_unit
+Xbase68 base68 base69 vss dac_res_unit
+Xbase69 base69 base70 vss dac_res_unit
+Xbase70 base70 base71 vss dac_res_unit
+Xbase71 base71 base72 vss dac_res_unit
+Xbase72 base72 base73 vss dac_res_unit
+Xbase73 base73 base74 vss dac_res_unit
+Xbase74 base74 base75 vss dac_res_unit
+Xbase75 base75 base76 vss dac_res_unit
+Xbase76 base76 base77 vss dac_res_unit
+Xbase77 base77 base78 vss dac_res_unit
+Xbase78 base78 base79 vss dac_res_unit
+Xbase79 base79 base80 vss dac_res_unit
+Xbase80 base80 base81 vss dac_res_unit
+Xbase81 base81 base82 vss dac_res_unit
+Xbase82 base82 base83 vss dac_res_unit
+Xbase83 base83 base84 vss dac_res_unit
+Xbase84 base84 base85 vss dac_res_unit
+Xbase85 base85 base86 vss dac_res_unit
+Xbase86 base86 base87 vss dac_res_unit
+Xbase87 base87 base88 vss dac_res_unit
+Xbase88 base88 base89 vss dac_res_unit
+Xbase89 base89 base90 vss dac_res_unit
+Xbase90 base90 base91 vss dac_res_unit
+Xbase91 base91 base92 vss dac_res_unit
+Xbase92 base92 base93 vss dac_res_unit
+Xbase93 base93 base94 vss dac_res_unit
+Xbase94 base94 base95 vss dac_res_unit
+Xbase95 base95 base96 vss dac_res_unit
+Xbase96 base96 base97 vss dac_res_unit
+Xbase97 base97 base98 vss dac_res_unit
+Xbase98 base98 base99 vss dac_res_unit
+Xbase99 base99 sum vss dac_res_unit
+Xreg sum raw ibias vdd vss vdd vss pitch_current_regulator
+Xreduce raw p_ref vss pitch_nreduce ratio=128
+Xp_ref_base p_rb p_rb vdd vdd pfet_06v0 w=2u l=4u m=256
+Xp_ref_cas p_ref p_ref p_rb vdd pfet_06v0 w=2u l=4u m=256
+Xgateb0 p_rb bg0 o0 on0 vdd vss pitch_gate
+Xgatec0 p_ref cg0 o0 on0 vdd vss pitch_gate
+Xp0_sinkrefb mid0_sinkref bg0 vdd vdd pfet_06v0 w=2u l=4u m=1
+Xp0_sinkrefc branch0_sinkref cg0 mid0_sinkref vdd pfet_06v0 w=2u l=4u m=1
+Xoffclamp0_sinkref branch0_sinkref o0 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate0_sinkref n_ref on0 branch0_sinkref vdd pfet_06v0 w=2u l=4u
+Xp0_sourceb mid0_source bg0 vdd vdd pfet_06v0 w=2u l=4u m=1
+Xp0_sourcec branch0_source cg0 mid0_source vdd pfet_06v0 w=2u l=4u m=1
+Xoffclamp0_source branch0_source o0 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate0_source discharge on0 branch0_source vdd pfet_06v0 w=2u l=4u
+Xgateb1 p_rb bg1 o1 on1 vdd vss pitch_gate
+Xgatec1 p_ref cg1 o1 on1 vdd vss pitch_gate
+Xp1_sinkrefb mid1_sinkref bg1 vdd vdd pfet_06v0 w=2u l=4u m=2
+Xp1_sinkrefc branch1_sinkref cg1 mid1_sinkref vdd pfet_06v0 w=2u l=4u m=2
+Xoffclamp1_sinkref branch1_sinkref o1 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate1_sinkref n_ref on1 branch1_sinkref vdd pfet_06v0 w=2u l=4u
+Xp1_sourceb mid1_source bg1 vdd vdd pfet_06v0 w=2u l=4u m=2
+Xp1_sourcec branch1_source cg1 mid1_source vdd pfet_06v0 w=2u l=4u m=2
+Xoffclamp1_source branch1_source o1 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate1_source discharge on1 branch1_source vdd pfet_06v0 w=2u l=4u
+Xgateb2 p_rb bg2 o2 on2 vdd vss pitch_gate
+Xgatec2 p_ref cg2 o2 on2 vdd vss pitch_gate
+Xp2_sinkrefb mid2_sinkref bg2 vdd vdd pfet_06v0 w=2u l=4u m=4
+Xp2_sinkrefc branch2_sinkref cg2 mid2_sinkref vdd pfet_06v0 w=2u l=4u m=4
+Xoffclamp2_sinkref branch2_sinkref o2 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate2_sinkref n_ref on2 branch2_sinkref vdd pfet_06v0 w=2u l=4u
+Xp2_sourceb mid2_source bg2 vdd vdd pfet_06v0 w=2u l=4u m=4
+Xp2_sourcec branch2_source cg2 mid2_source vdd pfet_06v0 w=2u l=4u m=4
+Xoffclamp2_source branch2_source o2 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate2_source discharge on2 branch2_source vdd pfet_06v0 w=2u l=4u
+Xgateb3 p_rb bg3 o3 on3 vdd vss pitch_gate
+Xgatec3 p_ref cg3 o3 on3 vdd vss pitch_gate
+Xp3_sinkrefb mid3_sinkref bg3 vdd vdd pfet_06v0 w=2u l=4u m=8
+Xp3_sinkrefc branch3_sinkref cg3 mid3_sinkref vdd pfet_06v0 w=2u l=4u m=8
+Xoffclamp3_sinkref branch3_sinkref o3 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate3_sinkref n_ref on3 branch3_sinkref vdd pfet_06v0 w=2u l=4u
+Xp3_sourceb mid3_source bg3 vdd vdd pfet_06v0 w=2u l=4u m=8
+Xp3_sourcec branch3_source cg3 mid3_source vdd pfet_06v0 w=2u l=4u m=8
+Xoffclamp3_source branch3_source o3 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate3_source discharge on3 branch3_source vdd pfet_06v0 w=2u l=4u
+Xgateb4 p_rb bg4 o4 on4 vdd vss pitch_gate
+Xgatec4 p_ref cg4 o4 on4 vdd vss pitch_gate
+Xp4_sinkrefb mid4_sinkref bg4 vdd vdd pfet_06v0 w=2u l=4u m=16
+Xp4_sinkrefc branch4_sinkref cg4 mid4_sinkref vdd pfet_06v0 w=2u l=4u m=16
+Xoffclamp4_sinkref branch4_sinkref o4 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate4_sinkref n_ref on4 branch4_sinkref vdd pfet_06v0 w=2u l=4u
+Xp4_sourceb mid4_source bg4 vdd vdd pfet_06v0 w=2u l=4u m=16
+Xp4_sourcec branch4_source cg4 mid4_source vdd pfet_06v0 w=2u l=4u m=16
+Xoffclamp4_source branch4_source o4 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate4_source discharge on4 branch4_source vdd pfet_06v0 w=2u l=4u
+Xgateb5 p_rb bg5 o5 on5 vdd vss pitch_gate
+Xgatec5 p_ref cg5 o5 on5 vdd vss pitch_gate
+Xp5_sinkrefb mid5_sinkref bg5 vdd vdd pfet_06v0 w=2u l=4u m=32
+Xp5_sinkrefc branch5_sinkref cg5 mid5_sinkref vdd pfet_06v0 w=2u l=4u m=32
+Xoffclamp5_sinkref branch5_sinkref o5 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate5_sinkref n_ref on5 branch5_sinkref vdd pfet_06v0 w=2u l=4u
+Xp5_sourceb mid5_source bg5 vdd vdd pfet_06v0 w=2u l=4u m=32
+Xp5_sourcec branch5_source cg5 mid5_source vdd pfet_06v0 w=2u l=4u m=32
+Xoffclamp5_source branch5_source o5 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate5_source discharge on5 branch5_source vdd pfet_06v0 w=2u l=4u
+Xgateb6 p_rb bg6 o6 on6 vdd vss pitch_gate
+Xgatec6 p_ref cg6 o6 on6 vdd vss pitch_gate
+Xp6_sinkrefb mid6_sinkref bg6 vdd vdd pfet_06v0 w=2u l=4u m=64
+Xp6_sinkrefc branch6_sinkref cg6 mid6_sinkref vdd pfet_06v0 w=2u l=4u m=64
+Xoffclamp6_sinkref branch6_sinkref o6 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate6_sinkref n_ref on6 branch6_sinkref vdd pfet_06v0 w=2u l=4u
+Xp6_sourceb mid6_source bg6 vdd vdd pfet_06v0 w=2u l=4u m=64
+Xp6_sourcec branch6_source cg6 mid6_source vdd pfet_06v0 w=2u l=4u m=64
+Xoffclamp6_source branch6_source o6 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate6_source discharge on6 branch6_source vdd pfet_06v0 w=2u l=4u
+Xgateb7 p_rb bg7 o7 on7 vdd vss pitch_gate
+Xgatec7 p_ref cg7 o7 on7 vdd vss pitch_gate
+Xp7_sinkrefb mid7_sinkref bg7 vdd vdd pfet_06v0 w=2u l=4u m=128
+Xp7_sinkrefc branch7_sinkref cg7 mid7_sinkref vdd pfet_06v0 w=2u l=4u m=128
+Xoffclamp7_sinkref branch7_sinkref o7 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate7_sinkref n_ref on7 branch7_sinkref vdd pfet_06v0 w=2u l=4u
+Xp7_sourceb mid7_source bg7 vdd vdd pfet_06v0 w=2u l=4u m=128
+Xp7_sourcec branch7_source cg7 mid7_source vdd pfet_06v0 w=2u l=4u m=128
+Xoffclamp7_source branch7_source o7 vdd vdd pfet_06v0 w=.8u l=4u
+Xisolate7_source discharge on7 branch7_source vdd pfet_06v0 w=2u l=4u
+Xsink n_ref charge vss pitch_nreduce ratio=1
+.ends pitch_current

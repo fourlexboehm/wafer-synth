@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "input_word": 2202,
+  "target_hz": 440,
+  "note": "Gear2 transient aborted at 21.814ms with timestep too small at vhigh#branch. A period was measured before abort but is not accepted as completed validation; accuracy tolerances were not relaxed."
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-19",
+  "pico_sdk": "2.3.1",
+  "sdk_commit": "079c6f39023649b154152db30f1d781e884879bc",
+  "target": "RP2354A / rp2350-arm-s / 2 MiB flash / 125 MHz / external 1.1 V",
+  "build": "passed",
+  "uf2_family": "0xe48bff59",
+  "uf2_blocks": 149,
+  "artifacts": {
+    "ssi_synth.uf2": "bbf72ed403fa689fe67a41db16b940ba763be3c7395e6b8d4c5aedc476de04ff",
+    "ssi_synth.elf": "582c6d96c2b319bddbc8911895ea34fe2a7f27e6c1b0766b3be464920732702e",
+    "ssi_synth.bin": "5b06923778bcb6068a85df7f680de7173b634e9e6a39fcc6ae9b1f20a9193bef"
+  },
+  "source_sha256": {
+    "mcu/ssi_rp2354/engine.h": "febf959fa7688d928f4c7945e73dde15c67764979899c81cf055daf1909d0011",
+    "mcu/ssi_rp2354/refresh_protocol.h": "7c83e069ae9d964d51b63eba6b09c1f9ee55cdd0a45527057da1ad27b1cdeb89",
+    "mcu/ssi_rp2354/CMakeLists.txt": "d0ca13d9cf1325277d649da1e8f3fd4a9472df53161cb383baa6a57d469bef4f",
+    "mcu/ssi_rp2354/usb_descriptors.c": "1dcd117332297ee68d74b974e9a6333c5596ec1b109018ada698ad71cd1fba84",
+    "mcu/ssi_rp2354/ssi2354.h": "57c41509a102932808fb60c4fe7c667e7408eb9e7b61c2f56191375a3e953e31",
+    "mcu/ssi_rp2354/period.pio": "db4b68a687135ef21814d4191963e2df116bfe46a89a9bc2f22d55719ed9c914",
+    "mcu/ssi_rp2354/tusb_config.h": "20338ca2c5468411e30378e811bc67fd4d7eecf5dbfd5308cb0d6fa486a28083",
+    "mcu/ssi_rp2354/main.cpp": "e780cd632210a814837d589f9ce58f23e6af95394da5e998893443b75fa551cc",
+    "mcu/shared/midi_stream.h": "76181776ec24b1832371f897091951d700d608f3930a77c8400f0a19db5371c3",
+    "mcu/shared/voice_allocator.h": "b7033d78aad4a9d10d55ce2d9c5f2107d4d17b54d893223d912283647f268192",
+    "mcu/shared/patch_defaults.h": "e77828585b03ff7a405cb637bce839eba755ad5a416200f219fa40fb17323f23",
+    "mcu/synth_notes.h": "61680bfb8910090c1d314d3500985d5ac4c253fd4471d8ed3c67e377ed6b34ef",
+    "mcu/synth_firmware.cpp": "66aae5b3b89373c913b956270b9c1c233929fbe7316c2eb0080e3a04e6a56e0b",
+    "mcu/synth_firmware.h": "667150d07acbfdefb70cb1ab91ae514ddf8ca3e4cd14811a55e814ab305d3e47"
+  },
+  "checks": [
+    "sim-ssi-firmware",
+    "sim-ssi-pio",
+    "sim-mcu-firmware",
+    "sim-smoothing",
+    "SSI host ASan/UBSan with 100000 MIDI fuzz bytes",
+    "picotool UF2 target inspection"
+  ],
+  "flashed": false,
+  "hardware_validated": false,
+  "calibration_persistence": false
+}

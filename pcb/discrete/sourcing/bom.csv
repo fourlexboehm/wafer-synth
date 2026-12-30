@@ -1,0 +1,496 @@
+Reference,Value,Footprint,Status
+U1,RP2354A 2MB in-package flash,WaferSynth:U1_QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm,PROTOTYPE - procurement review required
+R10,10k,WaferSynth:R10_R_0603_1608Metric,PROTOTYPE - procurement review required
+SW1,BOOTSEL,WaferSynth:SW1_SW_SPST_TL3342,PROTOTYPE - procurement review required
+R11,1k,WaferSynth:R11_R_0603_1608Metric,PROTOTYPE - procurement review required
+SW2,RESET,WaferSynth:SW2_SW_SPST_TL3342,PROTOTYPE - procurement review required
+R12,10k,WaferSynth:R12_R_0603_1608Metric,PROTOTYPE - procurement review required
+Y1,ABM8-272-T3 12MHz CL10pF,WaferSynth:Y1_Crystal_SMD_3225-4Pin_3.2x2.5mm,PROTOTYPE - procurement review required
+R13,1k,WaferSynth:R13_R_0603_1608Metric,PROTOTYPE - procurement review required
+C10,15p C0G 5% 50V,WaferSynth:C10_C_0603_1608Metric,PROTOTYPE - procurement review required
+C11,15p C0G 5% 50V,WaferSynth:C11_C_0603_1608Metric,PROTOTYPE - procurement review required
+U4,AP2112K-3.3,WaferSynth:U4_SOT-23-5,PROTOTYPE - procurement review required
+C12,1u 10V,WaferSynth:C12_C_0603_1608Metric,PROTOTYPE - procurement review required
+C13,1u 10V,WaferSynth:C13_C_0603_1608Metric,PROTOTYPE - procurement review required
+C14,1u 10V,WaferSynth:C14_C_0603_1608Metric,PROTOTYPE - procurement review required
+C15,1u 10V,WaferSynth:C15_C_0603_1608Metric,PROTOTYPE - procurement review required
+C16,100n 10V,WaferSynth:C16_C_0603_1608Metric,PROTOTYPE - procurement review required
+C17,100n 10V,WaferSynth:C17_C_0603_1608Metric,PROTOTYPE - procurement review required
+C18,100n 10V,WaferSynth:C18_C_0603_1608Metric,PROTOTYPE - procurement review required
+C19,100n 10V,WaferSynth:C19_C_0603_1608Metric,PROTOTYPE - procurement review required
+C20,100n 10V,WaferSynth:C20_C_0603_1608Metric,PROTOTYPE - procurement review required
+C21,100n 10V,WaferSynth:C21_C_0603_1608Metric,PROTOTYPE - procurement review required
+C22,100n 10V,WaferSynth:C22_C_0603_1608Metric,PROTOTYPE - procurement review required
+C23,100n 10V,WaferSynth:C23_C_0603_1608Metric,PROTOTYPE - procurement review required
+C24,100n 10V,WaferSynth:C24_C_0603_1608Metric,PROTOTYPE - procurement review required
+J3,USB-C USB2 device,WaferSynth:J3_USB_C_Receptacle_HRO_TYPE-C-31-M-12,PROTOTYPE - procurement review required
+R14,5.1k 1%,WaferSynth:R14_R_0603_1608Metric,PROTOTYPE - procurement review required
+R15,5.1k 1%,WaferSynth:R15_R_0603_1608Metric,PROTOTYPE - procurement review required
+R16,27R,WaferSynth:R16_R_0603_1608Metric,PROTOTYPE - procurement review required
+R17,27R,WaferSynth:R17_R_0603_1608Metric,PROTOTYPE - procurement review required
+J4,SWD GND SWCLK SWDIO 3V3,WaferSynth:J4_PinHeader_1x04_P2.54mm_Vertical,PROTOTYPE - procurement review required
+U2,TLV74311PDBVR 1.1V core LDO,WaferSynth:U2_SOT-23-5,PROTOTYPE - procurement review required
+C25,4.7u 10V X7R 10%,WaferSynth:C25_C_0603_1608Metric,PROTOTYPE - procurement review required
+C26,4.7u 10V X7R 10%,WaferSynth:C26_C_0603_1608Metric,PROTOTYPE - procurement review required
+C27,4.7u 10V X7R 10%,WaferSynth:C27_C_0603_1608Metric,PROTOTYPE - procurement review required
+C28,100n 10V X7R 10%,WaferSynth:C28_C_0603_1608Metric,PROTOTYPE - procurement review required
+U10,SN74HC595PW,WaferSynth:U10_TSSOP-16_4.4x5mm_P0.65mm,PROTOTYPE - procurement review required
+C30,100n 25V X7R,WaferSynth:C30_C_0603_1608Metric,PROTOTYPE - procurement review required
+U11,SN74HC595PW,WaferSynth:U11_TSSOP-16_4.4x5mm_P0.65mm,PROTOTYPE - procurement review required
+C31,100n 25V X7R,WaferSynth:C31_C_0603_1608Metric,PROTOTYPE - procurement review required
+R30,10k,WaferSynth:R30_R_0603_1608Metric,PROTOTYPE - procurement review required
+R31,10k,WaferSynth:R31_R_0603_1608Metric,PROTOTYPE - procurement review required
+R32,10k,WaferSynth:R32_R_0603_1608Metric,PROTOTYPE - procurement review required
+R33,10k,WaferSynth:R33_R_0603_1608Metric,PROTOTYPE - procurement review required
+R34,10k,WaferSynth:R34_R_0603_1608Metric,PROTOTYPE - procurement review required
+R35,10k,WaferSynth:R35_R_0603_1608Metric,PROTOTYPE - procurement review required
+R36,10k,WaferSynth:R36_R_0603_1608Metric,PROTOTYPE - procurement review required
+U12,SN74LVC14APW,WaferSynth:U12_TSSOP-14_4.4x5mm_P0.65mm,PROTOTYPE - procurement review required
+C32,100n 25V X7R,WaferSynth:C32_C_0603_1608Metric,PROTOTYPE - procurement review required
+U13,DAC80501ZDGSR 16-bit,WaferSynth:U13_TSSOP-10_3x3mm_P0.5mm,PROTOTYPE - procurement review required
+C33,100n 25V X7R,WaferSynth:C33_C_0603_1608Metric,PROTOTYPE - procurement review required
+C34,1u 10V X7R,WaferSynth:C34_C_0603_1608Metric,PROTOTYPE - procurement review required
+U14,OPA2192IDR DAC and reference buffers,WaferSynth:U14_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C35,100n 25V X7R,WaferSynth:C35_C_0603_1608Metric,PROTOTYPE - procurement review required
+C36,100n 25V X7R,WaferSynth:C36_C_0603_1608Metric,PROTOTYPE - procurement review required
+R37,100R,WaferSynth:R37_R_0603_1608Metric,PROTOTYPE - procurement review required
+R38,10k,WaferSynth:R38_R_0603_1608Metric,PROTOTYPE - procurement review required
+R39,10k,WaferSynth:R39_R_0603_1608Metric,PROTOTYPE - procurement review required
+C37,100n C0G,WaferSynth:C37_C_0603_1608Metric,PROTOTYPE - procurement review required
+TP10,DAC_BUS,WaferSynth:TP10_TestPoint_Pad_D1.5mm,PROTOTYPE - procurement review required
+TP11,VREF_2V5,WaferSynth:TP11_TestPoint_Pad_D1.5mm,PROTOTYPE - procurement review required
+U15,TMUX1108PWR hold demux,WaferSynth:U15_TSSOP-16_4.4x5mm_P0.65mm,PROTOTYPE - procurement review required
+C38,100n 25V X7R,WaferSynth:C38_C_0603_1608Metric,PROTOTYPE - procurement review required
+R40,14k 0.1%,WaferSynth:R40_R_0603_1608Metric,PROTOTYPE - procurement review required
+R41,10k 0.1%,WaferSynth:R41_R_0603_1608Metric,PROTOTYPE - procurement review required
+C39,10n C0G 2% 25V,WaferSynth:C39_C_0603_1608Metric,PROTOTYPE - procurement review required
+C40,10n C0G 2% 25V,WaferSynth:C40_C_0603_1608Metric,PROTOTYPE - procurement review required
+C41,10n C0G 2% 25V,WaferSynth:C41_C_0603_1608Metric,PROTOTYPE - procurement review required
+R42,3.20k 0.1%,WaferSynth:R42_R_0603_1608Metric,PROTOTYPE - procurement review required
+R43,10k 0.1%,WaferSynth:R43_R_0603_1608Metric,PROTOTYPE - procurement review required
+C42,10n C0G 2% 25V,WaferSynth:C42_C_0603_1608Metric,PROTOTYPE - procurement review required
+C43,100n 25V X7R,WaferSynth:C43_C_0603_1608Metric,PROTOTYPE - procurement review required
+C44,100n 25V X7R,WaferSynth:C44_C_0603_1608Metric,PROTOTYPE - procurement review required
+R44,14k 0.1%,WaferSynth:R44_R_0603_1608Metric,PROTOTYPE - procurement review required
+R45,10k 0.1%,WaferSynth:R45_R_0603_1608Metric,PROTOTYPE - procurement review required
+C45,10n C0G 2% 25V,WaferSynth:C45_C_0603_1608Metric,PROTOTYPE - procurement review required
+C46,10n C0G 2% 25V,WaferSynth:C46_C_0603_1608Metric,PROTOTYPE - procurement review required
+C47,10n C0G 2% 25V,WaferSynth:C47_C_0603_1608Metric,PROTOTYPE - procurement review required
+R46,3.20k 0.1%,WaferSynth:R46_R_0603_1608Metric,PROTOTYPE - procurement review required
+R47,10k 0.1%,WaferSynth:R47_R_0603_1608Metric,PROTOTYPE - procurement review required
+C48,10n C0G 2% 25V,WaferSynth:C48_C_0603_1608Metric,PROTOTYPE - procurement review required
+C49,100n 25V X7R,WaferSynth:C49_C_0603_1608Metric,PROTOTYPE - procurement review required
+C50,100n 25V X7R,WaferSynth:C50_C_0603_1608Metric,PROTOTYPE - procurement review required
+U18,TMUX1108PWR hold demux,WaferSynth:U18_TSSOP-16_4.4x5mm_P0.65mm,PROTOTYPE - procurement review required
+C51,100n 25V X7R,WaferSynth:C51_C_0603_1608Metric,PROTOTYPE - procurement review required
+R48,14k 0.1%,WaferSynth:R48_R_0603_1608Metric,PROTOTYPE - procurement review required
+R49,10k 0.1%,WaferSynth:R49_R_0603_1608Metric,PROTOTYPE - procurement review required
+C52,10n C0G 2% 25V,WaferSynth:C52_C_0603_1608Metric,PROTOTYPE - procurement review required
+C53,10n C0G 2% 25V,WaferSynth:C53_C_0603_1608Metric,PROTOTYPE - procurement review required
+C54,10n C0G 2% 25V,WaferSynth:C54_C_0603_1608Metric,PROTOTYPE - procurement review required
+R50,3.20k 0.1%,WaferSynth:R50_R_0603_1608Metric,PROTOTYPE - procurement review required
+R51,10k 0.1%,WaferSynth:R51_R_0603_1608Metric,PROTOTYPE - procurement review required
+C55,10n C0G 2% 25V,WaferSynth:C55_C_0603_1608Metric,PROTOTYPE - procurement review required
+C56,100n 25V X7R,WaferSynth:C56_C_0603_1608Metric,PROTOTYPE - procurement review required
+C57,100n 25V X7R,WaferSynth:C57_C_0603_1608Metric,PROTOTYPE - procurement review required
+R52,14k 0.1%,WaferSynth:R52_R_0603_1608Metric,PROTOTYPE - procurement review required
+R53,10k 0.1%,WaferSynth:R53_R_0603_1608Metric,PROTOTYPE - procurement review required
+C58,10n C0G 2% 25V,WaferSynth:C58_C_0603_1608Metric,PROTOTYPE - procurement review required
+C59,10n C0G 2% 25V,WaferSynth:C59_C_0603_1608Metric,PROTOTYPE - procurement review required
+C60,10n C0G 2% 25V,WaferSynth:C60_C_0603_1608Metric,PROTOTYPE - procurement review required
+R54,3.20k 0.1%,WaferSynth:R54_R_0603_1608Metric,PROTOTYPE - procurement review required
+R55,10k 0.1%,WaferSynth:R55_R_0603_1608Metric,PROTOTYPE - procurement review required
+C61,10n C0G 2% 25V,WaferSynth:C61_C_0603_1608Metric,PROTOTYPE - procurement review required
+C62,100n 25V X7R,WaferSynth:C62_C_0603_1608Metric,PROTOTYPE - procurement review required
+C63,100n 25V X7R,WaferSynth:C63_C_0603_1608Metric,PROTOTYPE - procurement review required
+U21,TMUX1108PWR hold demux,WaferSynth:U21_TSSOP-16_4.4x5mm_P0.65mm,PROTOTYPE - procurement review required
+C64,100n 25V X7R,WaferSynth:C64_C_0603_1608Metric,PROTOTYPE - procurement review required
+R56,14k 0.1%,WaferSynth:R56_R_0603_1608Metric,PROTOTYPE - procurement review required
+R57,10k 0.1%,WaferSynth:R57_R_0603_1608Metric,PROTOTYPE - procurement review required
+C65,10n C0G 2% 25V,WaferSynth:C65_C_0603_1608Metric,PROTOTYPE - procurement review required
+C66,10n C0G 2% 25V,WaferSynth:C66_C_0603_1608Metric,PROTOTYPE - procurement review required
+C67,10n C0G 2% 25V,WaferSynth:C67_C_0603_1608Metric,PROTOTYPE - procurement review required
+R58,3.20k 0.1%,WaferSynth:R58_R_0603_1608Metric,PROTOTYPE - procurement review required
+R59,10k 0.1%,WaferSynth:R59_R_0603_1608Metric,PROTOTYPE - procurement review required
+C68,10n C0G 2% 25V,WaferSynth:C68_C_0603_1608Metric,PROTOTYPE - procurement review required
+C69,100n 25V X7R,WaferSynth:C69_C_0603_1608Metric,PROTOTYPE - procurement review required
+C70,100n 25V X7R,WaferSynth:C70_C_0603_1608Metric,PROTOTYPE - procurement review required
+R60,14k 0.1%,WaferSynth:R60_R_0603_1608Metric,PROTOTYPE - procurement review required
+R61,10k 0.1%,WaferSynth:R61_R_0603_1608Metric,PROTOTYPE - procurement review required
+C71,10n C0G 2% 25V,WaferSynth:C71_C_0603_1608Metric,PROTOTYPE - procurement review required
+C72,10n C0G 2% 25V,WaferSynth:C72_C_0603_1608Metric,PROTOTYPE - procurement review required
+C73,10n C0G 2% 25V,WaferSynth:C73_C_0603_1608Metric,PROTOTYPE - procurement review required
+R62,3.20k 0.1%,WaferSynth:R62_R_0603_1608Metric,PROTOTYPE - procurement review required
+R63,10k 0.1%,WaferSynth:R63_R_0603_1608Metric,PROTOTYPE - procurement review required
+C74,10n C0G 2% 25V,WaferSynth:C74_C_0603_1608Metric,PROTOTYPE - procurement review required
+C75,100n 25V X7R,WaferSynth:C75_C_0603_1608Metric,PROTOTYPE - procurement review required
+C76,100n 25V X7R,WaferSynth:C76_C_0603_1608Metric,PROTOTYPE - procurement review required
+U24,SSI2131SS-TU,WaferSynth:U24_SOIC-16_3.9x9.9mm_P1.27mm,PROTOTYPE - procurement review required
+C77,100n 25V X7R,WaferSynth:C77_C_0603_1608Metric,PROTOTYPE - procurement review required
+C78,100n 25V X7R,WaferSynth:C78_C_0603_1608Metric,PROTOTYPE - procurement review required
+C79,3.9n C0G 2% 25V,WaferSynth:C79_C_0603_1608Metric,PROTOTYPE - procurement review required
+R64,49.9k 0.1%,WaferSynth:R64_R_0603_1608Metric,PROTOTYPE - procurement review required
+R65,26.7k 0.1%,WaferSynth:R65_R_0603_1608Metric,PROTOTYPE - procurement review required
+R66,499k 0.1%,WaferSynth:R66_R_0603_1608Metric,PROTOTYPE - procurement review required
+R67,267k 1%,WaferSynth:R67_R_0603_1608Metric,PROTOTYPE - procurement review required
+R68,4.30k 1%,WaferSynth:R68_R_0603_1608Metric,PROTOTYPE - procurement review required
+R69,270R,WaferSynth:R69_R_0603_1608Metric,PROTOTYPE - procurement review required
+C80,10n C0G,WaferSynth:C80_C_0603_1608Metric,PROTOTYPE - procurement review required
+U25,TMUX1204DGSR waveform selector,WaferSynth:U25_TSSOP-10_3x3mm_P0.5mm,PROTOTYPE - procurement review required
+C81,100n 25V X7R,WaferSynth:C81_C_0603_1608Metric,PROTOTYPE - procurement review required
+C82,1u 16V X7R,WaferSynth:C82_C_1206_3216Metric,PROTOTYPE - procurement review required
+R70,100k,WaferSynth:R70_R_0603_1608Metric,PROTOTYPE - procurement review required
+R71,12k 1%,WaferSynth:R71_R_0603_1608Metric,PROTOTYPE - procurement review required
+R72,200R 1%,WaferSynth:R72_R_0603_1608Metric,PROTOTYPE - procurement review required
+U26,SSI2144SS-TU four-pole LPF,WaferSynth:U26_SSOP-16_3.9x4.9mm_P0.635mm,PROTOTYPE - procurement review required
+C83,100n 25V X7R,WaferSynth:C83_C_0603_1608Metric,PROTOTYPE - procurement review required
+C84,100n 25V X7R,WaferSynth:C84_C_0603_1608Metric,PROTOTYPE - procurement review required
+C85,560p C0G 2% 25V,WaferSynth:C85_C_0603_1608Metric,PROTOTYPE - procurement review required
+C86,6.8n C0G 5% 50V,WaferSynth:C86_C_0603_1608Metric,PROTOTYPE - procurement review required
+C87,6.8n C0G 5% 50V,WaferSynth:C87_C_0603_1608Metric,PROTOTYPE - procurement review required
+C88,6.8n C0G 5% 50V,WaferSynth:C88_C_0603_1608Metric,PROTOTYPE - procurement review required
+C89,3.3n C0G,WaferSynth:C89_C_0603_1608Metric,PROTOTYPE - procurement review required
+U27,NE5532DR cutoff and voice output,WaferSynth:U27_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C90,100n 25V X7R,WaferSynth:C90_C_0603_1608Metric,PROTOTYPE - procurement review required
+C91,100n 25V X7R,WaferSynth:C91_C_0603_1608Metric,PROTOTYPE - procurement review required
+R73,10k 0.1%,WaferSynth:R73_R_0603_1608Metric,PROTOTYPE - procurement review required
+R74,6.65k 0.1%,WaferSynth:R74_R_0603_1608Metric,PROTOTYPE - procurement review required
+R75,20k 0.1%,WaferSynth:R75_R_0603_1608Metric,PROTOTYPE - procurement review required
+R76,24.9k 0.1%,WaferSynth:R76_R_0603_1608Metric,PROTOTYPE - procurement review required
+R77,24.9k 0.1%,WaferSynth:R77_R_0603_1608Metric,PROTOTYPE - procurement review required
+R78,1k 0.1%,WaferSynth:R78_R_0603_1608Metric,PROTOTYPE - procurement review required
+R79,6.19k 1%,WaferSynth:R79_R_0603_1608Metric,PROTOTYPE - procurement review required
+R80,499R,WaferSynth:R80_R_0603_1608Metric,PROTOTYPE - procurement review required
+C92,10n C0G,WaferSynth:C92_C_0603_1608Metric,PROTOTYPE - procurement review required
+R81,4.99k 1%,WaferSynth:R81_R_0603_1608Metric,PROTOTYPE - procurement review required
+C93,10u 25V X7R,WaferSynth:C93_C_1206_3216Metric,PROTOTYPE - procurement review required
+R82,1k 1%,WaferSynth:R82_R_0603_1608Metric,PROTOTYPE - procurement review required
+R83,499R,WaferSynth:R83_R_0603_1608Metric,PROTOTYPE - procurement review required
+C94,560p C0G,WaferSynth:C94_C_0603_1608Metric,PROTOTYPE - procurement review required
+R84,10k 1%,WaferSynth:R84_R_0603_1608Metric,PROTOTYPE - procurement review required
+C95,100p C0G,WaferSynth:C95_C_0603_1608Metric,PROTOTYPE - procurement review required
+R85,47.5k 1%,WaferSynth:R85_R_0603_1608Metric,PROTOTYPE - procurement review required
+R86,100k 1%,WaferSynth:R86_R_0603_1608Metric,PROTOTYPE - procurement review required
+U28,SSI2131SS-TU,WaferSynth:U28_SOIC-16_3.9x9.9mm_P1.27mm,PROTOTYPE - procurement review required
+C96,100n 25V X7R,WaferSynth:C96_C_0603_1608Metric,PROTOTYPE - procurement review required
+C97,100n 25V X7R,WaferSynth:C97_C_0603_1608Metric,PROTOTYPE - procurement review required
+C98,3.9n C0G 2% 25V,WaferSynth:C98_C_0603_1608Metric,PROTOTYPE - procurement review required
+R87,49.9k 0.1%,WaferSynth:R87_R_0603_1608Metric,PROTOTYPE - procurement review required
+R88,26.7k 0.1%,WaferSynth:R88_R_0603_1608Metric,PROTOTYPE - procurement review required
+R89,499k 0.1%,WaferSynth:R89_R_0603_1608Metric,PROTOTYPE - procurement review required
+R90,267k 1%,WaferSynth:R90_R_0603_1608Metric,PROTOTYPE - procurement review required
+R91,4.30k 1%,WaferSynth:R91_R_0603_1608Metric,PROTOTYPE - procurement review required
+R92,270R,WaferSynth:R92_R_0603_1608Metric,PROTOTYPE - procurement review required
+C99,10n C0G,WaferSynth:C99_C_0603_1608Metric,PROTOTYPE - procurement review required
+U29,TMUX1204DGSR waveform selector,WaferSynth:U29_TSSOP-10_3x3mm_P0.5mm,PROTOTYPE - procurement review required
+C100,100n 25V X7R,WaferSynth:C100_C_0603_1608Metric,PROTOTYPE - procurement review required
+C101,1u 16V X7R,WaferSynth:C101_C_1206_3216Metric,PROTOTYPE - procurement review required
+R93,100k,WaferSynth:R93_R_0603_1608Metric,PROTOTYPE - procurement review required
+R94,12k 1%,WaferSynth:R94_R_0603_1608Metric,PROTOTYPE - procurement review required
+R95,200R 1%,WaferSynth:R95_R_0603_1608Metric,PROTOTYPE - procurement review required
+U30,SSI2144SS-TU four-pole LPF,WaferSynth:U30_SSOP-16_3.9x4.9mm_P0.635mm,PROTOTYPE - procurement review required
+C102,100n 25V X7R,WaferSynth:C102_C_0603_1608Metric,PROTOTYPE - procurement review required
+C103,100n 25V X7R,WaferSynth:C103_C_0603_1608Metric,PROTOTYPE - procurement review required
+C104,560p C0G 2% 25V,WaferSynth:C104_C_0603_1608Metric,PROTOTYPE - procurement review required
+C105,6.8n C0G 5% 50V,WaferSynth:C105_C_0603_1608Metric,PROTOTYPE - procurement review required
+C106,6.8n C0G 5% 50V,WaferSynth:C106_C_0603_1608Metric,PROTOTYPE - procurement review required
+C107,6.8n C0G 5% 50V,WaferSynth:C107_C_0603_1608Metric,PROTOTYPE - procurement review required
+C108,3.3n C0G,WaferSynth:C108_C_0603_1608Metric,PROTOTYPE - procurement review required
+U31,NE5532DR cutoff and voice output,WaferSynth:U31_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C109,100n 25V X7R,WaferSynth:C109_C_0603_1608Metric,PROTOTYPE - procurement review required
+C110,100n 25V X7R,WaferSynth:C110_C_0603_1608Metric,PROTOTYPE - procurement review required
+R96,10k 0.1%,WaferSynth:R96_R_0603_1608Metric,PROTOTYPE - procurement review required
+R97,6.65k 0.1%,WaferSynth:R97_R_0603_1608Metric,PROTOTYPE - procurement review required
+R98,20k 0.1%,WaferSynth:R98_R_0603_1608Metric,PROTOTYPE - procurement review required
+R99,24.9k 0.1%,WaferSynth:R99_R_0603_1608Metric,PROTOTYPE - procurement review required
+R100,24.9k 0.1%,WaferSynth:R100_R_0603_1608Metric,PROTOTYPE - procurement review required
+R101,1k 0.1%,WaferSynth:R101_R_0603_1608Metric,PROTOTYPE - procurement review required
+R102,6.19k 1%,WaferSynth:R102_R_0603_1608Metric,PROTOTYPE - procurement review required
+R103,499R,WaferSynth:R103_R_0603_1608Metric,PROTOTYPE - procurement review required
+C111,10n C0G,WaferSynth:C111_C_0603_1608Metric,PROTOTYPE - procurement review required
+R104,4.99k 1%,WaferSynth:R104_R_0603_1608Metric,PROTOTYPE - procurement review required
+C112,10u 25V X7R,WaferSynth:C112_C_1206_3216Metric,PROTOTYPE - procurement review required
+R105,1k 1%,WaferSynth:R105_R_0603_1608Metric,PROTOTYPE - procurement review required
+R106,499R,WaferSynth:R106_R_0603_1608Metric,PROTOTYPE - procurement review required
+C113,560p C0G,WaferSynth:C113_C_0603_1608Metric,PROTOTYPE - procurement review required
+R107,10k 1%,WaferSynth:R107_R_0603_1608Metric,PROTOTYPE - procurement review required
+C114,100p C0G,WaferSynth:C114_C_0603_1608Metric,PROTOTYPE - procurement review required
+R108,56.2k 1%,WaferSynth:R108_R_0603_1608Metric,PROTOTYPE - procurement review required
+R109,82.5k 1%,WaferSynth:R109_R_0603_1608Metric,PROTOTYPE - procurement review required
+U32,SSI2131SS-TU,WaferSynth:U32_SOIC-16_3.9x9.9mm_P1.27mm,PROTOTYPE - procurement review required
+C115,100n 25V X7R,WaferSynth:C115_C_0603_1608Metric,PROTOTYPE - procurement review required
+C116,100n 25V X7R,WaferSynth:C116_C_0603_1608Metric,PROTOTYPE - procurement review required
+C117,3.9n C0G 2% 25V,WaferSynth:C117_C_0603_1608Metric,PROTOTYPE - procurement review required
+R110,49.9k 0.1%,WaferSynth:R110_R_0603_1608Metric,PROTOTYPE - procurement review required
+R111,26.7k 0.1%,WaferSynth:R111_R_0603_1608Metric,PROTOTYPE - procurement review required
+R112,499k 0.1%,WaferSynth:R112_R_0603_1608Metric,PROTOTYPE - procurement review required
+R113,267k 1%,WaferSynth:R113_R_0603_1608Metric,PROTOTYPE - procurement review required
+R114,4.30k 1%,WaferSynth:R114_R_0603_1608Metric,PROTOTYPE - procurement review required
+R115,270R,WaferSynth:R115_R_0603_1608Metric,PROTOTYPE - procurement review required
+C118,10n C0G,WaferSynth:C118_C_0603_1608Metric,PROTOTYPE - procurement review required
+U33,TMUX1204DGSR waveform selector,WaferSynth:U33_TSSOP-10_3x3mm_P0.5mm,PROTOTYPE - procurement review required
+C119,100n 25V X7R,WaferSynth:C119_C_0603_1608Metric,PROTOTYPE - procurement review required
+C120,1u 16V X7R,WaferSynth:C120_C_1206_3216Metric,PROTOTYPE - procurement review required
+R116,100k,WaferSynth:R116_R_0603_1608Metric,PROTOTYPE - procurement review required
+R117,12k 1%,WaferSynth:R117_R_0603_1608Metric,PROTOTYPE - procurement review required
+R118,200R 1%,WaferSynth:R118_R_0603_1608Metric,PROTOTYPE - procurement review required
+U34,SSI2144SS-TU four-pole LPF,WaferSynth:U34_SSOP-16_3.9x4.9mm_P0.635mm,PROTOTYPE - procurement review required
+C121,100n 25V X7R,WaferSynth:C121_C_0603_1608Metric,PROTOTYPE - procurement review required
+C122,100n 25V X7R,WaferSynth:C122_C_0603_1608Metric,PROTOTYPE - procurement review required
+C123,560p C0G 2% 25V,WaferSynth:C123_C_0603_1608Metric,PROTOTYPE - procurement review required
+C124,6.8n C0G 5% 50V,WaferSynth:C124_C_0603_1608Metric,PROTOTYPE - procurement review required
+C125,6.8n C0G 5% 50V,WaferSynth:C125_C_0603_1608Metric,PROTOTYPE - procurement review required
+C126,6.8n C0G 5% 50V,WaferSynth:C126_C_0603_1608Metric,PROTOTYPE - procurement review required
+C127,3.3n C0G,WaferSynth:C127_C_0603_1608Metric,PROTOTYPE - procurement review required
+U35,NE5532DR cutoff and voice output,WaferSynth:U35_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C128,100n 25V X7R,WaferSynth:C128_C_0603_1608Metric,PROTOTYPE - procurement review required
+C129,100n 25V X7R,WaferSynth:C129_C_0603_1608Metric,PROTOTYPE - procurement review required
+R119,10k 0.1%,WaferSynth:R119_R_0603_1608Metric,PROTOTYPE - procurement review required
+R120,6.65k 0.1%,WaferSynth:R120_R_0603_1608Metric,PROTOTYPE - procurement review required
+R121,20k 0.1%,WaferSynth:R121_R_0603_1608Metric,PROTOTYPE - procurement review required
+R122,24.9k 0.1%,WaferSynth:R122_R_0603_1608Metric,PROTOTYPE - procurement review required
+R123,24.9k 0.1%,WaferSynth:R123_R_0603_1608Metric,PROTOTYPE - procurement review required
+R124,1k 0.1%,WaferSynth:R124_R_0603_1608Metric,PROTOTYPE - procurement review required
+R125,6.19k 1%,WaferSynth:R125_R_0603_1608Metric,PROTOTYPE - procurement review required
+R126,499R,WaferSynth:R126_R_0603_1608Metric,PROTOTYPE - procurement review required
+C130,10n C0G,WaferSynth:C130_C_0603_1608Metric,PROTOTYPE - procurement review required
+R127,4.99k 1%,WaferSynth:R127_R_0603_1608Metric,PROTOTYPE - procurement review required
+C131,10u 25V X7R,WaferSynth:C131_C_1206_3216Metric,PROTOTYPE - procurement review required
+R128,1k 1%,WaferSynth:R128_R_0603_1608Metric,PROTOTYPE - procurement review required
+R129,499R,WaferSynth:R129_R_0603_1608Metric,PROTOTYPE - procurement review required
+C132,560p C0G,WaferSynth:C132_C_0603_1608Metric,PROTOTYPE - procurement review required
+R130,10k 1%,WaferSynth:R130_R_0603_1608Metric,PROTOTYPE - procurement review required
+C133,100p C0G,WaferSynth:C133_C_0603_1608Metric,PROTOTYPE - procurement review required
+R131,68.1k 1%,WaferSynth:R131_R_0603_1608Metric,PROTOTYPE - procurement review required
+R132,68.1k 1%,WaferSynth:R132_R_0603_1608Metric,PROTOTYPE - procurement review required
+U36,SSI2131SS-TU,WaferSynth:U36_SOIC-16_3.9x9.9mm_P1.27mm,PROTOTYPE - procurement review required
+C134,100n 25V X7R,WaferSynth:C134_C_0603_1608Metric,PROTOTYPE - procurement review required
+C135,100n 25V X7R,WaferSynth:C135_C_0603_1608Metric,PROTOTYPE - procurement review required
+C136,3.9n C0G 2% 25V,WaferSynth:C136_C_0603_1608Metric,PROTOTYPE - procurement review required
+R133,49.9k 0.1%,WaferSynth:R133_R_0603_1608Metric,PROTOTYPE - procurement review required
+R134,26.7k 0.1%,WaferSynth:R134_R_0603_1608Metric,PROTOTYPE - procurement review required
+R135,499k 0.1%,WaferSynth:R135_R_0603_1608Metric,PROTOTYPE - procurement review required
+R136,267k 1%,WaferSynth:R136_R_0603_1608Metric,PROTOTYPE - procurement review required
+R137,4.30k 1%,WaferSynth:R137_R_0603_1608Metric,PROTOTYPE - procurement review required
+R138,270R,WaferSynth:R138_R_0603_1608Metric,PROTOTYPE - procurement review required
+C137,10n C0G,WaferSynth:C137_C_0603_1608Metric,PROTOTYPE - procurement review required
+U37,TMUX1204DGSR waveform selector,WaferSynth:U37_TSSOP-10_3x3mm_P0.5mm,PROTOTYPE - procurement review required
+C138,100n 25V X7R,WaferSynth:C138_C_0603_1608Metric,PROTOTYPE - procurement review required
+C139,1u 16V X7R,WaferSynth:C139_C_1206_3216Metric,PROTOTYPE - procurement review required
+R139,100k,WaferSynth:R139_R_0603_1608Metric,PROTOTYPE - procurement review required
+R140,12k 1%,WaferSynth:R140_R_0603_1608Metric,PROTOTYPE - procurement review required
+R141,200R 1%,WaferSynth:R141_R_0603_1608Metric,PROTOTYPE - procurement review required
+U38,SSI2144SS-TU four-pole LPF,WaferSynth:U38_SSOP-16_3.9x4.9mm_P0.635mm,PROTOTYPE - procurement review required
+C140,100n 25V X7R,WaferSynth:C140_C_0603_1608Metric,PROTOTYPE - procurement review required
+C141,100n 25V X7R,WaferSynth:C141_C_0603_1608Metric,PROTOTYPE - procurement review required
+C142,560p C0G 2% 25V,WaferSynth:C142_C_0603_1608Metric,PROTOTYPE - procurement review required
+C143,6.8n C0G 5% 50V,WaferSynth:C143_C_0603_1608Metric,PROTOTYPE - procurement review required
+C144,6.8n C0G 5% 50V,WaferSynth:C144_C_0603_1608Metric,PROTOTYPE - procurement review required
+C145,6.8n C0G 5% 50V,WaferSynth:C145_C_0603_1608Metric,PROTOTYPE - procurement review required
+C146,3.3n C0G,WaferSynth:C146_C_0603_1608Metric,PROTOTYPE - procurement review required
+U39,NE5532DR cutoff and voice output,WaferSynth:U39_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C147,100n 25V X7R,WaferSynth:C147_C_0603_1608Metric,PROTOTYPE - procurement review required
+C148,100n 25V X7R,WaferSynth:C148_C_0603_1608Metric,PROTOTYPE - procurement review required
+R142,10k 0.1%,WaferSynth:R142_R_0603_1608Metric,PROTOTYPE - procurement review required
+R143,6.65k 0.1%,WaferSynth:R143_R_0603_1608Metric,PROTOTYPE - procurement review required
+R144,20k 0.1%,WaferSynth:R144_R_0603_1608Metric,PROTOTYPE - procurement review required
+R145,24.9k 0.1%,WaferSynth:R145_R_0603_1608Metric,PROTOTYPE - procurement review required
+R146,24.9k 0.1%,WaferSynth:R146_R_0603_1608Metric,PROTOTYPE - procurement review required
+R147,1k 0.1%,WaferSynth:R147_R_0603_1608Metric,PROTOTYPE - procurement review required
+R148,6.19k 1%,WaferSynth:R148_R_0603_1608Metric,PROTOTYPE - procurement review required
+R149,499R,WaferSynth:R149_R_0603_1608Metric,PROTOTYPE - procurement review required
+C149,10n C0G,WaferSynth:C149_C_0603_1608Metric,PROTOTYPE - procurement review required
+R150,4.99k 1%,WaferSynth:R150_R_0603_1608Metric,PROTOTYPE - procurement review required
+C150,10u 25V X7R,WaferSynth:C150_C_1206_3216Metric,PROTOTYPE - procurement review required
+R151,1k 1%,WaferSynth:R151_R_0603_1608Metric,PROTOTYPE - procurement review required
+R152,499R,WaferSynth:R152_R_0603_1608Metric,PROTOTYPE - procurement review required
+C151,560p C0G,WaferSynth:C151_C_0603_1608Metric,PROTOTYPE - procurement review required
+R153,10k 1%,WaferSynth:R153_R_0603_1608Metric,PROTOTYPE - procurement review required
+C152,100p C0G,WaferSynth:C152_C_0603_1608Metric,PROTOTYPE - procurement review required
+R154,68.1k 1%,WaferSynth:R154_R_0603_1608Metric,PROTOTYPE - procurement review required
+R155,68.1k 1%,WaferSynth:R155_R_0603_1608Metric,PROTOTYPE - procurement review required
+U40,SSI2131SS-TU,WaferSynth:U40_SOIC-16_3.9x9.9mm_P1.27mm,PROTOTYPE - procurement review required
+C153,100n 25V X7R,WaferSynth:C153_C_0603_1608Metric,PROTOTYPE - procurement review required
+C154,100n 25V X7R,WaferSynth:C154_C_0603_1608Metric,PROTOTYPE - procurement review required
+C155,3.9n C0G 2% 25V,WaferSynth:C155_C_0603_1608Metric,PROTOTYPE - procurement review required
+R156,49.9k 0.1%,WaferSynth:R156_R_0603_1608Metric,PROTOTYPE - procurement review required
+R157,26.7k 0.1%,WaferSynth:R157_R_0603_1608Metric,PROTOTYPE - procurement review required
+R158,499k 0.1%,WaferSynth:R158_R_0603_1608Metric,PROTOTYPE - procurement review required
+R159,267k 1%,WaferSynth:R159_R_0603_1608Metric,PROTOTYPE - procurement review required
+R160,4.30k 1%,WaferSynth:R160_R_0603_1608Metric,PROTOTYPE - procurement review required
+R161,270R,WaferSynth:R161_R_0603_1608Metric,PROTOTYPE - procurement review required
+C156,10n C0G,WaferSynth:C156_C_0603_1608Metric,PROTOTYPE - procurement review required
+U41,TMUX1204DGSR waveform selector,WaferSynth:U41_TSSOP-10_3x3mm_P0.5mm,PROTOTYPE - procurement review required
+C157,100n 25V X7R,WaferSynth:C157_C_0603_1608Metric,PROTOTYPE - procurement review required
+C158,1u 16V X7R,WaferSynth:C158_C_1206_3216Metric,PROTOTYPE - procurement review required
+R162,100k,WaferSynth:R162_R_0603_1608Metric,PROTOTYPE - procurement review required
+R163,12k 1%,WaferSynth:R163_R_0603_1608Metric,PROTOTYPE - procurement review required
+R164,200R 1%,WaferSynth:R164_R_0603_1608Metric,PROTOTYPE - procurement review required
+U42,SSI2144SS-TU four-pole LPF,WaferSynth:U42_SSOP-16_3.9x4.9mm_P0.635mm,PROTOTYPE - procurement review required
+C159,100n 25V X7R,WaferSynth:C159_C_0603_1608Metric,PROTOTYPE - procurement review required
+C160,100n 25V X7R,WaferSynth:C160_C_0603_1608Metric,PROTOTYPE - procurement review required
+C161,560p C0G 2% 25V,WaferSynth:C161_C_0603_1608Metric,PROTOTYPE - procurement review required
+C162,6.8n C0G 5% 50V,WaferSynth:C162_C_0603_1608Metric,PROTOTYPE - procurement review required
+C163,6.8n C0G 5% 50V,WaferSynth:C163_C_0603_1608Metric,PROTOTYPE - procurement review required
+C164,6.8n C0G 5% 50V,WaferSynth:C164_C_0603_1608Metric,PROTOTYPE - procurement review required
+C165,3.3n C0G,WaferSynth:C165_C_0603_1608Metric,PROTOTYPE - procurement review required
+U43,NE5532DR cutoff and voice output,WaferSynth:U43_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C166,100n 25V X7R,WaferSynth:C166_C_0603_1608Metric,PROTOTYPE - procurement review required
+C167,100n 25V X7R,WaferSynth:C167_C_0603_1608Metric,PROTOTYPE - procurement review required
+R165,10k 0.1%,WaferSynth:R165_R_0603_1608Metric,PROTOTYPE - procurement review required
+R166,6.65k 0.1%,WaferSynth:R166_R_0603_1608Metric,PROTOTYPE - procurement review required
+R167,20k 0.1%,WaferSynth:R167_R_0603_1608Metric,PROTOTYPE - procurement review required
+R168,24.9k 0.1%,WaferSynth:R168_R_0603_1608Metric,PROTOTYPE - procurement review required
+R169,24.9k 0.1%,WaferSynth:R169_R_0603_1608Metric,PROTOTYPE - procurement review required
+R170,1k 0.1%,WaferSynth:R170_R_0603_1608Metric,PROTOTYPE - procurement review required
+R171,6.19k 1%,WaferSynth:R171_R_0603_1608Metric,PROTOTYPE - procurement review required
+R172,499R,WaferSynth:R172_R_0603_1608Metric,PROTOTYPE - procurement review required
+C168,10n C0G,WaferSynth:C168_C_0603_1608Metric,PROTOTYPE - procurement review required
+R173,4.99k 1%,WaferSynth:R173_R_0603_1608Metric,PROTOTYPE - procurement review required
+C169,10u 25V X7R,WaferSynth:C169_C_1206_3216Metric,PROTOTYPE - procurement review required
+R174,1k 1%,WaferSynth:R174_R_0603_1608Metric,PROTOTYPE - procurement review required
+R175,499R,WaferSynth:R175_R_0603_1608Metric,PROTOTYPE - procurement review required
+C170,560p C0G,WaferSynth:C170_C_0603_1608Metric,PROTOTYPE - procurement review required
+R176,10k 1%,WaferSynth:R176_R_0603_1608Metric,PROTOTYPE - procurement review required
+C171,100p C0G,WaferSynth:C171_C_0603_1608Metric,PROTOTYPE - procurement review required
+R177,82.5k 1%,WaferSynth:R177_R_0603_1608Metric,PROTOTYPE - procurement review required
+R178,56.2k 1%,WaferSynth:R178_R_0603_1608Metric,PROTOTYPE - procurement review required
+U44,SSI2131SS-TU,WaferSynth:U44_SOIC-16_3.9x9.9mm_P1.27mm,PROTOTYPE - procurement review required
+C172,100n 25V X7R,WaferSynth:C172_C_0603_1608Metric,PROTOTYPE - procurement review required
+C173,100n 25V X7R,WaferSynth:C173_C_0603_1608Metric,PROTOTYPE - procurement review required
+C174,3.9n C0G 2% 25V,WaferSynth:C174_C_0603_1608Metric,PROTOTYPE - procurement review required
+R179,49.9k 0.1%,WaferSynth:R179_R_0603_1608Metric,PROTOTYPE - procurement review required
+R180,26.7k 0.1%,WaferSynth:R180_R_0603_1608Metric,PROTOTYPE - procurement review required
+R181,499k 0.1%,WaferSynth:R181_R_0603_1608Metric,PROTOTYPE - procurement review required
+R182,267k 1%,WaferSynth:R182_R_0603_1608Metric,PROTOTYPE - procurement review required
+R183,4.30k 1%,WaferSynth:R183_R_0603_1608Metric,PROTOTYPE - procurement review required
+R184,270R,WaferSynth:R184_R_0603_1608Metric,PROTOTYPE - procurement review required
+C175,10n C0G,WaferSynth:C175_C_0603_1608Metric,PROTOTYPE - procurement review required
+U45,TMUX1204DGSR waveform selector,WaferSynth:U45_TSSOP-10_3x3mm_P0.5mm,PROTOTYPE - procurement review required
+C176,100n 25V X7R,WaferSynth:C176_C_0603_1608Metric,PROTOTYPE - procurement review required
+C177,1u 16V X7R,WaferSynth:C177_C_1206_3216Metric,PROTOTYPE - procurement review required
+R185,100k,WaferSynth:R185_R_0603_1608Metric,PROTOTYPE - procurement review required
+R186,12k 1%,WaferSynth:R186_R_0603_1608Metric,PROTOTYPE - procurement review required
+R187,200R 1%,WaferSynth:R187_R_0603_1608Metric,PROTOTYPE - procurement review required
+U46,SSI2144SS-TU four-pole LPF,WaferSynth:U46_SSOP-16_3.9x4.9mm_P0.635mm,PROTOTYPE - procurement review required
+C178,100n 25V X7R,WaferSynth:C178_C_0603_1608Metric,PROTOTYPE - procurement review required
+C179,100n 25V X7R,WaferSynth:C179_C_0603_1608Metric,PROTOTYPE - procurement review required
+C180,560p C0G 2% 25V,WaferSynth:C180_C_0603_1608Metric,PROTOTYPE - procurement review required
+C181,6.8n C0G 5% 50V,WaferSynth:C181_C_0603_1608Metric,PROTOTYPE - procurement review required
+C182,6.8n C0G 5% 50V,WaferSynth:C182_C_0603_1608Metric,PROTOTYPE - procurement review required
+C183,6.8n C0G 5% 50V,WaferSynth:C183_C_0603_1608Metric,PROTOTYPE - procurement review required
+C184,3.3n C0G,WaferSynth:C184_C_0603_1608Metric,PROTOTYPE - procurement review required
+U47,NE5532DR cutoff and voice output,WaferSynth:U47_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C185,100n 25V X7R,WaferSynth:C185_C_0603_1608Metric,PROTOTYPE - procurement review required
+C186,100n 25V X7R,WaferSynth:C186_C_0603_1608Metric,PROTOTYPE - procurement review required
+R188,10k 0.1%,WaferSynth:R188_R_0603_1608Metric,PROTOTYPE - procurement review required
+R189,6.65k 0.1%,WaferSynth:R189_R_0603_1608Metric,PROTOTYPE - procurement review required
+R190,20k 0.1%,WaferSynth:R190_R_0603_1608Metric,PROTOTYPE - procurement review required
+R191,24.9k 0.1%,WaferSynth:R191_R_0603_1608Metric,PROTOTYPE - procurement review required
+R192,24.9k 0.1%,WaferSynth:R192_R_0603_1608Metric,PROTOTYPE - procurement review required
+R193,1k 0.1%,WaferSynth:R193_R_0603_1608Metric,PROTOTYPE - procurement review required
+R194,6.19k 1%,WaferSynth:R194_R_0603_1608Metric,PROTOTYPE - procurement review required
+R195,499R,WaferSynth:R195_R_0603_1608Metric,PROTOTYPE - procurement review required
+C187,10n C0G,WaferSynth:C187_C_0603_1608Metric,PROTOTYPE - procurement review required
+R196,4.99k 1%,WaferSynth:R196_R_0603_1608Metric,PROTOTYPE - procurement review required
+C188,10u 25V X7R,WaferSynth:C188_C_1206_3216Metric,PROTOTYPE - procurement review required
+R197,1k 1%,WaferSynth:R197_R_0603_1608Metric,PROTOTYPE - procurement review required
+R198,499R,WaferSynth:R198_R_0603_1608Metric,PROTOTYPE - procurement review required
+C189,560p C0G,WaferSynth:C189_C_0603_1608Metric,PROTOTYPE - procurement review required
+R199,10k 1%,WaferSynth:R199_R_0603_1608Metric,PROTOTYPE - procurement review required
+C190,100p C0G,WaferSynth:C190_C_0603_1608Metric,PROTOTYPE - procurement review required
+R200,100k 1%,WaferSynth:R200_R_0603_1608Metric,PROTOTYPE - procurement review required
+R201,47.5k 1%,WaferSynth:R201_R_0603_1608Metric,PROTOTYPE - procurement review required
+U48,SSI2164S-TU / class AB,WaferSynth:U48_SOIC-16_3.9x9.9mm_P1.27mm,PROTOTYPE - procurement review required
+C191,100n 25V X7R,WaferSynth:C191_C_0603_1608Metric,PROTOTYPE - procurement review required
+C192,100n 25V X7R,WaferSynth:C192_C_0603_1608Metric,PROTOTYPE - procurement review required
+U49,SSI2164S-TU / class AB,WaferSynth:U49_SOIC-16_3.9x9.9mm_P1.27mm,PROTOTYPE - procurement review required
+C193,100n 25V X7R,WaferSynth:C193_C_0603_1608Metric,PROTOTYPE - procurement review required
+C194,100n 25V X7R,WaferSynth:C194_C_0603_1608Metric,PROTOTYPE - procurement review required
+U50,NE5532DR stereo summer,WaferSynth:U50_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C195,100n 25V X7R,WaferSynth:C195_C_0603_1608Metric,PROTOTYPE - procurement review required
+C196,100n 25V X7R,WaferSynth:C196_C_0603_1608Metric,PROTOTYPE - procurement review required
+U51,NE5532DR line output,WaferSynth:U51_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C197,100n 25V X7R,WaferSynth:C197_C_0603_1608Metric,PROTOTYPE - procurement review required
+C198,100n 25V X7R,WaferSynth:C198_C_0603_1608Metric,PROTOTYPE - procurement review required
+R202,10k 1%,WaferSynth:R202_R_0603_1608Metric,PROTOTYPE - procurement review required
+C199,100p C0G,WaferSynth:C199_C_0603_1608Metric,PROTOTYPE - procurement review required
+R203,20k 1%,WaferSynth:R203_R_0603_1608Metric,PROTOTYPE - procurement review required
+R204,220R,WaferSynth:R204_R_0603_1608Metric,PROTOTYPE - procurement review required
+C200,1.2n C0G,WaferSynth:C200_C_0603_1608Metric,PROTOTYPE - procurement review required
+R205,20k 1%,WaferSynth:R205_R_0603_1608Metric,PROTOTYPE - procurement review required
+C201,100p C0G,WaferSynth:C201_C_0603_1608Metric,PROTOTYPE - procurement review required
+R206,100R,WaferSynth:R206_R_0603_1608Metric,PROTOTYPE - procurement review required
+C202,10u 25V X7R,WaferSynth:C202_C_1206_3216Metric,PROTOTYPE - procurement review required
+R207,100k,WaferSynth:R207_R_0603_1608Metric,PROTOTYPE - procurement review required
+R208,10k 1%,WaferSynth:R208_R_0603_1608Metric,PROTOTYPE - procurement review required
+C203,100p C0G,WaferSynth:C203_C_0603_1608Metric,PROTOTYPE - procurement review required
+R209,20k 1%,WaferSynth:R209_R_0603_1608Metric,PROTOTYPE - procurement review required
+R210,220R,WaferSynth:R210_R_0603_1608Metric,PROTOTYPE - procurement review required
+C204,1.2n C0G,WaferSynth:C204_C_0603_1608Metric,PROTOTYPE - procurement review required
+R211,20k 1%,WaferSynth:R211_R_0603_1608Metric,PROTOTYPE - procurement review required
+C205,100p C0G,WaferSynth:C205_C_0603_1608Metric,PROTOTYPE - procurement review required
+R212,100R,WaferSynth:R212_R_0603_1608Metric,PROTOTYPE - procurement review required
+C206,10u 25V X7R,WaferSynth:C206_C_1206_3216Metric,PROTOTYPE - procurement review required
+R213,100k,WaferSynth:R213_R_0603_1608Metric,PROTOTYPE - procurement review required
+R214,560R 1%,WaferSynth:R214_R_0603_1608Metric,PROTOTYPE - procurement review required
+R215,20k,WaferSynth:R215_R_0603_1608Metric,PROTOTYPE - procurement review required
+Q1,AO3400A hardware mute,WaferSynth:Q1_SOT-23,PROTOTYPE - procurement review required
+J10,Stereo line output L GND R,WaferSynth:J10_PinHeader_1x03_P2.54mm_Vertical,PROTOTYPE - procurement review required
+J11,KEYED custom +12 GND -12 +5 analog,WaferSynth:J11_JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,PROTOTYPE - procurement review required
+C207,10u 25V X7R,WaferSynth:C207_C_1206_3216Metric,PROTOTYPE - procurement review required
+C208,100n 25V X7R,WaferSynth:C208_C_0603_1608Metric,PROTOTYPE - procurement review required
+TP12,+12V_A,WaferSynth:TP12_TestPoint_Pad_D1.5mm,PROTOTYPE - procurement review required
+C209,10u 25V X7R,WaferSynth:C209_C_1206_3216Metric,PROTOTYPE - procurement review required
+C210,100n 25V X7R,WaferSynth:C210_C_0603_1608Metric,PROTOTYPE - procurement review required
+TP13,-12V_A,WaferSynth:TP13_TestPoint_Pad_D1.5mm,PROTOTYPE - procurement review required
+C211,10u 25V X7R,WaferSynth:C211_C_1206_3216Metric,PROTOTYPE - procurement review required
+C212,100n 25V X7R,WaferSynth:C212_C_0603_1608Metric,PROTOTYPE - procurement review required
+TP14,+5V_A,WaferSynth:TP14_TestPoint_Pad_D1.5mm,PROTOTYPE - procurement review required
+TP15,GND,WaferSynth:TP15_TestPoint_Pad_D1.5mm,PROTOTYPE - procurement review required
+U16,OPA2192IDR pitch hold buffers,WaferSynth:U16_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+U17,TL072CDT cutoff hold buffers,WaferSynth:U17_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+U52,TL072CDT res hold buffers,WaferSynth:U52_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C213,100n 25V X7R,WaferSynth:C213_C_0603_1608Metric,PROTOTYPE - procurement review required
+C214,100n 25V X7R,WaferSynth:C214_C_0603_1608Metric,PROTOTYPE - procurement review required
+U53,TL072CDT amp hold buffers,WaferSynth:U53_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C215,100n 25V X7R,WaferSynth:C215_C_0603_1608Metric,PROTOTYPE - procurement review required
+C216,100n 25V X7R,WaferSynth:C216_C_0603_1608Metric,PROTOTYPE - procurement review required
+U19,OPA2192IDR pitch hold buffers,WaferSynth:U19_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+U20,TL072CDT cutoff hold buffers,WaferSynth:U20_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+U54,TL072CDT res hold buffers,WaferSynth:U54_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C217,100n 25V X7R,WaferSynth:C217_C_0603_1608Metric,PROTOTYPE - procurement review required
+C218,100n 25V X7R,WaferSynth:C218_C_0603_1608Metric,PROTOTYPE - procurement review required
+U55,TL072CDT amp hold buffers,WaferSynth:U55_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C219,100n 25V X7R,WaferSynth:C219_C_0603_1608Metric,PROTOTYPE - procurement review required
+C220,100n 25V X7R,WaferSynth:C220_C_0603_1608Metric,PROTOTYPE - procurement review required
+U22,OPA2192IDR pitch hold buffers,WaferSynth:U22_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+U23,TL072CDT cutoff hold buffers,WaferSynth:U23_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+U56,TL072CDT res hold buffers,WaferSynth:U56_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C221,100n 25V X7R,WaferSynth:C221_C_0603_1608Metric,PROTOTYPE - procurement review required
+C222,100n 25V X7R,WaferSynth:C222_C_0603_1608Metric,PROTOTYPE - procurement review required
+U57,TL072CDT amp hold buffers,WaferSynth:U57_SOIC-8_3.9x4.9mm_P1.27mm,PROTOTYPE - procurement review required
+C223,100n 25V X7R,WaferSynth:C223_C_0603_1608Metric,PROTOTYPE - procurement review required
+C224,100n 25V X7R,WaferSynth:C224_C_0603_1608Metric,PROTOTYPE - procurement review required
+RV1,PTV09A-4020F-B103 10k linear,WaferSynth:RV1_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV2,PTV09A-4020F-B103 10k linear,WaferSynth:RV2_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV3,PTV09A-4020F-B103 10k linear,WaferSynth:RV3_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV4,PTV09A-4020F-B103 10k linear,WaferSynth:RV4_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV5,PTV09A-4020F-B103 10k linear,WaferSynth:RV5_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV6,PTV09A-4020F-B103 10k linear,WaferSynth:RV6_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV7,PTV09A-4020F-B103 10k linear,WaferSynth:RV7_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV8,PTV09A-4020F-B103 10k linear,WaferSynth:RV8_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV9,PTV09A-4020F-B103 10k linear,WaferSynth:RV9_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV10,PTV09A-4020F-B103 10k linear,WaferSynth:RV10_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV11,PTV09A-4020F-B103 10k linear,WaferSynth:RV11_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV12,PTV09A-4020F-B103 10k linear,WaferSynth:RV12_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV13,PTV09A-4020F-B103 10k linear,WaferSynth:RV13_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV14,PTV09A-4020F-B103 10k linear,WaferSynth:RV14_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV15,PTV09A-4020F-B103 10k linear,WaferSynth:RV15_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+RV16,PTV09A-4020F-B103 10k linear,WaferSynth:RV16_Potentiometer_Bourns_PTV09A-1_Single_Vertical,PROTOTYPE - procurement review required
+U58,CD74HC4067M96 pot scanner,WaferSynth:U58_SOIC-24W_7.5x15.4mm_P1.27mm,PROTOTYPE - procurement review required
+R216,1k 1%,WaferSynth:R216_R_0603_1608Metric,PROTOTYPE - procurement review required
+C225,100n 10V X7R 10%,WaferSynth:C225_C_0603_1608Metric,PROTOTYPE - procurement review required
+C226,1n 50V X7R 10%,WaferSynth:C226_C_0603_1608Metric,PROTOTYPE - procurement review required
+U59,USBLC6-2SC6 USB ESD,WaferSynth:U59_SOT-23-6,PROTOTYPE - procurement review required
+C227,100n 10V X7R 10%,WaferSynth:C227_C_0603_1608Metric,PROTOTYPE - procurement review required

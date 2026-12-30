@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-18",
+  "scope": "Exact supplier catalog identities found; JLC assembly availability, preferred/basic classification, stock and prices not verified.",
+  "parts": {
+    "U59": {
+      "MPN": "TPS54302DDCR",
+      "LCSC": "C311983",
+      "source": "https://www.lcsc.com/product-detail/C311983.html"
+    },
+    "U60": {
+      "MPN": "H11L1SR2M",
+      "LCSC": "C20082",
+      "source": "https://www.lcsc.com/product-detail/Optocouplers-Logic-Output_onsemi-H11L1SR2M_C20082.html"
+    },
+    "U61": {
+      "MPN": "USBLC6-2SC6",
+      "LCSC": "C7519",
+      "source": "https://lcsc.com/product-detail/ESD-Protection-Devices_STMicroelectronics_C7519.html"
+    },
+    "L1": {
+      "MPN": "SRP7050TA-100M",
+      "LCSC": "C2041441",
+      "source": "https://lcsc.com/product-detail/Power-Inductors_BOURNS-SRP7050TA-100M_C2041441.html"
+    },
+    "D1 D2": {
+      "MPN": "SS34",
+      "LCSC": "C8678",
+      "source": "https://www.lcsc.com/product-detail/C8678.html"
+    }
+  }
+}

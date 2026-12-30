@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "WaferSynth") (type "KiCad") (uri "${KIPRJMOD}/WaferSynth.pretty") (options "") (descr "Bundled carrier footprints")))

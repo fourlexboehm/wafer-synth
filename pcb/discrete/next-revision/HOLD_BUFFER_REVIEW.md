@@ -1,0 +1,13 @@
+# Hold buffer sourcing review — 2026-10-12
+
+No confirmed Preferred drop-in equivalent to OPA4192IPWR was found. A verified fee-free candidate is ST TL072CDT, JLC C6961, Basic, SO8 dual. LCSC shows US$0.1628 at quantity 5+; this is distributor pricing, not a JLC assembly quote. ST specifies 6–36V operating supply, so ±12V is supported. The held input is 0–2.5V and buffer output 0–6V; input/output headroom must still be checked against the actual load at ±12V. Twelve SO8 duals would replace six TSSOP14 quads: requires new footprints, placement and routing.
+
+Do not qualify it using only the JLC 20pA typical bias figure. ST TL072 datasheet lists 200pA maximum at 25°C, 20nA over the commercial temperature range, 10mV maximum room-temperature offset and 10µV/°C typical offset drift. At 10nF and 0.5ms hold time, 20nA gives 1mV held-input droop; pitch gain 2.4 yields 2.4mV, approximately 2.88 cents at 1V/oct. Offset drift of 10µV/°C across 30°C gives about 0.864 cent after gain, using the typical figure only, not a guaranteed bound. Add mux/PCB/capacitor leakage. Static calibration does not remove the droop ripple or guarantee temperature performance.
+
+Recommendation: investigate a hybrid next revision with precision OPA192-family buffers retained for all six pitch channels and Basic TL072 for the eighteen cutoff/resonance/amplitude channels. Three OPA2192 duals plus nine TL072 duals provide the 24 channels; OPA2192 is already a sourced part for the DAC/reference circuit, so this need not introduce another distinct precision-amp feeder code. This is a proposed architecture, not an approved substitution. Check filter/VCA control offset and drift, mute floor, step settling, output swing, noise and refresh artifacts before implementation. A 100nF hold capacitor or faster refresh can lower droop but affects acquisition time/DAC load and must be budgeted together.
+
+TL074CDT C6963 is a much cheaper quad but JLC lists it as Extended, SOIC14, and it does not solve the zero-feeder-fee requirement. It is not a footprint-compatible substitute for TSSOP14 OPA4192 either. NE5532/LM324 bipolar input amplifiers are not suitable for direct replacement in the existing small-capacitor hold scheme without redesign because of input bias current.
+
+Implementation authorized: schematic and PCB footprints now use the hybrid architecture. Routing is in progress; the existing fabrication ZIP still holds the prior validated revision until the new export passes.
+
+Sources: https://jlcpcb.com/partdetail/C6961 ; https://www.lcsc.com/product-detail/C6961.html ; https://www.st.com/resource/en/datasheet/tl072.pdf ; https://jlcpcb.com/partdetail/STMicroelectronics-TL074CDT/C6963 ; https://www.ti.com/product/OPA4192

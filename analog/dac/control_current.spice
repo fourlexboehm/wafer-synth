@@ -1,0 +1,22 @@
+* Experimental regulated voltage-to-current converter with PDK devices.
+* PMOS input pair senses ground-referenced DAC voltage and resistor voltage.
+* Reference/amplifier bias external; no behavioral current conversion.
+.subckt control_current vin out ibias enable enable_n vdd vss params: output_scale=1
+Xp_ref ibias ibias vdd vdd pfet_06v0 w=32u l=8u m=4
+Xp_tail tail ibias vdd vdd pfet_06v0 w=32u l=8u m=4
+Xp_plus mirror sense tail vdd pfet_06v0 w=64u l=8u m=4
+Xp_minus error vin tail vdd pfet_06v0 w=64u l=8u m=4
+Xn_ref mirror mirror vss vss nfet_06v0 w=16u l=8u m=4
+Xn_out error mirror vss vss nfet_06v0 w=16u l=8u m=4
+Xp_stage drive ibias vdd vdd pfet_06v0 w=32u l=8u m=8
+Xn_stage drive error vss vss nfet_06v0 w=16u l=4u m=4
+Xreg collect drive sense vss nfet_06v0 w=64u l=4u m=4
+Xr0 sense rmid vss dac_res_unit
+Xr1 rmid vss vss dac_res_unit
+Xp_mirror_ref collect collect vdd vdd pfet_06v0 w=32u l=8u m=8
+Xn_gate out_gate enable collect vss nfet_06v0 w=4u l=.7u
+Xp_gate out_gate enable_n collect vdd pfet_06v0 w=8u l=.7u
+Xp_mute out_gate enable vdd vdd pfet_06v0 w=4u l=.7u
+Xp_mirror_out out out_gate vdd vdd pfet_06v0 w=32u l=8u m={8*output_scale}
+Xcomp error drive cap_mim_2f0_m4m5_noshield c_length=30u c_width=30u
+.ends control_current

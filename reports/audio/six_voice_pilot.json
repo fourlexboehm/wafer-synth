@@ -1,0 +1,104 @@
+{
+  "success": true,
+  "firmware": "c",
+  "simultaneous_voices": 6,
+  "pilot": true,
+  "duration_s": 0.04,
+  "attack_ms": 12,
+  "decay_ms": 5,
+  "release_ms": 8,
+  "wall_seconds": 743.0460955000017,
+  "frequency_hz": [
+    132.30033233843483,
+    196.53392765193055,
+    263.1682829585378,
+    330.07875679137044,
+    391.3312305801877,
+    524.081547088727
+  ],
+  "voice_metrics": [
+    {
+      "voice": 0,
+      "note": 48,
+      "waveform": "triangle",
+      "frequency_hz": 132.30033233843483,
+      "output_pp_v": 0.1623188687099999,
+      "triangle_pp_v": 3.2475170107710003,
+      "selected_wave_pp_v": 1.9757275530910001,
+      "filtered_pp_v": 1.9974160796029998
+    },
+    {
+      "voice": 1,
+      "note": 55,
+      "waveform": "triangle",
+      "frequency_hz": 196.53392765193055,
+      "output_pp_v": 0.17677597589200023,
+      "triangle_pp_v": 3.2466250719249996,
+      "selected_wave_pp_v": 1.9748450649609999,
+      "filtered_pp_v": 1.9981651928100002
+    },
+    {
+      "voice": 2,
+      "note": 60,
+      "waveform": "saw",
+      "frequency_hz": 263.1682829585378,
+      "output_pp_v": 0.21550103733699988,
+      "triangle_pp_v": 3.2502300718680006,
+      "selected_wave_pp_v": 1.3654412539739997,
+      "filtered_pp_v": 1.676388043188
+    },
+    {
+      "voice": 3,
+      "note": 64,
+      "waveform": "triangle",
+      "frequency_hz": 330.07875679137044,
+      "output_pp_v": 0.18321068030199994,
+      "triangle_pp_v": 3.251007190198,
+      "selected_wave_pp_v": 1.9785394649399999,
+      "filtered_pp_v": 1.9996410721139999
+    },
+    {
+      "voice": 4,
+      "note": 67,
+      "waveform": "pulse",
+      "frequency_hz": 391.3312305801877,
+      "output_pp_v": 0.29479767228800036,
+      "triangle_pp_v": 3.251590137909,
+      "selected_wave_pp_v": 1.4409910790370002,
+      "filtered_pp_v": 2.2516806547990003
+    },
+    {
+      "voice": 5,
+      "note": 72,
+      "waveform": "triangle",
+      "frequency_hz": 524.081547088727,
+      "output_pp_v": 0.17859609478799987,
+      "triangle_pp_v": 3.2535635053959995,
+      "selected_wave_pp_v": 1.9805782971349999,
+      "filtered_pp_v": 2.0029868518739997
+    }
+  ],
+  "stereo_peak_to_peak_v": [
+    0.11419693457099989,
+    0.11549145914300007
+  ],
+  "muted_baseline_v": [
+    2.5036870947350693,
+    2.5036870933704667
+  ],
+  "tail_peak_to_peak_v": [
+    6.633409999068363e-07,
+    6.282900000265101e-07
+  ],
+  "wav_gain": 4,
+  "wav_clipped_samples": 0,
+  "solver": "klu",
+  "exact_zero_coefficient_poly": true,
+  "logic_edge_ns": 100,
+  "sample_rate_hz": 48000,
+  "step_us": 8,
+  "reltol": 0.001,
+  "chgtol": 1e-14,
+  "deck_sha256": "7131cce7bd335709652c6dcb14adac714265b257f8f5c867ffd9fc8bbc7ca6cf",
+  "limitations": "Actual six-voice MOS/PDK resistor/MIM signal path and physical control DACs driven by actual SPI/ADSR RTL traces. Ideal supplies, thresholds, reference, bias currents and digital rail drivers; no supply-domain driver design, mismatch, transient noise, PEX or live firmware feedback. Functional audio tolerances, not precision tuning signoff. Master volume fixed full scale; analog master-volume circuit not implemented."
+}

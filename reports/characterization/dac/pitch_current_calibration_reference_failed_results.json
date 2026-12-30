@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "input_word": 2202,
+  "target_hz": 440,
+  "note": "Gear2 and ideal 1k/1pF threshold-reference RC fixture still aborted at 8.1723ms (vo7#branch). No valid complete frequency measurement. This does not establish calibrated pitch."
+}
